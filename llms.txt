@@ -1,0 +1,9 @@
+# Fronton Studio
+
+> Fronton Studio robi proste strony internetowe i menu online dla restauracji, barów z obiadami domowymi, cukierni i innych małych firm. Pracuje zdalnie, w całej Polsce.
+
+- Strona dla lokalu: menu (także menu dnia), ceny, godziny otwarcia, mapa dojazdu, przycisk „Zadzwoń”.
+- Cena: od 300 zł jednorazowo. Opcjonalna opieka i aktualizacja menu: 40 zł miesięcznie.
+- Przed zamówieniem lokal dostaje darmowy koncept strony.
+- Kontakt: frontonstudio.strony@gmail.com
+- Przykłady: https://frontonstudio.pl/bistro.html i https://frontonstudio.pl/pizzeria.html
