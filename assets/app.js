@@ -73,7 +73,7 @@
     };
     pole.addEventListener('input',function(){zmienione=true;dopasuj();wpisz();przepisz()});
     pole.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();pole.blur()}});
-    pole.addEventListener('focus',function(){if(!zmienione)setTimeout(function(){if(!zmienione)pole.select()},0)});
+    pole.addEventListener('mouseup',function(e){if(!zmienione){e.preventDefault();pole.select()}});
     $$('input[name=branza]').forEach(function(r){r.addEventListener('change',function(){zmien(r.value)})});
     var br=$('input[name=branza]:checked');
     dopasuj();
