@@ -42,6 +42,8 @@ header .w{display:flex;align-items:center;justify-content:space-between;gap:16px
 .intro{padding-top:40px;padding-bottom:56px}
 .intro h1{font-size:clamp(32px,4.6vw,48px);max-width:16em;letter-spacing:-.01em}
 .intro p{font-size:19px;color:var(--mute);max-width:32em;margin:18px 0 0}
+.cta{display:inline-block;margin-top:26px;background:#1238c9;color:#fff;font-weight:700;text-decoration:none;padding:14px 20px;border-radius:8px}
+.cta:hover{background:#0d2ba0}
 @media(max-width:560px){.mail{display:none}}
 </style>
 <header>
@@ -53,6 +55,7 @@ header .w{display:flex;align-items:center;justify-content:space-between;gap:16px
 <div class="w intro">
   <h1>Strony z menu dla restauracji, barów i cukierni</h1>
   <p>Menu dnia, karta z cenami, godziny i przycisk „Zadzwoń”. Gość widzi to wszystko na telefonie w kilka sekund, zamiast przewijać posty na Facebooku. Pracujemy zdalnie, dla lokali z całej Polski.</p>
+  <a class="cta" href="#kontakt">Chcę darmowy podgląd</a>
 </div>
 
 <style>
@@ -118,14 +121,34 @@ td small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
 .contact{background:var(--blue);color:#fff;border:0}
 .contact h2{font-size:clamp(26px,3.6vw,36px)}
 .contact p{margin:10px 0 22px;opacity:.85;max-width:34em}
-.contact a.btn{display:inline-block;background:#fff;color:#1238c9;font-weight:700;text-decoration:none;padding:14px 20px;border-radius:8px;font-size:17px;overflow-wrap:anywhere}
+.contact{background:#1238c9}
+.contact a{color:#fff;overflow-wrap:anywhere}
+.contact form{max-width:560px;display:grid;gap:16px}
+.contact label{display:grid;gap:6px;font-weight:700;font-size:16px}
+.contact input,.contact textarea{font:inherit;font-weight:400;font-size:17px;color:#15171a;background:#fff;border:0;border-radius:8px;padding:12px 14px;width:100%}
+.contact textarea{min-height:110px;resize:vertical}
+.contact button{font:inherit;font-weight:700;color:#15171a;background:#ffc94d;border:0;border-radius:8px;padding:14px 20px;cursor:pointer;justify-self:start}
+.contact button:disabled{opacity:.6;cursor:default}
+.contact .note{font-size:14px;margin:0;opacity:.85}
+.contact .hp{position:absolute;left:-9999px}
+.contact .msg{margin:0;opacity:1;font-weight:700}
+.contact .msg:empty{display:none}
 footer{padding:22px 0 30px;font-size:14px;color:var(--mute)}
 </style>
 <section class="contact" id="kontakt">
   <div class="w">
     <h2>Prowadzisz lokal? Napisz do nas</h2>
     <p>Podaj nazwę lokalu albo link do Facebooka. Przygotujemy darmowy koncept strony z twoim menu, zwykle tego samego dnia.</p>
-    <a class="btn" href="mailto:frontonstudio.strony@gmail.com">frontonstudio.strony@gmail.com</a>
+    <form id="form" action="https://docs.google.com/forms/d/e/1FAIpQLSfVKi8ASUvNvS-iHPWilDK3jVy3QYnq-IGyVQ-oE8sGstNyww/formResponse" method="post">
+      <label>Nazwa lokalu lub firmy<input name="entry.559487485" required maxlength="120" autocomplete="organization"></label>
+      <label>Twój e-mail<input name="entry.1327470056" type="email" required maxlength="120" autocomplete="email"></label>
+      <label>Czego potrzebujesz?<textarea name="entry.620692871" maxlength="1500" placeholder="Np. menu z kodem QR. Możesz wkleić link do Facebooka."></textarea></label>
+      <input class="hp" name="www" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Chcę darmowy podgląd</button>
+      <p class="msg" id="msg" role="status"></p>
+      <p class="note">Odpiszemy na podany adres z podglądem i ofertą. Do niczego więcej go nie użyjemy. Zgłoszenie zapisuje się w Formularzach Google. Chcesz, żebyśmy je usunęli? Napisz do nas.</p>
+    </form>
+    <p style="margin-bottom:0">Wolisz zwykłego maila? <a href="mailto:frontonstudio.strony@gmail.com">frontonstudio.strony@gmail.com</a></p>
   </div>
 </section>
 <footer><div class="w">Fronton Studio. Strony dla lokali gastronomicznych w całej Polsce, robione zdalnie.</div></footer>
@@ -140,6 +163,20 @@ const g=document.getElementById('grid');
 g.innerHTML=P.map(([u,n,d])=>`<a class="card" href="${u}"><div class="shot"><iframe src="${u}" title="Podgląd strony ${n} na telefonie" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe></div><h3>${n}</h3><p>${d}</p></a>`).join('');
 const fit=()=>g.querySelectorAll('.shot').forEach(el=>el.style.setProperty('--s',el.clientWidth/390));
 fit();addEventListener('resize',fit);
+}
+{
+const f=document.getElementById('form'),m=document.getElementById('msg'),b=f.querySelector('button');
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(f.www.value)return;
+  const d=new URLSearchParams(new FormData(f));d.delete('www');
+  b.disabled=true;m.textContent='Wysyłamy...';
+  try{
+    await fetch(f.action,{method:'POST',mode:'no-cors',body:d});
+    f.reset();m.textContent='Dzięki, mamy Twoje zgłoszenie. Odpiszemy na podany adres.';
+  }catch(x){m.textContent='Nie udało się wysłać. Napisz na frontonstudio.strony@gmail.com.';}
+  b.disabled=false;
+});
 }
 </script>
 </body>
