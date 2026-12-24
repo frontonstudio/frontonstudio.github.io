@@ -73,7 +73,7 @@
     };
     pole.addEventListener('input',function(){zmienione=true;dopasuj();wpisz();przepisz()});
     pole.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();pole.blur()}});
-    pole.addEventListener('focus',function(){if(!zmienione)setTimeout(function(){pole.select()},0)});
+    pole.addEventListener('focus',function(){if(!zmienione)setTimeout(function(){if(!zmienione)pole.select()},0)});
     $$('input[name=branza]').forEach(function(r){r.addEventListener('change',function(){zmien(r.value)})});
     var br=$('input[name=branza]:checked');
     dopasuj();
@@ -111,7 +111,7 @@
       var d=new URLSearchParams(new FormData(f));d.delete('www');
       var mail=$('#f-mail').value.trim();
       fetch(f.action,{method:'POST',mode:'no-cors',credentials:'omit',body:d}).then(function(){
-        var w=$('#wynik');f.hidden=true;w.hidden=false;$('#wynik-mail').textContent=mail;w.focus();
+        var w=$('#wynik');f.hidden=true;w.hidden=false;$('#wynik-mail').textContent=mail;w.focus({preventScroll:true});
         w.scrollIntoView({block:'center',behavior:spokojnie?'auto':'smooth'});
       }).catch(function(){
         g.disabled=false;g.textContent=opis;
