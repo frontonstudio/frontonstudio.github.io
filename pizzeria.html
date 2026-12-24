@@ -3,47 +3,79 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>La Fiammella</title>
-<meta name="claude:search" content="Pokazowa strona włoskiej pizzerii: duże zdjęcie pizzy z mortadelą na czarnym drewnie, pasek o cieście i piecu, menu ułożone samą typografią z opisami i cenami, oferta lunchowa, rezerwacja stolika, godziny i kontakt. Landing page restauracji, karta dań online, demo dla klientów.">
-<meta name="description" content="Pizza wypiekana w 450 stopniach. Menu z cenami, rezerwacja stolika, godziny i kontakt. Strona pokazowa.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,900&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<title>La Fiammella, pizzeria | projekt pokazowy Fronton Studio</title>
+<meta name="description" content="Projekt pokazowy strony pizzerii: pełne menu z cenami, oferta lunchowa, rezerwacja stolika, godziny i kontakt.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="robots" content="noindex, follow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23120f0d'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-size='20' font-weight='800' font-family='Georgia,serif' fill='%23f2c98a'%3EF%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/pokaz.css">
+<meta name="theme-color" content="#120f0d">
 <style>
 :root{color-scheme:light;--char:#120f0d;--dough:#f2c98a;--ham:#f2b3ab;--white:#fff;--ink:#1a120c;--soft:#5a4026}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:70px;scroll-behavior:smooth;background:var(--char)}
-body{margin:0;background:var(--char);color:var(--ink);font:17px/1.55 "Instrument Sans","Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:900;letter-spacing:-.015em;line-height:1;margin:0;text-wrap:balance}
+body{margin:0;background:var(--char);color:var(--ink);font:17px/1.55 Instrument,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Fraunces F",Georgia,serif;font-weight:900;letter-spacing:-.015em;line-height:1;margin:0;text-wrap:balance}
 h2{font-size:clamp(44px,6.4vw,80px)}p{margin:0;max-width:58ch}a{color:inherit}
 .band{padding:clamp(56px,7vw,100px) max(5vw,18px)}.in{max-width:1160px;margin:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border:0;border-radius:99px;background:var(--dough);color:var(--ink);font:700 17px/1.2 "Instrument Sans","Segoe UI",sans-serif;text-decoration:none;cursor:pointer}.btn:hover{background:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border:0;border-radius:99px;background:var(--dough);color:var(--ink);font:700 17px/1.2 Instrument,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer}.btn:hover{background:#fff}
 .btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffff99}.btn.alt:hover{background:#fff;color:var(--ink)}
 :focus-visible{outline:3px solid var(--ham);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
-
-<style>
-.note{background:#000;color:#fff;text-align:center;font-size:14px;padding:7px 16px;position:relative;z-index:3}.note p{max-width:none}
 .top{position:relative;overflow:hidden;color:#fff;background:var(--char)}
-.photo{position:absolute;right:max(-60px,calc(50vw - 760px));top:50%;width:min(800px,62vw);aspect-ratio:1;transform:translateY(-50%);background:url(pizzeria-p.avif) center/cover;-webkit-mask:linear-gradient(90deg,#0000,#000 22%,#000 86%,#0000),linear-gradient(#0000,#000 9%,#000 91%,#0000);mask:linear-gradient(90deg,#0000,#000 22%,#000 86%,#0000),linear-gradient(#0000,#000 9%,#000 91%,#0000);-webkit-mask-composite:source-in;mask-composite:intersect}
-.top::after{content:"";position:absolute;inset:auto 0 0;height:110px;background:linear-gradient(#120f0d00,#120f0d)}.hero{z-index:1}
+.photo{position:absolute;right:max(-150px,calc(50vw - 860px));bottom:0;width:min(840px,62vw);aspect-ratio:1}.photo img{display:block;width:100%;height:100%;transform:rotate(var(--obr,0deg))}
+.hero{z-index:1}
 header{position:sticky;top:0;z-index:4;background:var(--char);color:#fff;padding:10px max(5vw,18px)}header .in{display:flex;align-items:center;gap:28px}
-header b{font:900 32px/1 Fraunces,Georgia,serif;margin-right:auto;color:var(--dough)}header nav{display:flex;gap:26px}header nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}header nav a:hover{text-decoration:underline;text-underline-offset:6px}
+header b{font:900 32px/1 "Fraunces F",Georgia,serif;margin-right:auto;color:var(--dough)}header nav{display:flex;gap:26px}header nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}header nav a:hover{text-decoration:underline;text-underline-offset:6px}
 header .btn{background:#120f0d;color:#fff;box-shadow:inset 0 0 0 2px #ffffff99}header .btn:hover{background:#fff;color:var(--ink)}
 .hero{position:relative;padding:0 max(5vw,18px)}.hero .in{min-height:min(680px,78vh);display:grid;align-content:center;padding-bottom:50px}
 .hero h1{font-size:clamp(58px,8.4vw,124px);line-height:.9;max-width:4.6em}.hero p{font-size:20px;margin:26px 0 30px;max-width:31ch}
 .go{display:flex;flex-wrap:wrap;gap:12px}.hero .open{font-size:17px;font-weight:600;margin:26px 0 0;color:var(--dough)}
-@media(max-width:760px){header nav,header .btn{display:none}header{padding:14px 18px}
-.photo{position:relative;right:auto;top:auto;width:100%;aspect-ratio:auto;height:min(100vw,58vh);transform:none;-webkit-mask:linear-gradient(#000 72%,#0000);mask:linear-gradient(#000 72%,#0000)}
-.hero .in{min-height:0;margin-top:-36px;padding-bottom:52px}.hero h1{font-size:clamp(58px,18vw,84px)}.hero p{font-size:18px;margin:18px 0 24px}.hero .alt{display:none}}
+header b,header .btn{white-space:nowrap}@media(max-width:900px){header nav{display:none}}
+@media(max-width:760px){header .btn{display:none}header{padding:14px 18px}
+.photo{position:relative;right:auto;bottom:auto;width:116vw;margin:-34vw 0 0 14vw}
+.hero .in{min-height:0;padding:30px 0 52px}.hero h1{font-size:clamp(58px,18vw,84px)}.hero p{font-size:18px;margin:18px 0 24px}.hero .alt{display:none}}
+.craft{color:#fff;padding-block:clamp(40px,5vw,72px)}.craft .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,5vw,72px)}
+.craft b{display:block;font:900 clamp(38px,4.8vw,64px)/1 "Fraunces F",Georgia,serif;letter-spacing:-.015em;color:var(--dough);margin-bottom:12px;white-space:nowrap}.craft p{font-size:17px;color:#e9e0d8;max-width:32ch}
+@media(max-width:760px){.craft .in{grid-template-columns:minmax(0,1fr);gap:26px}.craft b{margin-bottom:6px}}
+#menu{background:var(--dough)}
+.star{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 40px;align-items:end;margin:40px 0 14px;padding:0 0 30px;border-bottom:3px solid var(--ink)}
+.star h3{font-size:clamp(34px,5vw,62px)}.star b{font:900 clamp(44px,6.4vw,80px)/.85 "Fraunces F",Georgia,serif;white-space:nowrap}.star p{grid-column:1;font-size:19px;color:var(--soft);max-width:62ch}
+.card{columns:2;column-gap:clamp(36px,6vw,88px)}.card section{break-inside:avoid;padding-top:34px}
+.card h3{font-size:34px}.card h3+p{font-size:16px;color:var(--soft);margin:6px 0 8px}.card ul{list-style:none;margin:0;padding:0}
+.card li{display:grid;grid-template-columns:auto minmax(16px,1fr) auto;align-items:baseline;gap:0 10px;padding:11px 0}
+.card li b{font-size:20px;line-height:1.25;font-weight:700}.card li i{border-bottom:2px dotted #8d6535;transform:translateY(-4px)}.card li span{font:900 23px/1 "Fraunces F",Georgia,serif;white-space:nowrap}.card li small{grid-column:1/-1;font-size:16px;line-height:1.45;color:var(--soft);max-width:64ch}
+#menu .all{margin-top:38px;color:var(--soft);font-size:16px}
+#menu :focus-visible{outline-color:var(--ink)}
+@media(max-width:760px){.card{columns:1}.star{grid-template-columns:minmax(0,1fr)}.card li b{font-size:19px}}
+#lunch{background:#2c4420;color:#fff}.deal{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:center}.deal p{font-size:19px;margin-top:18px;max-width:46ch;color:#e6eddd}
+.deal b{font:900 clamp(64px,10vw,128px)/.85 "Fraunces F",Georgia,serif;letter-spacing:-.02em;color:var(--dough);white-space:nowrap}
+@media(max-width:640px){.deal{grid-template-columns:minmax(0,1fr)}}
+#stolik{background:var(--ham)}.two{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px clamp(32px,6vw,88px);align-items:start}
+.two p{margin-top:20px;font-size:19px;max-width:32ch}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}form .w{grid-column:1/-1}label{display:block;font-weight:600;font-size:15px}
+input,select{display:block;width:100%;min-height:52px;margin-top:6px;padding:10px 14px;border:2px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink);font:16px Instrument,"Segoe UI",sans-serif}
+#stolik :focus-visible{outline-color:var(--ink)}form .btn{background:var(--ink);color:#fff}form .btn:hover{background:#3b2a1d}
+form #sent{font-weight:600;font-size:17px;margin:0;max-width:none}#sent:empty{display:none}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+#kontakt{color:#fff}.find{display:grid;grid-template-columns:1.1fr 1.2fr 1fr;gap:36px clamp(28px,5vw,72px);margin-top:40px}
+.find h3{font-size:25px;margin-bottom:12px;color:var(--dough)}.find .big{font:900 36px/1.1 "Fraunces F",Georgia,serif;white-space:nowrap;margin-bottom:10px}
+table{width:100%;border-collapse:collapse}td{padding:4px 0}td+td{text-align:right;font-weight:700}
+footer{border-top:1px solid #ffffff2e;color:#cbbfb5;padding:26px max(5vw,18px);font-size:15px}.bar{display:none}
+@media(max-width:760px){.find{grid-template-columns:minmax(0,1fr)}footer{padding-bottom:98px}.bar{position:fixed;inset:auto 0 0;z-index:6;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 16px max(10px,env(safe-area-inset-bottom,0px));background:var(--char)}.bar .btn{padding:10px}}
 </style>
-<div class="note"><p>Strona pokazowa. Lokal, menu, ceny i dane kontaktowe są wymyślone.</p></div>
+</head>
+<body>
+
+<aside class="fs-pasek" aria-label="Informacja o projekcie">Strona pokazowa. Lokal, menu, ceny i dane są wymyślone. <a href="/#kontakt">Chcę taką stronę</a></aside>
 <header><div class="in"><b>La Fiammella</b>
     <nav aria-label="Menu strony"><a href="#menu">Menu</a><a href="#lunch">Lunch</a><a href="#stolik">Rezerwacja</a><a href="#kontakt">Kontakt</a></nav>
-    <a class="btn" href="tel:+48425550123">42 555 01 23</a></div></header>
+    <a class="btn" href="/#kontakt" data-pokaz="tel">42 000 01 23</a></div></header>
+<main>
 <div class="top">
-  <div class="photo" role="img" aria-label="Pizza z mortadelą, burratą, pistacjami i bazylią na czarnym drewnianym stole"></div>
+  <div class="photo"><img id="pizza" src="/assets/img/pizza.svg" width="1000" height="1000" alt="Rysunek margherity z mozzarellą i bazylią" fetchpriority="high"></div>
   <section class="hero"><div class="in">
     <h1>Prosto z ognia</h1>
     <p>Neapolitańska pizza o puszystym, przyrumienionym brzegu i miękkim, sprężystym środku.</p>
@@ -52,98 +84,61 @@ header .btn{background:#120f0d;color:#fff;box-shadow:inset 0 0 0 2px #ffffff99}h
   </div></section>
 </div>
 
-<main>
-<style>
-.craft{color:#fff;padding-block:clamp(40px,5vw,72px)}.craft .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,5vw,72px)}
-.craft b{display:block;font:900 clamp(40px,5.4vw,68px)/1 Fraunces,Georgia,serif;letter-spacing:-.015em;color:var(--dough);margin-bottom:12px;white-space:nowrap}.craft p{font-size:17px;color:#e9e0d8;max-width:32ch}
-@media(max-width:760px){.craft .in{grid-template-columns:minmax(0,1fr);gap:26px}.craft b{margin-bottom:6px}}
-</style>
 <section class="band craft" aria-label="Nasze ciasto"><div class="in">
   <div><b>48 godzin</b><p>Tyle ciasto dojrzewa w chłodzie. Dzięki temu jest lekkie i pełne smaku.</p></div>
   <div><b>450 stopni</b><p>Tak gorący piec w mgnieniu oka rumieni brzeg i zostawia na nim ciemne plamki.</p></div>
   <div><b>90 sekund</b><p>I pizza trafia na Twój stół, jeszcze skwiercząca od sera.</p></div>
 </div></section>
 
-<style>
-#menu{background:var(--dough)}
-.star{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 40px;align-items:end;margin:40px 0 14px;padding:0 0 30px;border-bottom:3px solid var(--ink)}
-.star h3{font-size:clamp(34px,5vw,62px)}.star b{font:900 clamp(44px,6.4vw,80px)/.85 Fraunces,Georgia,serif;white-space:nowrap}.star p{grid-column:1;font-size:19px;color:var(--soft);max-width:62ch}
-.card{columns:2;column-gap:clamp(36px,6vw,88px)}.card section{break-inside:avoid;padding-top:34px}
-.card h3{font-size:34px}.card h3+p{font-size:16px;color:var(--soft);margin:6px 0 8px}.card ul{list-style:none;margin:0;padding:0}
-.card li{display:grid;grid-template-columns:auto minmax(16px,1fr) auto;align-items:baseline;gap:0 10px;padding:11px 0}
-.card li b{font-size:20px;line-height:1.25;font-weight:700}.card li i{border-bottom:2px dotted #8d6535;transform:translateY(-4px)}.card li span{font:900 23px/1 Fraunces,Georgia,serif;white-space:nowrap}.card li small{grid-column:1/-1;font-size:16px;line-height:1.45;color:var(--soft);max-width:64ch}
-#menu .all{margin-top:38px;color:var(--soft);font-size:16px}
-#menu :focus-visible{outline-color:var(--ink)}
-@media(max-width:760px){.card{columns:1}.star{grid-template-columns:minmax(0,1fr)}.card li b{font-size:19px}}
-</style>
 <section class="band" id="menu"><div class="in">
   <h2>Menu</h2>
-  <div class="star"><h3>La Mortadella</h3><b>46 zł</b><p>Nasza duma, ta ze zdjęcia. Płaty jedwabistej mortadeli, w sercu cała kremowa burrata, a na wierzchu pesto z prażonych pistacji, wiórki dojrzałego parmezanu i świeża bazylia.</p></div>
-  <div class="card" id="card"></div>
+  <div class="star"><h3>La Mortadella</h3><b>46 zł</b><p>Nasza duma. Płaty jedwabistej mortadeli, w sercu cała kremowa burrata, a na wierzchu pesto z prażonych pistacji, wiórki dojrzałego parmezanu i świeża bazylia.</p></div>
+  <div class="card">
+    <section><h3>Pizze rosse</h3><p>Na sosie z pomidorów San Marzano</p><ul><li><b>Margherita</b><i aria-hidden="true"></i><span>32 zł</span><small>rwana mozzarella fior di latte, pachnąca bazylia, złota oliwa</small></li><li><b>Diavola</b><i aria-hidden="true"></i><span>39 zł</span><small>pikantne salami spianata, ciągnąca się mozzarella, strużka miodu z chili</small></li><li><b>Napoletana</b><i aria-hidden="true"></i><span>36 zł</span><small>słone anchois, kapary, czarne oliwki i dzikie oregano</small></li><li><b>Prosciutto e funghi</b><i aria-hidden="true"></i><span>38 zł</span><small>delikatna szynka, pieczarki rumienione na maśle, mozzarella</small></li></ul></section>
+    <section><h3>Pizze bianche</h3><p>Bez sosu pomidorowego, za to pełne sera</p><ul><li><b>Quattro formaggi</b><i aria-hidden="true"></i><span>41 zł</span><small>kremowa gorgonzola, mozzarella, puszysta ricotta, zapieczony parmezan</small></li><li><b>Patate e rosmarino</b><i aria-hidden="true"></i><span>35 zł</span><small>cieniutkie plastry ziemniaka, rozmaryn, płatki soli morskiej</small></li><li><b>Pere e gorgonzola</b><i aria-hidden="true"></i><span>40 zł</span><small>soczysta gruszka, wyrazista gorgonzola, prażone orzechy włoskie</small></li></ul></section>
+    <section><h3>Antipasti</h3><p>Na dobry początek</p><ul><li><b>Focaccia</b><i aria-hidden="true"></i><span>16 zł</span><small>gorąca, chrupiąca, skropiona oliwą z rozmarynem</small></li><li><b>Burrata e pomodori</b><i aria-hidden="true"></i><span>34 zł</span><small>kremowe serce burraty na dojrzałych pomidorach, z grzanką z pieca</small></li><li><b>Olive calde</b><i aria-hidden="true"></i><span>18 zł</span><small>ciepłe oliwki w skórce pomarańczy i czosnku</small></li></ul></section>
+    <section><h3>Dolci</h3><p>Na słodki koniec</p><ul><li><b>Tiramisù</b><i aria-hidden="true"></i><span>22 zł</span><small>biszkopty nasączone espresso, chmura mascarpone, gorzkie kakao</small></li><li><b>Panna cotta</b><i aria-hidden="true"></i><span>19 zł</span><small>aksamitna śmietanka z wanilią i kwaskowe maliny</small></li></ul></section>
+    <section><h3>Bevande</h3><p>Do kieliszka i filiżanki</p><ul><li><b>Limonata</b><i aria-hidden="true"></i><span>14 zł</span><small>świeżo wyciskane cytryny, mięta, dużo lodu</small></li><li><b>Vino della casa</b><i aria-hidden="true"></i><span>17 zł</span><small>kieliszek wina domu, białego lub czerwonego</small></li><li><b>Espresso</b><i aria-hidden="true"></i><span>9 zł</span><small>krótkie, gęste, z orzechową pianką</small></li></ul></section>
+  </div>
   <p class="all">O alergeny zapytaj przy zamówieniu. Każdą pizzę zapakujemy też na wynos.</p>
 </div></section>
 
-<style>
-#lunch{background:#2c4420;color:#fff}.deal{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:center}.deal p{font-size:19px;margin-top:18px;max-width:46ch;color:#e6eddd}
-.deal b{font:900 clamp(64px,10vw,128px)/.85 Fraunces,Georgia,serif;letter-spacing:-.02em;color:var(--dough);white-space:nowrap}
-@media(max-width:640px){.deal{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="band" id="lunch"><div class="in deal">
   <div><h2>Pranzo, czyli lunch</h2><p>Od poniedziałku do piątku, między 12 a 16. Margherita, Napoletana albo Patate e rosmarino, a do niej szklanka domowej limonaty.</p></div><b>39 zł</b>
 </div></section>
 
-<style>
-#stolik{background:var(--ham)}.two{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px clamp(32px,6vw,88px);align-items:start}
-.two p{margin-top:20px;font-size:19px;max-width:32ch}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}form .w{grid-column:1/-1}label{display:block;font-weight:600;font-size:15px}
-input,select{display:block;width:100%;min-height:52px;margin-top:6px;padding:10px 14px;border:2px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink);font:16px "Instrument Sans","Segoe UI",sans-serif}
-#stolik :focus-visible{outline-color:var(--ink)}form .btn{background:var(--ink);color:#fff}form .btn:hover{background:#3b2a1d}
-form #sent{font-weight:600;font-size:17px;margin:0;max-width:none}#sent:empty{display:none}
-@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="band" id="stolik"><div class="in two">
   <div><h2>Zajmij stolik</h2><p>Oddzwonimy, żeby potwierdzić. Na dziś najszybciej zadzwoń.</p></div>
   <form id="ask">
     <label>Imię<input id="f-imie" name="imie" autocomplete="given-name" required></label>
     <label>Telefon<input id="f-tel" name="telefon" type="tel" autocomplete="tel" required></label>
     <label>Dzień<input id="f-data" name="data" type="date" required></label>
-    <label>Godzina<select id="f-godz" name="godzina"></select></label>
+    <label>Godzina<select id="f-godz" name="godzina"><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option selected>18:00</option><option>19:00</option><option>20:00</option><option>21:00</option></select></label>
     <label class="w">Liczba osób<input id="f-osoby" name="osoby" type="number" min="1" max="20" value="2" required></label>
     <button class="btn w">Wyślij rezerwację</button><p class="w" id="sent" role="status"></p>
   </form>
 </div></section>
 
-<style>
-#kontakt{color:#fff}.find{display:grid;grid-template-columns:1.1fr 1.2fr 1fr;gap:36px clamp(28px,5vw,72px);margin-top:40px}
-.find h3{font-size:25px;margin-bottom:12px;color:var(--dough)}.find .big{font:900 36px/1.1 Fraunces,Georgia,serif;white-space:nowrap;margin-bottom:10px}
-table{width:100%;border-collapse:collapse}td{padding:4px 0}td+td{text-align:right;font-weight:700}
-footer{border-top:1px solid #ffffff2e;color:#cbbfb5;padding:26px max(5vw,18px);font-size:15px}.bar{display:none}
-@media(max-width:760px){.find{grid-template-columns:minmax(0,1fr)}footer{padding-bottom:98px}.bar{position:fixed;inset:auto 0 0;z-index:6;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 16px max(10px,env(safe-area-inset-bottom,0px));background:var(--char)}.bar .btn{padding:10px}}
-</style>
 <section class="band" id="kontakt"><div class="in"><h2>Wpadnij na pizzę</h2><div class="find">
-  <div><h3>Telefon</h3><p class="big"><a href="tel:+48425550123">42 555 01 23</a></p><p>Zamówienia na wynos i rezerwacje.</p></div>
+  <div><h3>Telefon</h3><p class="big"><a href="/#kontakt" data-pokaz="tel">42 000 01 23</a></p><p>Zamówienia na wynos i rezerwacje.</p></div>
   <div><h3>Godziny</h3><table><tr><td>Niedziela–czwartek</td><td>12–22</td></tr><tr><td>Piątek i sobota</td><td>12–24</td></tr></table></div>
-  <div><h3>Adres</h3><p>ul. Ogniowa 8, Łódź</p><p>Na prawdziwej stronie będzie tu mapa Google z trasą.</p></div>
+  <div><h3>Adres</h3><p>ul. Ogniowa 8, Łódź</p><p><a href="/#kontakt" data-pokaz="mapa">Pokaż trasę</a></p></div>
 </div></div></section>
 </main>
-<footer><div class="in">Pizzeria La Fiammella. Strona pokazowa, lokal nie istnieje.</div></footer>
-<div class="bar"><a class="btn" href="tel:+48425550123">Zadzwoń</a><a class="btn alt" href="#stolik">Zarezerwuj</a></div>
+<footer><div class="in">Pizzeria La Fiammella. Strona pokazowa, lokal nie istnieje. Projekt: <a href="/">Fronton Studio</a></div></footer>
+<nav class="bar" aria-label="Szybki kontakt"><a class="btn" href="/#kontakt" data-pokaz="tel">Zadzwoń</a><a class="btn alt" href="#stolik">Zarezerwuj</a></nav>
 
 <script>
 {
 const $=i=>document.getElementById(i);
-const menu=[
-['Pizze rosse','Na sosie z pomidorów San Marzano',[['Margherita','32 zł','rwana mozzarella fior di latte, pachnąca bazylia, złota oliwa'],['Diavola','39 zł','pikantne salami spianata, ciągnąca się mozzarella, strużka miodu z chili'],['Napoletana','36 zł','słone anchois, kapary, czarne oliwki i dzikie oregano'],['Prosciutto e funghi','38 zł','delikatna szynka, pieczarki rumienione na maśle, mozzarella']]],
-['Pizze bianche','Bez sosu pomidorowego, za to pełne sera',[['Quattro formaggi','41 zł','kremowa gorgonzola, mozzarella, puszysta ricotta, zapieczony parmezan'],['Patate e rosmarino','35 zł','cieniutkie plastry ziemniaka, rozmaryn, płatki soli morskiej'],['Pere e gorgonzola','40 zł','soczysta gruszka, wyrazista gorgonzola, prażone orzechy włoskie']]],
-['Antipasti','Na dobry początek',[['Focaccia','16 zł','gorąca, chrupiąca, skropiona oliwą z rozmarynem'],['Burrata e pomodori','34 zł','kremowe serce burraty na dojrzałych pomidorach, z grzanką z pieca'],['Olive calde','18 zł','ciepłe oliwki w skórce pomarańczy i czosnku']]],
-['Dolci','Na słodki koniec',[['Tiramisù','22 zł','biszkopty nasączone espresso, chmura mascarpone, gorzkie kakao'],['Panna cotta','19 zł','aksamitna śmietanka z wanilią i kwaskowe maliny']]],
-['Bevande','Do kieliszka i filiżanki',[['Limonata','14 zł','świeżo wyciskane cytryny, mięta, dużo lodu'],['Vino della casa','17 zł','kieliszek wina domu, białego lub czerwonego'],['Espresso','9 zł','krótkie, gęste, z orzechową pianką']]]];
-$('card').innerHTML=menu.map(([k,o,v])=>`<section><h3>${k}</h3><p>${o}</p><ul>${v.map(d=>`<li><b>${d[0]}</b><i></i><span>${d[1]}</span><small>${d[2]}</small></li>`).join('')}</ul></section>`).join('');
-$('f-godz').innerHTML=[12,13,14,15,16,17,18,19,20,21].map(h=>`<option${h===18?' selected':''}>${h}:00</option>`).join('');
 const n=new Date(),d=n.getDay(),to=d===5||d===6?24:22;if(n.getHours()>=12&&n.getHours()<to)$('open').textContent=`Teraz otwarte, dziś do ${to}:00`;
+// najwcześniejszy dzień rezerwacji to dziś
+$('f-data').min=new Date(n-n.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+// pizza obraca się lekko razem z przewijaniem
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let t=0;addEventListener('scroll',()=>{t||(t=requestAnimationFrame(()=>{t=0;$('pizza').style.setProperty('--obr',Math.min(scrollY,1200)/14+'deg')}))},{passive:true})}
 $('ask').addEventListener('submit',e=>{e.preventDefault();e.target.reset();$('sent').textContent='To wersja pokazowa, więc nic nie zostało wysłane. Na gotowej stronie rezerwacja trafi na e-mail lokalu.'});
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script src="/assets/pokaz.js" defer></script>
 </body>
 </html>

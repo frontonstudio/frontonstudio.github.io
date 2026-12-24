@@ -2,94 +2,140 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wulkanizacja Lewar</title>
-<meta name="claude:search" content="Prosta przykładowa strona małego warsztatu wulkanizacyjnego w Krakowie, zrobiona jako projekt do portfolio. Nazwa i telefon na górze, krótka lista usług z cenami, godziny otwarcia i dojazd. Strona serwisu opon, wizytówka wulkanizacji.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wulkanizacja Lewar | projekt pokazowy Fronton Studio</title>
+<meta name="description" content="Projekt pokazowy strony warsztatu wulkanizacyjnego: kalkulator ceny, pełny cennik, godziny otwarcia i telefon na górze.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="robots" content="noindex, follow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23262a2e'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-size='20' font-weight='800' font-family='Arial,sans-serif' fill='%23ff6a13'%3EL%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/pokaz.css">
+<meta name="theme-color" content="#262a2e">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#16181a);--ink:light-dark(#1a1a1a,#e8e8e6);--mute:light-dark(#666,#9a9c9e);--line:light-dark(#e2e2e2,#2e3134);--top:#1c1e21;--red:#c4472c}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--beton:#e6e7e4;--jasny:#f5f5f3;--graf:#262a2e;--mute:#565b60;--org:#ff6a13;--linia:#c9cbc7}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Arial,Helvetica,sans-serif;overflow-x:clip}
-.w{max-width:760px;margin:0 auto;padding:0 18px}
-h2{font-size:22px;margin:0 0 12px}
-a{color:inherit}
-section{padding:30px 0;border-bottom:1px solid var(--line)}
-table{width:100%;border-collapse:collapse}
-td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
-td:last-child{text-align:right;white-space:nowrap;padding-left:16px;font-weight:bold}
-.tel{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:bold;font-size:18px;padding:12px 18px;border-radius:4px}
-:focus-visible{outline:3px solid #e0b15a;outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--beton);color:var(--graf);font:17px/1.55 Instrument,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,.duze{font-family:"Sofia XC","Arial Narrow",sans-serif;font-weight:900;line-height:.88;margin:0;letter-spacing:-.005em}
+h2{font-size:clamp(48px,6vw,84px)}p{margin:0}a{color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 max(20px,3vw)}
+:focus-visible{outline:3px solid var(--graf);outline-offset:3px}
+.tel{display:inline-flex;align-items:center;min-height:60px;padding:8px 26px;background:var(--org);color:#1a1207;text-decoration:none;font:800 30px/1 "Sofia XC","Arial Narrow",sans-serif;font-variant-numeric:tabular-nums}
+.tel:hover{background:var(--graf);color:#fff}
+header{position:relative;overflow:clip;display:flow-root}
+header .w{position:relative;z-index:1;display:grid;align-content:center;min-height:min(700px,82vh);padding-block:56px}
+h1{font-size:clamp(64px,9vw,134px)}h1 span{display:block}
+.wst{font-size:20px;max-width:34ch;margin:26px 0 30px}
+.stan{max-width:34ch;text-wrap:balance;font-weight:600;margin-top:18px}
+.opona{position:absolute;top:50%;right:max(-190px,calc(50vw - 860px));width:min(860px,66vw);aspect-ratio:1;transform:translateY(-50%)}
+.opona svg{display:block;width:100%;height:100%;transform:rotate(var(--obr,0deg))}
+.kalk{background:var(--graf);color:#fff;padding:clamp(56px,7vw,96px) 0}
+.kalk .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px clamp(36px,6vw,90px);align-items:end}
+.kalk h2{grid-column:1/-1}
+fieldset{border:0;margin:0 0 26px;padding:0}legend{padding:0;font-weight:600;margin-bottom:10px}
+.wyb{display:flex;flex-wrap:wrap;gap:8px}
+.wyb label{position:relative;cursor:pointer}
+.wyb input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.wyb span{display:flex;align-items:center;min-height:50px;padding:8px 18px;border:2px solid #6a7076;font-weight:600}
+.wyb input:checked+span{background:#fff;color:var(--graf);border-color:#fff}
+.wyb input:focus-visible+span{outline:3px solid var(--org);outline-offset:3px}
+.wynik{border-left:10px solid var(--org);padding-left:26px}
+.duze{font-size:clamp(76px,8.6vw,122px);font-variant-numeric:tabular-nums;display:block;white-space:nowrap}
+.wynik p{color:#cfd3d6;margin-top:14px;max-width:32ch}
+.cen{padding:clamp(56px,7vw,96px) 0}.dwa{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:56px clamp(36px,6vw,90px)}
+table{width:100%;border-collapse:collapse;margin-top:26px}td{padding:12px 0;border-bottom:1px solid var(--linia);vertical-align:baseline}
+td:last-child{text-align:right;white-space:nowrap;padding-left:18px;font-weight:700;font-variant-numeric:tabular-nums}
+tr.dzis td{border-bottom-color:var(--org);box-shadow:inset 0 -2px var(--org);font-weight:700}
+.ps{color:var(--mute);font-size:15px;margin-top:14px}
+.doj{margin-top:44px}.doj h2{font-size:clamp(38px,4vw,54px);margin-bottom:14px}.doj a{font-weight:600;text-underline-offset:4px}
+footer{background:var(--graf);color:#c4c8cb;font-size:15px;padding:26px 0}footer a{color:#fff}
+.dol{display:none}
+@media(max-width:820px){
+ header .w{min-height:0;padding-block:30px 40px}h1{font-size:clamp(60px,20.6vw,150px)}
+ .opona{position:relative;top:auto;right:auto;transform:none;width:120vw;margin:-4vw 0 -56vw 12vw}
+ .kalk .w,.dwa{grid-template-columns:minmax(0,1fr)}.duze{font-size:clamp(76px,23vw,150px)}
+ footer{padding-bottom:104px}
+ .dol{display:block;position:fixed;inset:auto 0 0;z-index:5;padding:10px 16px max(10px,env(safe-area-inset-bottom,0px));background:var(--graf)}.dol .tel{width:100%;justify-content:center;min-height:54px}.dol .tel:hover{background:var(--org);color:#1a1207}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-
-<style>
-header{background:var(--top);color:#eee;padding:26px 0 28px}
-header h1{font-size:30px;margin:0 0 4px}
-header p{margin:0 0 18px;color:#bbb}
-</style>
+<aside class="fs-pasek" aria-label="Informacja o projekcie">Strona pokazowa. Warsztat, ceny i dane są wymyślone. <a href="/#kontakt">Chcę taką stronę</a></aside>
 <header>
   <div class="w">
-    <h1>Wulkanizacja Lewar</h1>
-    <p>ul. Warsztatowa 7, Kraków-Podgórze</p>
-    <a class="tel" href="tel:+48123456789">Zadzwoń: 12 345 67 89</a>
+    <h1><span>Wulkanizacja</span> <span>Lewar</span></h1>
+    <p class="wst">Opony, felgi i wyważanie. Osobowe, SUV-y i dostawcze. Kraków-Podgórze, ul. Warsztatowa 7.</p>
+    <div><a class="tel" href="/#kontakt" data-pokaz="tel">12 000 67 89</a></div>
+    <p class="stan" id="stan">Poniedziałek–piątek 8–18, sobota 8⁠–⁠14</p>
   </div>
+  <div class="opona" aria-hidden="true"><svg id="kolo" viewBox="0 0 600 600">
+    <circle cx="300" cy="300" r="278" fill="none" stroke="#262a2e" stroke-width="30" stroke-dasharray="22 5.29"/>
+    <circle cx="300" cy="300" r="268" fill="#262a2e"/>
+    <circle cx="300" cy="300" r="250" fill="none" stroke="#4a5056" stroke-width="2"/>
+    <circle cx="300" cy="300" r="194" fill="none" stroke="#4a5056" stroke-width="2"/>
+    <path id="luk" fill="none" d="M300 509a209 209 0 1 1 .1 0"/>
+    <text font-family="Sofia XC,Arial Narrow,sans-serif" font-weight="800" font-size="37" fill="#e6e7e4"><textPath href="#luk" textLength="1290">LEWAR   205/55 R16 91V   KRAKÓW PODGÓRZE   LEWAR   225/45 R17 94W   WYWAŻONE</textPath></text>
+    <circle cx="300" cy="300" r="178" fill="#c9cbc7"/><circle cx="300" cy="300" r="164" fill="#3a3f44"/>
+    <g fill="#f5f5f3"><path transform="rotate(0 300 300)" d="M268 268 278 128h44l10 140Z"/><path transform="rotate(72 300 300)" d="M268 268 278 128h44l10 140Z"/><path transform="rotate(144 300 300)" d="M268 268 278 128h44l10 140Z"/><path transform="rotate(216 300 300)" d="M268 268 278 128h44l10 140Z"/><path transform="rotate(288 300 300)" d="M268 268 278 128h44l10 140Z"/><circle cx="300" cy="300" r="62"/></g>
+    <circle cx="300" cy="300" r="178" fill="none" stroke="#f5f5f3" stroke-width="13"/>
+    <g fill="#262a2e"><circle cx="320.0" cy="272.5" r="6.5"/><circle cx="332.3" cy="310.5" r="6.5"/><circle cx="300.0" cy="334.0" r="6.5"/><circle cx="267.7" cy="310.5" r="6.5"/><circle cx="280.0" cy="272.5" r="6.5"/></g><circle cx="300" cy="300" r="19" fill="#ff6a13"/>
+  </svg></div>
 </header>
-
-<section>
-  <div class="w">
-    <p style="margin:0">Wymiana i naprawa opon, wyważanie, prostowanie felg. Osobowe, SUV-y i dostawcze. W sezonie najlepiej zadzwonić wcześniej i umówić godzinę.</p>
+<main>
+<section class="kalk"><form class="w" id="k">
+  <h2>Ile zapłacisz?</h2>
+  <div>
+    <fieldset><legend>Co robimy?</legend><div class="wyb">
+      <label><input type="radio" name="co" value="opony" checked><span>Wymiana opon z wyważeniem</span></label>
+      <label><input type="radio" name="co" value="kola"><span>Wymiana gotowych kół</span></label>
+    </div></fieldset>
+    <fieldset id="roz"><legend>Rozmiar felgi</legend><div class="wyb">
+      <label><input type="radio" name="fel" value="140" checked><span>do 16 cali</span></label>
+      <label><input type="radio" name="fel" value="190"><span>17–19 cali</span></label>
+    </div></fieldset>
+    <fieldset style="margin:0"><legend>Co jeszcze?</legend><div class="wyb">
+      <label><input type="checkbox" name="prz" value="120"><span>Przechowanie opon na sezon</span></label>
+      <label><input type="checkbox" name="tpms" value="50"><span>Czujniki ciśnienia</span></label>
+    </div></fieldset>
   </div>
-</section>
-
-<section>
-  <div class="w">
-    <h2>Cennik</h2>
-    <table>
-      <tr><td>Wymiana kół, komplet</td><td>80 zł</td></tr>
-      <tr><td>Wymiana opon z wyważeniem, komplet, felgi do 16"</td><td>od 140 zł</td></tr>
-      <tr><td>Wymiana opon z wyważeniem, komplet, felgi 17–19"</td><td>od 190 zł</td></tr>
-      <tr><td>Naprawa przebicia</td><td>od 40 zł</td></tr>
-      <tr><td>Wyważanie, 1 koło</td><td>20 zł</td></tr>
-      <tr><td>Prostowanie felgi stalowej</td><td>od 60 zł</td></tr>
-      <tr><td>Prostowanie felgi aluminiowej</td><td>od 120 zł</td></tr>
-      <tr><td>Przechowanie opon na sezon</td><td>120 zł</td></tr>
-      <tr><td>Czujniki ciśnienia (TPMS)</td><td>od 50 zł</td></tr>
-    </table>
-    <p style="color:var(--mute);font-size:14px;margin:12px 0 0">Run-flaty i niski profil wycena na miejscu.</p>
-  </div>
-</section>
-
-<section>
-  <div class="w">
-    <h2>Godziny otwarcia</h2>
-    <table>
-      <tr><td>Poniedziałek – piątek</td><td>8:00 – 18:00</td></tr>
-      <tr><td>Sobota</td><td>8:00 – 14:00</td></tr>
-      <tr><td>Niedziela</td><td>nieczynne</td></tr>
-    </table>
-    <p style="color:var(--mute);font-size:14px;margin:12px 0 0">W sezonie (marzec–kwiecień, październik–listopad) pon.–sob. 7:00–20:00.</p>
-  </div>
-</section>
-
-<section>
-  <div class="w">
-    <h2>Dojazd</h2>
-    <p style="margin:0 0 14px">ul. Warsztatowa 7, Kraków-Podgórze. Wjazd od podwórka, brama obok myjni.</p>
-    <a href="https://www.google.com/maps/search/?api=1&query=Warsztatowa+7+Krak%C3%B3w">Pokaż w Google Maps</a>
-  </div>
-</section>
-
-<style>
-footer{padding:22px 0 30px;color:var(--mute);font-size:13px}
-</style>
-<footer>
-  <div class="w">
-    Wulkanizacja Lewar, tel. 12 345 67 89<br>
-    Projekt przykładowy Fronton Studio. Warsztat, adres, telefon i ceny są wymyślone.
-  </div>
-</footer>
-
+  <div class="wynik"><output class="duze" id="suma">od 140 zł</output><p id="opis">Komplet 4 opon z wyważeniem, felgi do 16 cali.</p></div>
+</form></section>
+<section class="cen"><div class="w dwa">
+  <div><h2>Cennik</h2><table>
+    <tr><td>Wymiana kół, komplet</td><td>80 zł</td></tr>
+    <tr><td>Wymiana opon z wyważeniem, komplet, do 16 cali</td><td>od 140 zł</td></tr>
+    <tr><td>Wymiana opon z wyważeniem, komplet, 17–19 cali</td><td>od 190 zł</td></tr>
+    <tr><td>Naprawa przebicia</td><td>od 40 zł</td></tr>
+    <tr><td>Wyważanie, 1 koło</td><td>20 zł</td></tr>
+    <tr><td>Prostowanie felgi stalowej</td><td>od 60 zł</td></tr>
+    <tr><td>Prostowanie felgi aluminiowej</td><td>od 120 zł</td></tr>
+    <tr><td>Przechowanie opon na sezon</td><td>120 zł</td></tr>
+    <tr><td>Czujniki ciśnienia (TPMS)</td><td>od 50 zł</td></tr></table>
+    <p class="ps">Opony run-flat i niski profil wyceniamy na miejscu.</p></div>
+  <div><h2>Godziny</h2><table id="godz">
+    <tr><td>Poniedziałek–piątek</td><td>8:00–18:00</td></tr><tr><td>Sobota</td><td>8:00–14:00</td></tr><tr><td>Niedziela</td><td>nieczynne</td></tr></table>
+    <p class="ps">W sezonie (marzec–kwiecień i październik–listopad) od poniedziałku do soboty 7:00–20:00.</p>
+    <div class="doj"><h2>Dojazd</h2><p>ul. Warsztatowa 7, Kraków-Podgórze. Wjazd od podwórka, brama obok myjni.</p><p style="margin-top:10px"><a href="/#kontakt" data-pokaz="mapa">Pokaż trasę</a></p></div></div>
+</div></section>
+</main>
+<footer><div class="w">Wulkanizacja Lewar. Strona pokazowa, warsztat nie istnieje. Projekt: <a href="/">Fronton Studio</a></div></footer>
+<nav class="dol" aria-label="Szybki kontakt"><a class="tel" href="/#kontakt" data-pokaz="tel">Zadzwoń</a></nav>
+<script>
+{
+const $=i=>document.getElementById(i),f=$('k');
+const licz=()=>{const d=new FormData(f),op=d.get('co')==='opony';$('roz').disabled=!op;$('roz').style.opacity=op?1:.35;
+const r=op?+d.get('fel'):80,s=r+(+d.get('prz')||0)+(+d.get('tpms')||0);
+$('suma').textContent=(op||d.get('tpms')?'od ':'')+s+' zł';
+$('opis').textContent=(op?'Komplet 4 opon z wyważeniem, felgi '+(d.get('fel')==='140'?'do 16':'17–19')+' cali':'Komplet 4 gotowych kół')+(d.get('prz')?', przechowanie na sezon':'')+(d.get('tpms')?', czujniki ciśnienia':'')+'.'};
+f.addEventListener('input',licz);f.addEventListener('submit',e=>e.preventDefault());licz();
+const n=new Date(),d=n.getDay(),m=n.getMonth()+1,g=n.getHours(),sez=[3,4,10,11].includes(m),o=d===0?null:sez?[7,20]:d===6?[8,14]:[8,18];
+$('godz').rows[d===0?2:d===6?1:0].className='dzis';
+$('stan').textContent=o&&g>=o[0]&&g<o[1]?'Teraz otwarte, dziś do '+o[1]+':00':o&&g<o[0]?'Zamknięte, otwieramy dziś o '+o[0]+':00':'Zamknięte. Poniedziałek–piątek 8–18, sobota 8⁠–⁠14';
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let t=0;addEventListener('scroll',()=>{t||(t=requestAnimationFrame(()=>{t=0;$('kolo').style.setProperty('--obr',Math.min(scrollY,1400)/6+'deg')}))},{passive:true})}
+}
+</script>
+<script src="/assets/pokaz.js" defer></script>
 </body>
 </html>

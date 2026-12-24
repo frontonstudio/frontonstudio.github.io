@@ -1,0 +1,12 @@
+/* Wspólny pasek i okienko na stronach pokazowych */
+.fs-pasek{margin:0;max-width:none;background:#15171a;color:#fff;font:500 14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;text-align:center;padding:9px 16px;position:relative;z-index:9}
+.fs-pasek a{color:#ffc94d;font-weight:600;text-underline-offset:3px;white-space:nowrap}
+.fs-okno{border:0;padding:0;width:min(420px,calc(100vw - 36px));background:#fff;color:#15171a;font:400 17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.fs-okno::backdrop{background:rgba(10,14,30,.62)}
+.fs-okno div{padding:28px 26px 26px;border-top:8px solid #1238c9}
+.fs-okno h2{font:700 23px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:-.01em;margin:0 0 10px;color:#15171a}
+.fs-okno p{margin:0 0 22px;color:#454a52;max-width:none}
+.fs-okno .fs-guziki{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.fs-okno a,.fs-okno button{font:600 16px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;padding:14px 18px;border:0;border-radius:0;background:#1238c9;color:#fff;text-decoration:none;cursor:pointer;min-height:48px}
+.fs-okno button{background:#eceef2;color:#15171a}
+.fs-okno a:focus-visible,.fs-okno button:focus-visible{outline:3px solid #ffc94d;outline-offset:2px}

@@ -3,66 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Menu online z kodem QR – przykład | Fronton Studio</title>
+<title>Menu online z kodem QR, przykład | Fronton Studio</title>
 <meta name="description" content="Przykład menu online z kodem QR na stoliki dla kawiarni i restauracji. Gość skanuje kod telefonem i widzi kartę z cenami po polsku i angielsku.">
-<link rel="canonical" href="https://frontonstudio.pl/menu-qr.html">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;700&display=swap">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="robots" content="noindex, follow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%237c2b46'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-size='20' font-weight='800' font-family='Georgia,serif' fill='%23fff'%3EZ%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/pokaz.css">
+<meta name="theme-color" content="#7c2b46">
 <style>
 :root{--ink:#231f20;--muted:#6d6466;--line:#e6e1df;--plum:#7c2b46;--paper:#fff;--wall:#ecebe7}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:120px}
-body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif}
+body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.5 "Figtree F",system-ui,sans-serif}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--plum);outline-offset:2px;border-radius:4px}
-.info{margin:0;background:var(--ink);color:#f1eeee;font-size:14px;text-align:center;padding:9px 16px}
-.info a{color:#fff;font-weight:700}
 .uklad{max-width:1040px;margin:0 auto;padding:28px 20px 60px;display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:48px;align-items:start}
 .uklad>*{min-width:0}
 .menu{background:var(--paper);border-radius:22px;overflow:clip;box-shadow:0 1px 2px rgba(0,0,0,.06),0 18px 40px -28px rgba(35,31,32,.45)}
 .glowa{padding:26px 22px 14px}
 .glowa .gora{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.nazwa{font-family:"Young Serif",Georgia,serif;font-size:34px;line-height:1;margin:0}
+.nazwa{font-family:"Young Serif F",Georgia,serif;font-size:34px;line-height:1;margin:0}
 .adres{color:var(--muted);font-size:14px;margin:8px 0 0}
 .jezyk{display:inline-flex;border:1.5px solid var(--ink);border-radius:99px;overflow:hidden;flex:none}
-.jezyk button{font:700 13px Figtree,sans-serif;background:none;border:0;padding:6px 11px;cursor:pointer;color:var(--ink)}
+.jezyk button{font:700 13px "Figtree F",sans-serif;background:none;border:0;padding:10px 13px;cursor:pointer;color:var(--ink)}
 .jezyk button[aria-pressed=true]{background:var(--ink);color:#fff}
 nav.kat{position:sticky;top:0;z-index:2;background:var(--paper);display:flex;gap:8px;overflow-x:auto;padding:10px 22px 12px;border-bottom:1px solid var(--line);scrollbar-width:none}
 nav.kat::-webkit-scrollbar{display:none}
 nav.kat a{flex:none;text-decoration:none;font-weight:500;font-size:14px;padding:7px 13px;border-radius:99px;background:#f4f1f0}
 nav.kat a.on{background:var(--plum);color:#fff}
 section{padding:22px 22px 6px}
-h2{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:24px;margin:0;color:var(--plum)}
+h2{font-family:"Young Serif F",Georgia,serif;font-weight:400;font-size:24px;margin:0;color:var(--plum)}
 .notka{margin:2px 0 0;color:var(--muted);font-size:14px}
 ul{list-style:none;margin:10px 0 0;padding:0}
 li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
 li:first-child{border-top:0}
-.pr .al{max-width:7em;white-space:normal}
 .nz b{font-weight:500;display:block}
 .opis{display:block;color:var(--muted);font-size:14px;margin-top:2px}
 .pr{text-align:right;font-weight:700;white-space:nowrap}
 .al{display:block;font-weight:400;font-size:12px;color:var(--muted);margin-top:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .stopka{padding:18px 22px 26px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);margin-top:14px}
 .menu [lang=en]{display:none}
 html.en .menu [lang=en]{display:inline}
 html.en .menu [lang=pl]{display:none}
 /* prawa strona: dla właściciela */
-.dla h1{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:clamp(30px,4vw,42px);line-height:1.08;margin:6px 0 14px}
+.dla h1{font-family:"Young Serif F",Georgia,serif;font-weight:400;font-size:clamp(30px,4vw,42px);line-height:1.08;margin:6px 0 14px}
 .dla p{max-width:46ch;margin:0 0 14px}
 .stolik{display:flex;gap:22px;align-items:center;background:var(--paper);border-radius:14px;padding:22px;margin:26px 0;max-width:420px;border:1px solid var(--line)}
 .stolik svg{width:132px;height:132px;flex:none}
-.stolik b{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:21px;display:block;line-height:1.15}
+.stolik b{font-family:"Young Serif F",Georgia,serif;font-weight:400;font-size:21px;display:block;line-height:1.15}
 .stolik span{display:block;color:var(--muted);font-size:14px;margin-top:6px}
-.lista{margin:0 0 22px;padding-left:20px;max-width:46ch}
+.lista{list-style:disc;margin:0 0 22px;padding-left:20px;max-width:46ch}
 .lista li{display:list-item;border:0;padding:3px 0}
 .cena{font-size:18px;margin:0 0 18px}
 .cena b{font-size:26px}
-.btn{display:inline-block;background:var(--plum);color:#fff;text-decoration:none;font-weight:700;padding:14px 20px;border-radius:12px}
+.wiecej{margin:20px 0 0!important}.btn{display:inline-block;background:var(--plum);color:#fff;text-decoration:none;font-weight:700;padding:14px 20px;border-radius:12px}
 @media (max-width:820px){.uklad{grid-template-columns:1fr;gap:34px;padding:0 0 50px}.menu{border-radius:0;box-shadow:none}.dla{padding:0 20px}}
 </style>
 </head>
 <body>
-<p class="info">Przykład od <a href="/">Fronton Studio</a>. Kawiarnia, ceny i adres są wymyślone.</p>
+<aside class="fs-pasek" aria-label="Informacja o projekcie">Strona pokazowa. Kawiarnia i ceny są wymyślone. <a href="/#kontakt">Chcę takie menu</a></aside>
 <div class="uklad">
 <main class="menu">
   <header class="glowa">
@@ -72,29 +74,30 @@ html.en .menu [lang=pl]{display:none}
     </div>
     <p class="adres"><span lang="pl">Kawiarnia, otwarte codziennie 8–19</span><span lang="en">Café, open daily 8am–7pm</span></p>
   </header>
-  <nav class="kat" aria-label="Kategorie"><a href="#sniadania"><span lang="pl">Śniadania</span><span lang="en">Breakfast</span></a><a href="#kanapki"><span lang="pl">Kanapki i lunch</span><span lang="en">Sandwiches & lunch</span></a><a href="#ciasta"><span lang="pl">Ciasta</span><span lang="en">Cakes</span></a><a href="#kawa"><span lang="pl">Kawa</span><span lang="en">Coffee</span></a><a href="#inne"><span lang="pl">Herbata i inne</span><span lang="en">Tea & more</span></a></nav>
-  <section id="sniadania"><h2><span lang="pl">Śniadania</span><span lang="en">Breakfast</span></h2><p class="notka"><span lang="pl">do 12:00</span><span lang="en">until noon</span></p><ul><li><div class="nz"><b><span lang="pl">Jajecznica na maśle ze szczypiorkiem</span><span lang="en">Scrambled eggs with chives</span></b><span class="opis"><span lang="pl">3 jajka, pieczywo z piekarni Kołacz, masło</span><span lang="en">3 eggs, bread, butter</span></span></div><div class="pr">22 zł<span class="al" title="Alergeny">1, 3, 7</span></div></li><li><div class="nz"><b><span lang="pl">Szakszuka</span><span lang="en">Shakshuka</span></b><span class="opis"><span lang="pl">jajka w pomidorach z papryką, kolendra, chleb</span><span lang="en">eggs baked in tomato &amp; pepper sauce, bread</span></span></div><div class="pr">28 zł<span class="al" title="Alergeny">1, 3</span></div></li><li><div class="nz"><b><span lang="pl">Owsianka na mleku</span><span lang="en">Porridge</span></b><span class="opis"><span lang="pl">banan, masło orzechowe, prażone płatki migdałów</span><span lang="en">banana, peanut butter, toasted almonds</span></span></div><div class="pr">19 zł<span class="al" title="Alergeny">1, 5, 7, 8</span></div></li><li><div class="nz"><b><span lang="pl">Tost z twarożkiem</span><span lang="en">Toast with cottage cheese</span></b><span class="opis"><span lang="pl">twarożek z rzodkiewką, ogórek, koperek</span><span lang="en">radish cottage cheese, cucumber, dill</span></span></div><div class="pr">17 zł<span class="al" title="Alergeny">1, 7</span></div></li></ul></section><section id="kanapki"><h2><span lang="pl">Kanapki i lunch</span><span lang="en">Sandwiches & lunch</span></h2><ul><li><div class="nz"><b><span lang="pl">Kanapka z pieczonym schabem</span><span lang="en">Roast pork sandwich</span></b><span class="opis"><span lang="pl">chałka, ogórek kiszony, chrzan, rukola</span><span lang="en">challah, pickle, horseradish, rocket</span></span></div><div class="pr">26 zł<span class="al" title="Alergeny">1, 3, 10</span></div></li><li><div class="nz"><b><span lang="pl">Krem z dyni</span><span lang="en">Pumpkin soup</span></b><span class="opis"><span lang="pl">pestki dyni, grzanka</span><span lang="en">pumpkin seeds, crouton</span></span></div><div class="pr">18 zł<span class="al" title="Alergeny">1, 7, 9</span></div></li><li><div class="nz"><b><span lang="pl">Sałatka z kozim serem</span><span lang="en">Goat cheese salad</span></b><span class="opis"><span lang="pl">burak pieczony, orzechy włoskie, miód</span><span lang="en">roasted beetroot, walnuts, honey</span></span></div><div class="pr">31 zł<span class="al" title="Alergeny">7, 8</span></div></li></ul></section><section id="ciasta"><h2><span lang="pl">Ciasta</span><span lang="en">Cakes</span></h2><p class="notka"><span lang="pl">pieczemy na miejscu</span><span lang="en">baked here</span></p><ul><li><div class="nz"><b><span lang="pl">Sernik baskijski</span><span lang="en">Basque cheesecake</span></b></div><div class="pr">16 zł<span class="al" title="Alergeny">1, 3, 7</span></div></li><li><div class="nz"><b><span lang="pl">Szarlotka na ciepło z lodami</span><span lang="en">Warm apple pie with ice cream</span></b></div><div class="pr">17 zł<span class="al" title="Alergeny">1, 3, 7</span></div></li><li><div class="nz"><b><span lang="pl">Brownie bez mąki</span><span lang="en">Flourless brownie</span></b></div><div class="pr">14 zł<span class="al" title="Alergeny">3, 7, 8</span></div></li></ul></section><section id="kawa"><h2><span lang="pl">Kawa</span><span lang="en">Coffee</span></h2><p class="notka"><span lang="pl">mleko owsiane bez dopłaty</span><span lang="en">oat milk at no extra cost</span></p><ul><li><div class="nz"><b><span lang="pl">Espresso</span><span lang="en">Espresso</span></b></div><div class="pr">9 zł</div></li><li><div class="nz"><b><span lang="pl">Flat white</span><span lang="en">Flat white</span></b></div><div class="pr">14 zł<span class="al" title="Alergeny">7</span></div></li><li><div class="nz"><b><span lang="pl">Cappuccino</span><span lang="en">Cappuccino</span></b></div><div class="pr">13 zł<span class="al" title="Alergeny">7</span></div></li><li><div class="nz"><b><span lang="pl">Latte</span><span lang="en">Latte</span></b></div><div class="pr">14 zł<span class="al" title="Alergeny">7</span></div></li><li><div class="nz"><b><span lang="pl">Kawa z przelewu</span><span lang="en">Filter coffee</span></b><span class="opis"><span lang="pl">ziarno zmienia się co tydzień</span><span lang="en">beans change every week</span></span></div><div class="pr">13 zł</div></li></ul></section><section id="inne"><h2><span lang="pl">Herbata i inne</span><span lang="en">Tea & more</span></h2><ul><li><div class="nz"><b><span lang="pl">Herbata liściasta</span><span lang="en">Loose-leaf tea</span></b><span class="opis"><span lang="pl">czarna, zielona albo owocowa</span><span lang="en">black, green or fruit</span></span></div><div class="pr">11 zł</div></li><li><div class="nz"><b><span lang="pl">Kakao na mleku</span><span lang="en">Hot chocolate</span></b></div><div class="pr">13 zł<span class="al" title="Alergeny">7</span></div></li><li><div class="nz"><b><span lang="pl">Lemoniada domowa</span><span lang="en">Homemade lemonade</span></b><span class="opis"><span lang="pl">cytryna i mięta, 0,4 l</span><span lang="en">lemon and mint, 0.4 l</span></span></div><div class="pr">14 zł</div></li></ul></section>
+  <nav class="kat" aria-label="Kategorie"><a href="#sniadania"><span lang="pl">Śniadania</span><span lang="en">Breakfast</span></a><a href="#kanapki"><span lang="pl">Kanapki i lunch</span><span lang="en">Sandwiches &amp; lunch</span></a><a href="#ciasta"><span lang="pl">Ciasta</span><span lang="en">Cakes</span></a><a href="#kawa"><span lang="pl">Kawa</span><span lang="en">Coffee</span></a><a href="#inne"><span lang="pl">Herbata i inne</span><span lang="en">Tea &amp; more</span></a></nav>
+  <section id="sniadania"><h2><span lang="pl">Śniadania</span><span lang="en">Breakfast</span></h2><p class="notka"><span lang="pl">do 12:00</span><span lang="en">until noon</span></p><ul><li><div class="nz"><b><span lang="pl">Jajecznica na maśle ze szczypiorkiem</span><span lang="en">Scrambled eggs with chives</span></b><span class="opis"><span lang="pl">3 jajka, chleb na zakwasie, masło</span><span lang="en">3 eggs, bread, butter</span></span></div><div class="pr">22 zł<span class="al"><span class="vh"><span lang="pl">Alergeny: </span><span lang="en">Allergens: </span></span>1, 3, 7</span></div></li><li><div class="nz"><b><span lang="pl">Szakszuka</span><span lang="en">Shakshuka</span></b><span class="opis"><span lang="pl">jajka w pomidorach z papryką, kolendra, chleb</span><span lang="en">eggs baked in tomato &amp; pepper sauce, bread</span></span></div><div class="pr">28 zł<span class="al"><span class="vh"><span lang="pl">Alergeny: </span><span lang="en">Allergens: </span></span>1, 3</span></div></li><li><div class="nz"><b><span lang="pl">Owsianka na mleku</span><span lang="en">Porridge</span></b><span class="opis"><span lang="pl">banan, masło orzechowe, prażone płatki migdałów</span><span lang="en">banana, peanut butter, toasted almonds</span></span></div><div class="pr">19 zł<span class="al"><span class="vh"><span lang="pl">Alergeny: </span><span lang="en">Allergens: </span></span>1, 5, 7, 8</span></div></li><li><div class="nz"><b><span lang="pl">Tost z twarożkiem</span><span lang="en">Toast with cottage cheese</span></b><span class="opis"><span lang="pl">twarożek z rzodkiewką, ogórek, koperek</span><span lang="en">radish cottage cheese, cucumber, dill</span></span></div><div class="pr">17 zł<span class="al"><span class="vh"><span lang="pl">Alergeny: </span><span lang="en">Allergens: </span></span>1, 7</span></div></li></ul></section><section id="kanapki"><h2><span lang="pl">Kanapki i lunch</span><span lang="en">Sandwiches &amp; lunch</span></h2><ul><li><div class="nz"><b><span lang="pl">Kanapka z pieczonym schabem</span><span lang="en">Roast pork sandwich</span></b><span class="opis"><span lang="pl">chałka, ogórek kiszony, chrzan, rukola</span><span lang="en">challah, pickle, horseradish, rocket</span></span></div><div class="pr">26 zł<span class="al"><span class="vh"><span lang="pl">Alergeny: </span><span lang="en">Allergens: </span></span>1, 3, 10</span></div></li><li><div class="nz"><b><span lang="pl">Krem z dyni</span><span lang="en">Pumpkin soup</span></b><span class="opis"><span lang="pl">pestki dyni, grzanka</span><span lang="en">pumpkin seeds, crouton</span></span></div><div class="pr">18 zł<span class="al"><span class="vh"><span lang="pl">Alergeny: </span><span lang="en">Allergens: </span></span>1, 7, 9</span></div></li><li><div class="nz"><b><span lang="pl">Sałatka z kozim serem</span><span lang="en">Goat cheese salad</span></b><span class="opis"><span lang="pl">burak pieczony, orzechy włoskie, miód</span><span lang="en">roasted beetroot, walnuts, honey</span></span></div><div class="pr">31 zł<span class="al"><span class="vh"><span lang="pl">Alergeny: </span><span lang="en">Allergens: </span></span>7, 8</span></div></li></ul></section><section id="ciasta"><h2><span lang="pl">Ciasta</span><span lang="en">Cakes</span></h2><p class="notka"><span lang="pl">pieczemy na miejscu</span><span lang="en">baked here</span></p><ul><li><div class="nz"><b><span lang="pl">Sernik baskijski</span><span lang="en">Basque cheesecake</span></b></div><div class="pr">16 zł<span class="al"><span class="vh"><span lang="pl">Alergeny: </span><span lang="en">Allergens: </span></span>1, 3, 7</span></div></li><li><div class="nz"><b><span lang="pl">Szarlotka na ciepło z lodami</span><span lang="en">Warm apple pie with ice cream</span></b></div><div class="pr">17 zł<span class="al"><span class="vh"><span lang="pl">Alergeny: </span><span lang="en">Allergens: </span></span>1, 3, 7</span></div></li><li><div class="nz"><b><span lang="pl">Brownie bez mąki</span><span lang="en">Flourless brownie</span></b></div><div class="pr">14 zł<span class="al"><span class="vh"><span lang="pl">Alergeny: </span><span lang="en">Allergens: </span></span>3, 7, 8</span></div></li></ul></section><section id="kawa"><h2><span lang="pl">Kawa</span><span lang="en">Coffee</span></h2><p class="notka"><span lang="pl">mleko owsiane bez dopłaty</span><span lang="en">oat milk at no extra cost</span></p><ul><li><div class="nz"><b><span lang="pl">Espresso</span><span lang="en">Espresso</span></b></div><div class="pr">9 zł</div></li><li><div class="nz"><b><span lang="pl">Flat white</span><span lang="en">Flat white</span></b></div><div class="pr">14 zł<span class="al"><span class="vh"><span lang="pl">Alergeny: </span><span lang="en">Allergens: </span></span>7</span></div></li><li><div class="nz"><b><span lang="pl">Cappuccino</span><span lang="en">Cappuccino</span></b></div><div class="pr">13 zł<span class="al"><span class="vh"><span lang="pl">Alergeny: </span><span lang="en">Allergens: </span></span>7</span></div></li><li><div class="nz"><b><span lang="pl">Latte</span><span lang="en">Latte</span></b></div><div class="pr">14 zł<span class="al"><span class="vh"><span lang="pl">Alergeny: </span><span lang="en">Allergens: </span></span>7</span></div></li><li><div class="nz"><b><span lang="pl">Kawa z przelewu</span><span lang="en">Filter coffee</span></b><span class="opis"><span lang="pl">ziarno zmienia się co tydzień</span><span lang="en">beans change every week</span></span></div><div class="pr">13 zł</div></li></ul></section><section id="inne"><h2><span lang="pl">Herbata i inne</span><span lang="en">Tea &amp; more</span></h2><ul><li><div class="nz"><b><span lang="pl">Herbata liściasta</span><span lang="en">Loose-leaf tea</span></b><span class="opis"><span lang="pl">czarna, zielona albo owocowa</span><span lang="en">black, green or fruit</span></span></div><div class="pr">11 zł</div></li><li><div class="nz"><b><span lang="pl">Kakao na mleku</span><span lang="en">Hot chocolate</span></b></div><div class="pr">13 zł<span class="al"><span class="vh"><span lang="pl">Alergeny: </span><span lang="en">Allergens: </span></span>7</span></div></li><li><div class="nz"><b><span lang="pl">Lemoniada domowa</span><span lang="en">Homemade lemonade</span></b><span class="opis"><span lang="pl">cytryna i mięta, 0,4 l</span><span lang="en">lemon and mint, 0.4 l</span></span></div><div class="pr">14 zł</div></li></ul></section>
   <p class="stopka"><span lang="pl">Alergeny: 1 gluten, 3 jaja, 5 orzeszki ziemne, 7 mleko, 8 orzechy, 9 seler, 10 gorczyca. Zapytaj obsługę, jeśli masz alergię.</span><span lang="en">Allergens: 1 gluten, 3 eggs, 5 peanuts, 7 milk, 8 tree nuts, 9 celery, 10 mustard. Please ask our staff about allergies.</span></p>
 </main>
 <aside class="dla" aria-label="Dla właścicieli lokali">
   <h1>Menu w telefonie gościa, bez drukowania nowych kart</h1>
-  <p>Na stoliku stoi karteczka z kodem QR. Gość skanuje go aparatem i od razu widzi kartę z cenami, po polsku albo po angielsku. Żadnej aplikacji, żadnego PDF-a do przybliżania palcami.</p>
+  <p>Na stoliku stoi karteczka z kodem QR. Gość skanuje go aparatem i od razu widzi kartę z cenami, po polsku albo po angielsku. Niczego nie instaluje i nie powiększa PDF-a palcami.</p>
   <div class="stolik"><svg role="img" aria-label="Kod QR prowadzący do tego menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 174 174"><path transform="scale(6)" stroke="#231f20" d="M0 0.5h7m2 0h7m3 0h1m2 0h7m-29 1h1m5 0h1m4 0h2m1 0h2m1 0h1m4 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m4 0h2m4 0h4m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h2m1 0h2m4 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h3m1 0h6m1 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h1m4 0h3m2 0h2m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-17 1h1m2 0h1m1 0h1m1 0h2m-21 1h1m2 0h1m1 0h2m1 0h2m1 0h2m5 0h2m1 0h1m1 0h1m-22 1h3m2 0h4m5 0h1m3 0h1m1 0h1m2 0h1m2 0h1m-29 1h2m1 0h4m2 0h2m1 0h1m4 0h1m1 0h1m1 0h1m3 0h3m-26 1h1m2 0h1m4 0h1m3 0h2m2 0h4m1 0h2m1 0h2m-24 1h3m1 0h1m1 0h2m3 0h3m1 0h4m2 0h1m1 0h2m-29 1h2m5 0h1m1 0h1m1 0h2m6 0h3m-22 1h2m1 0h4m1 0h1m7 0h2m3 0h1m3 0h4m-27 1h4m2 0h1m4 0h2m1 0h5m1 0h1m1 0h2m1 0h1m-28 1h3m1 0h1m1 0h1m1 0h8m1 0h1m1 0h3m5 0h1m-24 1h1m2 0h1m4 0h1m8 0h3m1 0h1m2 0h1m-29 1h1m1 0h2m2 0h1m1 0h2m1 0h3m2 0h1m4 0h1m5 0h2m-27 1h1m1 0h2m2 0h1m1 0h1m1 0h2m2 0h3m1 0h2m1 0h1m3 0h2m-29 1h1m5 0h2m1 0h2m3 0h1m5 0h5m1 0h1m-19 1h2m2 0h2m2 0h1m3 0h1m3 0h1m1 0h3m-29 1h7m5 0h3m1 0h2m2 0h1m1 0h1m1 0h1m2 0h1m-28 1h1m5 0h1m1 0h2m1 0h1m1 0h1m1 0h1m4 0h1m3 0h3m-27 1h1m1 0h3m1 0h1m2 0h4m1 0h1m2 0h1m2 0h5m2 0h2m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h2m2 0h2m3 0h1m1 0h4m-28 1h1m1 0h3m1 0h1m3 0h1m1 0h1m4 0h1m1 0h1m1 0h1m2 0h3m1 0h1m-29 1h1m5 0h1m3 0h1m1 0h1m1 0h5m1 0h2m1 0h2m2 0h1m-28 1h7m1 0h1m1 0h6m1 0h2m1 0h6m1 0h1"/></svg><div><b>Zeskanuj i zobacz menu</b><span>Tak wygląda karteczka na stolik. Ten kod działa, możesz go zeskanować telefonem.</span></div></div>
   <ul class="lista">
-    <li>Zmiana ceny albo dania zajmuje nam kilka minut, karteczki na stolikach zostają te same.</li>
+    <li>Gdy zmienia się cena albo danie, karteczki na stolikach zostają te same.</li>
     <li>Menu po polsku i angielsku, z alergenami.</li>
     <li>Nie musisz kupować domeny ani mieć strony internetowej.</li>
     <li>Dostajesz plik z kodami QR gotowy do druku.</li>
   </ul>
   <p class="cena"><b>150 zł</b> jednorazowo</p>
-  <a class="btn" href="mailto:frontonstudio.strony@gmail.com?subject=Menu%20z%20kodem%20QR">Napisz do nas</a>
+  <a class="btn" href="/#kontakt">Zamów darmowy podgląd</a>
+  <p class="wiecej"><a href="/menu-qr-dla-restauracji.html">Jak działa menu z kodem QR i kiedy się opłaca</a></p>
 </aside>
 </div>
 <script>
 const h=document.documentElement;
-document.querySelectorAll('.jezyk button').forEach(b=>b.addEventListener('click',()=>{const en=b.dataset.l==='en';h.classList.toggle('en',en);document.querySelectorAll('.jezyk button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+document.querySelectorAll('.jezyk button').forEach(b=>b.addEventListener('click',()=>{const en=b.dataset.l==='en';h.classList.toggle('en',en);document.querySelector('main').lang=en?'en':'pl';document.querySelectorAll('.jezyk button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
 const linki=[...document.querySelectorAll('nav.kat a')];
-const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){linki.forEach(a=>a.classList.toggle('on',a.hash==='#'+x.target.id))}}),{rootMargin:'-130px 0px -60% 0px'});
+const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){linki.forEach(a=>{const t=a.hash==='#'+x.target.id;a.classList.toggle('on',t);if(t){const p=a.parentNode;p.scrollTo({left:a.offsetLeft-p.offsetLeft-22,behavior:'smooth'})}})}}),{rootMargin:'-130px 0px -60% 0px'});
 document.querySelectorAll('main section').forEach(s=>obs.observe(s));
 </script>
 </body>

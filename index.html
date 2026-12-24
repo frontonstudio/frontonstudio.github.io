@@ -1,192 +1,178 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="pl" class="bez-js">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fronton Studio – strony internetowe i menu dla restauracji i małych firm</title>
-<meta name="claude:search" content="Portfolio Fronton Studio: strony z menu dla restauracji, barów i cukierni z całej Polski, robione zdalnie. Przykładowe strony (bistro z obiadami domowymi, pizzeria, oraz klimatyzacja i wulkanizacja) z podglądem, cennik z opieką nad stroną, opis współpracy i kontakt mailowy. Biała strona z niebieskim logo.">
-<meta name="description" content="Strony z menu dla restauracji, barów, pizzerii i cukierni w całej Polsce. Menu dnia, ceny, godziny i przycisk „Zadzwoń”. Darmowy koncept, strona od 300 zł.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://docs.google.com; form-action https://docs.google.com; base-uri 'none'; manifest-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Strona internetowa dla firmy i restauracji za 300 zł | Fronton Studio</title>
+<meta name="description" content="Strony internetowe i menu online dla restauracji, kawiarni i małych firm. Najpierw darmowy podgląd, płacisz dopiero, gdy Ci się spodoba. Zdalnie, cała Polska.">
 <link rel="canonical" href="https://frontonstudio.pl/">
+<meta name="theme-color" content="#1238c9">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://frontonstudio.pl/">
-<meta property="og:title" content="Fronton Studio – strony dla restauracji i małych firm">
-<meta property="og:description" content="Proste strony z menu, cenami, godzinami i przyciskiem „Zadzwoń”. Zdalnie, w całej Polsce, od 300 zł.">
+<meta property="og:site_name" content="Fronton Studio">
 <meta property="og:locale" content="pl_PL">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Fronton Studio","url":"https://frontonstudio.pl/","email":"frontonstudio.strony@gmail.com","description":"Proste strony internetowe i menu dla restauracji, barów, cukierni i małych firm. Pracujemy zdalnie w całej Polsce.","areaServed":{"@type":"Country","name":"Polska"},"knowsLanguage":"pl","priceRange":"od 150 zł","makesOffer":[{"@type":"Offer","name":"Strona internetowa dla restauracji z menu","price":"300","priceCurrency":"PLN"},{"@type":"Offer","name":"Menu online z kodem QR na stoliki","price":"150","priceCurrency":"PLN"},{"@type":"Offer","name":"Opieka nad stroną i aktualizacja menu","price":"40","priceCurrency":"PLN"}]}</script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800'%3E%3Crect width='800' height='800' rx='160' fill='%231238c9'/%3E%3Cpath d='M242 206H590V318H242ZM242 346H360V606H242Z' fill='%23fff'/%3E%3Cpath d='M388 346H532V458H388Z' fill='%23ffc94d'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#121417);--ink:light-dark(#15171a,#ececea);--mute:light-dark(#5f6368,#9ea2a7);--line:light-dark(#e4e4e1,#2a2d31);--soft:light-dark(#f4f4f2,#1a1d21);--blue:light-dark(#1238c9,#7f9bff);--yel:#ffc94d}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",Arial,sans-serif;overflow-x:clip}
-.w{max-width:1040px;margin:0 auto;padding:0 20px}
-h1,h2,h3{line-height:1.1;margin:0;font-weight:800}
-h2{font-size:28px;margin-bottom:8px}
-a{color:var(--blue)}
-section{padding:56px 0;border-top:1px solid var(--line)}
-.sub{color:var(--mute);margin:0 0 28px;max-width:38em}
-:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<meta property="og:title" content="Strona internetowa dla firmy i restauracji za 300 zł">
+<meta property="og:description" content="Strony internetowe i menu online dla restauracji, kawiarni i małych firm. Najpierw darmowy podgląd, płacisz dopiero, gdy Ci się spodoba. Zdalnie, cała Polska.">
+<meta property="og:url" content="https://frontonstudio.pl/">
+<meta property="og:image" content="https://frontonstudio.pl/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fronton Studio: strony internetowe dla restauracji i małych firm">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/archivo-pl.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css?v=1">
+<link rel="stylesheet" href="/assets/style.css?v=1">
+<script src="/assets/js.js"></script>
+<script src="/assets/app.js?v=1" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://frontonstudio.pl/#firma", "name": "Fronton Studio", "url": "https://frontonstudio.pl/", "email": "frontonstudio.strony@gmail.com", "logo": "https://frontonstudio.pl/assets/img/logo-512.png", "image": "https://frontonstudio.pl/assets/img/og.png", "description": "Strony internetowe i menu online dla restauracji, kawiarni i małych firm usługowych. Praca zdalna, cała Polska.", "areaServed": {"@type": "Country", "name": "Polska"}, "priceRange": "od 30 zł do 300 zł", "knowsLanguage": "pl", "makesOffer": [{"@type": "Offer", "name": "Strona internetowa", "description": "Strona dla lokalu lub małej firmy: oferta z cenami, godziny, mapa, telefon, formularz.", "priceCurrency": "PLN", "price": "300", "url": "https://frontonstudio.pl/#cennik"}, {"@type": "Offer", "name": "Menu online z kodem QR", "description": "Menu po polsku i angielsku, z alergenami, i kody QR gotowe do druku.", "priceCurrency": "PLN", "price": "150", "url": "https://frontonstudio.pl/#cennik"}, {"@type": "Offer", "name": "Menu do druku i na social media", "description": "Plik PDF do drukarni i wersja na Facebooka oraz Instagram.", "priceCurrency": "PLN", "price": "150", "url": "https://frontonstudio.pl/#cennik"}, {"@type": "Offer", "name": "Opieka nad stroną", "description": "Zmiany cen, dań, godzin i zdjęć. Rezygnacja w dowolnym miesiącu.", "priceCurrency": "PLN", "url": "https://frontonstudio.pl/#cennik", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "40", "priceCurrency": "PLN", "unitText": "miesiąc"}}, {"@type": "Offer", "name": "Pojedyncza zmiana na stronie", "description": "Zmiana bez stałej opieki, cena od 30 zł.", "priceCurrency": "PLN", "url": "https://frontonstudio.pl/#cennik", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "30", "priceCurrency": "PLN", "minPrice": "30"}}]}, {"@type": "WebSite", "@id": "https://frontonstudio.pl/#strona", "url": "https://frontonstudio.pl/", "name": "Fronton Studio", "inLanguage": "pl", "publisher": {"@id": "https://frontonstudio.pl/#firma"}}, {"@type": "FAQPage", "@id": "https://frontonstudio.pl/#pytania", "mainEntity": [{"@type": "Question", "name": "Kiedy płacę?", "acceptedAnswer": {"@type": "Answer", "text": "Dopiero po obejrzeniu podglądu i tylko wtedy, gdy Ci się spodoba. Jeśli nie, kończymy i nic nie płacisz. Nie biorę zaliczki za podgląd."}}, {"@type": "Question", "name": "Co muszę przygotować?", "acceptedAnswer": {"@type": "Answer", "text": "Na początek wystarczy zdjęcie menu albo cennika i link do profilu firmy, jeśli go masz. Później przydadzą się godziny otwarcia, adres, telefon, kilka zdjęć i logo. Zdjęcia zrobione telefonem przy oknie są w porządku."}}, {"@type": "Question", "name": "Ile to trwa?", "acceptedAnswer": {"@type": "Answer", "text": "Podgląd wysyłam zwykle tego samego dnia. Termin gotowej strony zależy głównie od tego, jak szybko odeślesz uwagi i zdjęcia."}}, {"@type": "Question", "name": "Czy coś dochodzi do ceny z cennika?", "acceptedAnswer": {"@type": "Answer", "text": "Domena, czyli adres strony, na przykład twojafirma.pl. Kupujesz ją na siebie, zwykle za 50–60 zł rocznie. Opieka nad stroną jest dobrowolna."}}, {"@type": "Question", "name": "Kto będzie zmieniał ceny i menu?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Wysyłasz mi zmianę e-mailem i widzisz ją na stronie. Możesz mieć stałą opiekę za 40 zł miesięcznie albo płacić za pojedynczą zmianę, od 30 zł."}}, {"@type": "Question", "name": "Mam profil na Facebooku. Po co mi strona?", "acceptedAnswer": {"@type": "Answer", "text": "Facebook jest dobry do nowości, ale post z cennikiem sprzed miesiąca ginie. Na stronie ceny, godziny i telefon są zawsze w jednym miejscu, a Google może je odczytać. Link do strony wkleisz też na profil."}}, {"@type": "Question", "name": "Czy strona będzie widoczna w Google?", "acceptedAnswer": {"@type": "Answer", "text": "Przygotowuję tytuł i opis pod Google, menu zapisuję jako tekst, a strona szybko się wczytuje. To dobra podstawa. Pierwszego miejsca nie obiecuję, bo o kolejności decyduje Google."}}, {"@type": "Question", "name": "Czy zrobisz sklep internetowy?", "acceptedAnswer": {"@type": "Answer", "text": "Nie. Nie robię sklepów ani systemów zamówień z płatnością online. Jeśli tego potrzebujesz, lepiej wybrać większą firmę."}}]}]}</script>
 </head>
 <body>
-
-<style>
-header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--ink);text-decoration:none}
-.brand svg{width:34px;height:34px;flex:none}
-.mail{font-weight:500;font-size:15px}
-.intro{padding-top:40px;padding-bottom:56px}
-.intro h1{font-size:clamp(32px,4.6vw,48px);max-width:16em;letter-spacing:-.01em}
-.intro p{font-size:19px;color:var(--mute);max-width:32em;margin:18px 0 0}
-.cta{display:inline-block;margin-top:26px;background:#1238c9;color:#fff;font-weight:700;text-decoration:none;padding:14px 20px;border-radius:8px}
-.cta:hover{background:#0d2ba0}
-@media(max-width:560px){.mail{display:none}}
-</style>
-<header>
-  <div class="w">
-    <a class="brand" href="#"><svg viewBox="0 0 800 800" aria-hidden="true"><rect width="800" height="800" rx="160" fill="#1238c9"/><path d="M242 206H590V318H242ZM242 346H360V606H242Z" fill="#fff"/><path d="M388 346H532V458H388Z" fill="#ffc94d"/></svg>Fronton Studio</a>
-    <a class="mail" href="mailto:frontonstudio.strony@gmail.com">frontonstudio.strony@gmail.com</a>
-  </div>
-</header>
-<div class="w intro">
-  <h1>Strony z menu dla restauracji, barów i cukierni</h1>
-  <p>Menu dnia, karta z cenami, godziny i przycisk „Zadzwoń”. Gość widzi to wszystko na telefonie w kilka sekund, zamiast przewijać posty na Facebooku. Pracujemy zdalnie, dla lokali z całej Polski.</p>
-  <a class="cta" href="#kontakt">Chcę darmowy podgląd</a>
-</div>
-
-<style>
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;max-width:760px}
-.card{text-decoration:none;color:inherit;display:block}
-.shot{aspect-ratio:585/840;border:1px solid var(--line);border-radius:10px;overflow:hidden;position:relative;background:var(--soft)}
-.shot iframe{position:absolute;top:0;left:0;width:390px;height:560px;border:0;transform-origin:0 0;transform:scale(var(--s,1));pointer-events:none;background:#fff}
-.card h3{font-size:20px;margin:14px 0 2px}
-.card p{margin:0;color:var(--mute);font-size:15px}
-.card:hover h3{color:var(--blue)}
-.small{font-size:14px;color:var(--mute);margin-top:20px}
-@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr)}.shot{aspect-ratio:4/3}}
-</style>
-<section id="projekty">
-  <div class="w">
-    <h2>Przykładowe strony</h2>
-    <p class="sub">Każda robiona od zera pod konkretny lokal. Kliknij, żeby otworzyć całą stronę.</p>
-    <div class="grid" id="grid"></div>
-    <p class="small">Robimy też strony dla innych firm, np. <a href="klimatyzacja.html">serwisu klimatyzacji</a> i <a href="wulkanizacja.html">wulkanizacji</a>. To projekty pokazowe, firmy na nich są wymyślone.</p>
-  </div>
-</section>
-
-<style>
-table{width:100%;border-collapse:collapse;max-width:680px}
-td{padding:14px 0;border-bottom:1px solid var(--line);vertical-align:top}
-td:last-child{text-align:right;white-space:nowrap;padding-left:20px;font-weight:800;font-size:19px}
-td small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
-</style>
-<section id="cennik">
-  <div class="w">
-    <h2>Cennik</h2>
-    <p class="sub">Najpierw pokazujemy projekt. Płacisz dopiero, jak ci się podoba.</p>
-    <table>
-      <tr><td>Strona dla lokalu<small>Menu dnia na samej górze, karta z cenami, godziny otwarcia z informacją „otwarte teraz”, mapa dojazdu i przycisk „Zadzwoń”. Dobrze wygląda na telefonie.</small></td><td>300 zł</td></tr>
-      <tr><td>Menu online z kodem QR<small>Gość skanuje kod na stoliku i widzi kartę z cenami, po polsku i angielsku. Nie trzeba kupować domeny ani mieć strony. Dostajesz kody QR gotowe do druku. <a href="menu-qr.html">Zobacz przykład</a></small></td><td>150 zł</td></tr>
-      <tr><td>Menu do druku i na social media<small>Plik PDF do drukarni i wersja do wrzucenia na Facebooka czy Instagram.</small></td><td>150 zł</td></tr>
-      <tr><td>Opieka nad stroną<small>Wysyłasz nam menu dnia albo nowe ceny, a my zmieniamy je na stronie. Pilnujemy też, żeby strona i domena działały. Bez umowy na czas określony, można zrezygnować w każdym miesiącu.</small></td><td>40 zł / mies.</td></tr>
-      <tr><td>Pojedyncza zmiana bez opieki<small>Nowe ceny, dania, godziny otwarcia.</small></td><td>od 30 zł</td></tr>
-    </table>
-    <p class="small">Domenę (np. twojafirma.pl) kupujesz na siebie, zwykle to kilkadziesiąt złotych rocznie. Należy do ciebie, nie do nas.</p>
-  </div>
-</section>
-
-<style>
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;max-width:900px}
-.steps h3{font-size:18px;margin-bottom:6px}
-.steps p{margin:0;color:var(--mute);font-size:16px}
-@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr);gap:18px}}
-</style>
-<section>
-  <div class="w">
-    <h2>Jak to wygląda</h2>
-    <p class="sub">Wszystko załatwiamy mailowo, bez spotkań.</p>
-    <div class="steps">
-      <div><h3>Piszesz do nas</h3><p>Wystarczy link do fanpage’a albo zdjęcie menu. Karty, godziny i adres spisujemy sami.</p></div>
-      <div><h3>Dostajesz koncept</h3><p>Zwykle tego samego dnia pokazujemy, jak strona będzie wyglądać. Nie podoba się, to nie robimy dalej i nic nie płacisz.</p></div>
-      <div><h3>Strona idzie do sieci</h3><p>Wstawiamy twoje teksty i zdjęcia, poprawiamy do skutku i podpinamy pod twoją domenę.</p></div>
+<a class="skocz" href="#tresc">Przejdź do treści</a>
+<header class="gora"><div class="w">
+  <a class="marka" href="/" aria-label="Fronton Studio, strona główna"><svg viewBox="0 0 800 800" aria-hidden="true"><rect width="800" height="800" rx="160" fill="#1238c9"/><path d="M242 206H590V318H242ZM242 346H360V606H242Z" fill="#fff"/><path d="M388 346H532V458H388Z" fill="#ffc94d"/></svg><span>Fronton Studio</span></a>
+  <button class="rozwin" type="button" aria-expanded="false" aria-controls="menu-strony">Menu</button>
+  <nav id="menu-strony" aria-label="Główne"><ul><li><a href="/#projekty">Projekty</a></li><li><a href="/#cennik">Cennik</a></li><li><a href="/#przebieg">Jak to działa</a></li><li><a href="/#pytania">Pytania</a></li><li><a href="/#poradnik">Poradnik</a></li></ul></nav>
+  <a class="guzik" href="/#kontakt"><b>Darmowy&nbsp;</b><span>podgląd</span></a>
+</div></header>
+<main id="tresc">
+<section class="start">
+  <div class="w start-gora">
+    <h1><span>Zobacz stronę</span> <span>swojej firmy,</span> <span>zanim zapłacisz</span></h1>
+    <div>
+      <p class="wstep">Robię strony internetowe i menu online dla restauracji, kawiarni i małych firm. Podgląd dostajesz za darmo, zwykle tego samego dnia. Gotowa strona kosztuje 300 zł.</p>
+      <p class="guziki"><a class="guzik" href="#kontakt">Zamów darmowy podgląd</a><a href="#projekty">Zobacz projekty</a></p>
     </div>
   </div>
-</section>
-
-<section>
-  <div class="w">
-    <h2>Zanim zdecydujesz</h2>
-    <p class="sub">Krótko i bez żargonu.</p>
-    <p><a href="strona-internetowa-dla-restauracji.html">Co musi mieć strona restauracji i ile kosztuje</a></p>
-    <p><a href="menu-qr-dla-restauracji.html">Menu z kodem QR: jak działa i kiedy się opłaca</a></p>
-  </div>
-</section>
-
-<style>
-.contact{background:var(--blue);color:#fff;border:0}
-.contact h2{font-size:clamp(26px,3.6vw,36px)}
-.contact p{margin:10px 0 22px;opacity:.85;max-width:34em}
-.contact{background:#1238c9}
-.contact a{color:#fff;overflow-wrap:anywhere}
-.contact form{max-width:560px;display:grid;gap:16px}
-.contact label{display:grid;gap:6px;font-weight:700;font-size:16px}
-.contact input,.contact textarea{font:inherit;font-weight:400;font-size:17px;color:#15171a;background:#fff;border:0;border-radius:8px;padding:12px 14px;width:100%}
-.contact textarea{min-height:110px;resize:vertical}
-.contact button{font:inherit;font-weight:700;color:#15171a;background:#ffc94d;border:0;border-radius:8px;padding:14px 20px;cursor:pointer;justify-self:start}
-.contact button:disabled{opacity:.6;cursor:default}
-.contact .note{font-size:14px;margin:0;opacity:.85}
-.contact .hp{position:absolute;left:-9999px}
-.contact .msg{margin:0;opacity:1;font-weight:700}
-.contact .msg:empty{display:none}
-footer{padding:22px 0 30px;font-size:14px;color:var(--mute)}
-</style>
-<section class="contact" id="kontakt">
-  <div class="w">
-    <h2>Prowadzisz lokal? Napisz do nas</h2>
-    <p>Podaj nazwę lokalu albo link do Facebooka. Przygotujemy darmowy koncept strony z twoim menu, zwykle tego samego dnia.</p>
-    <form id="form" action="https://docs.google.com/forms/d/e/1FAIpQLSfVKi8ASUvNvS-iHPWilDK3jVy3QYnq-IGyVQ-oE8sGstNyww/formResponse" method="post">
-      <label>Nazwa lokalu lub firmy<input name="entry.559487485" required maxlength="120" autocomplete="organization"></label>
-      <label>Twój e-mail<input name="entry.1327470056" type="email" required maxlength="120" autocomplete="email"></label>
-      <label>Czego potrzebujesz?<textarea name="entry.620692871" maxlength="1500" placeholder="Np. menu z kodem QR. Możesz wkleić link do Facebooka."></textarea></label>
-      <input class="hp" name="www" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button type="submit">Chcę darmowy podgląd</button>
-      <p class="msg" id="msg" role="status"></p>
-      <p class="note">Odpiszemy na podany adres z podglądem i ofertą. Do niczego więcej go nie użyjemy. Zgłoszenie zapisuje się w Formularzach Google. Chcesz, żebyśmy je usunęli? Napisz do nas.</p>
+  <div class="szyld">
+    <form class="w" action="#kontakt">
+      <label for="nazwa">Wpisz nazwę swojej firmy</label>
+      <div class="napis"><span class="miara" aria-hidden="true"></span><i aria-hidden="true"></i><input id="nazwa" type="text" value="Bar Pod Lipą" placeholder="Twoja nazwa" maxlength="38" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-describedby="nazwa-opis"></div>
+      <fieldset class="branze"><legend class="vh">Rodzaj firmy na szkicu</legend>
+        <label><input type="radio" name="branza" value="obiady" checked>Bar, restauracja</label>
+        <label><input type="radio" name="branza" value="pizza">Pizzeria</label>
+        <label><input type="radio" name="branza" value="kawa">Kawiarnia</label>
+        <label><input type="radio" name="branza" value="warsztat">Warsztat, usługi</label>
+      </fieldset>
     </form>
-    <p style="margin-bottom:0">Wolisz zwykłego maila? <a href="mailto:frontonstudio.strony@gmail.com">frontonstudio.strony@gmail.com</a></p>
+    <div class="w witryna" aria-hidden="true">
+      <div class="okno duzy"><p class="adres" translate="no"><span id="adres">barpodlipa.pl</span></p><div class="ekran"><div class="roleta"></div></div></div>
+      <div class="telefon"><div class="ekran"><div class="roleta"></div></div></div>
+    </div>
   </div>
+  <div class="w"><div class="pod-witryna">
+    <p id="nazwa-opis">To szybki szkic, który ma pokazać pomysł. Prawdziwy podgląd projektuję od zera, z Twoim menu, cenami i zdjęciami.</p>
+    <a class="guzik" href="#kontakt">Zamów prawdziwy podgląd</a>
+  </div></div>
+  <template id="szkic-obiady"><div class="s s-obiady"><img class="kolo" src="/assets/img/zupa.svg" width="1000" height="1000" alt=""><div class="l"><p class="st">Otwarte do 17:00</p><p class="n"></p><p class="o">Domowe obiady na miejscu i na wynos. Codziennie inna zupa.</p><span class="g">Zadzwoń i zamów</span></div><div class="kar"><p>Dziś w zestawie</p><p>Pomidorowa z makaronem</p><p>Schabowy, ziemniaki, mizeria</p><span class="c">32 zł</span></div></div></template>
+<template id="szkic-pizza"><div class="s s-pizza"><img class="kolo" src="/assets/img/pizza.svg" width="1000" height="1000" alt=""><div class="l"><p class="n"></p><p class="o">Pizza z pieca opalanego drewnem.</p><span class="g">Zobacz menu</span></div><ul><li><span>Margherita</span><b>32 zł</b></li><li><span>Diavola</span><b>39 zł</b></li><li><span>Napoletana</span><b>36 zł</b></li></ul></div></template>
+<template id="szkic-kawa"><div class="s s-kawa"><img class="kolo" src="/assets/img/kawa.svg" width="1000" height="1000" alt=""><div class="l"><p class="n"></p><p class="o">Kawa i ciasta pieczone na miejscu. Codziennie 8–19.</p></div><ul><li><span>Flat white</span><b>14 zł</b></li><li><span>Kawa z przelewu</span><b>13 zł</b></li><li><span>Sernik baskijski</span><b>16 zł</b></li></ul></div></template>
+<template id="szkic-warsztat"><div class="s s-warsztat"><img class="kolo" src="/assets/img/opona.svg" width="1000" height="1000" alt=""><div class="l"><p class="n"></p><p class="o">Opony, felgi i wyważanie. Zadzwoń i umów godzinę.</p><span class="g">Zadzwoń</span></div><ul><li><span>Wymiana kół</span><b>80 zł</b></li><li><span>Naprawa przebicia</span><b>od 40 zł</b></li><li><span>Wyważanie</span><b>20 zł</b></li></ul></div></template>
 </section>
-<footer><div class="w">Fronton Studio. Strony dla lokali gastronomicznych w całej Polsce, robione zdalnie.</div></footer>
 
-<script>
-{
-const P=[
- ["bistro.html","Bistro Pod Kasztanem","Obiady domowe: menu dnia, karta, godziny, dowóz.","bistro.webp"],
- ["pizzeria.html","La Fiammella","Pizzeria: menu, lunch, rezerwacja stolika.","pizzeria.webp"]
-];
-const g=document.getElementById('grid');
-g.innerHTML=P.map(([u,n,d])=>`<a class="card" href="${u}"><div class="shot"><iframe src="${u}" title="Podgląd strony ${n} na telefonie" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe></div><h3>${n}</h3><p>${d}</p></a>`).join('');
-const fit=()=>g.querySelectorAll('.shot').forEach(el=>el.style.setProperty('--s',el.clientWidth/390));
-fit();addEventListener('resize',fit);
-}
-{
-const f=document.getElementById('form'),m=document.getElementById('msg'),b=f.querySelector('button');
-f.addEventListener('submit',async e=>{
-  e.preventDefault();
-  if(f.www.value)return;
-  const d=new URLSearchParams(new FormData(f));d.delete('www');
-  b.disabled=true;m.textContent='Wysyłamy...';
-  try{
-    await fetch(f.action,{method:'POST',mode:'no-cors',body:d});
-    f.reset();m.textContent='Dzięki, mamy Twoje zgłoszenie. Odpiszemy na podany adres.';
-  }catch(x){m.textContent='Nie udało się wysłać. Napisz na frontonstudio.strony@gmail.com.';}
-  b.disabled=false;
-});
-}
-</script>
+<section class="sekcja" id="projekty"><div class="w">
+  <div class="projekty-gora"><h2>Projekty pokazowe</h2>
+  <p class="wstep">Te firmy są wymyślone, bo dopiero zbieram pierwsze realizacje. Strony działają naprawdę. Otwórz je na telefonie i sprawdź.</p></div>
+  <div class="projekty">
+    <article class="pr"><a href="/bistro.html"><span class="pole p-bistro"><span class="kadr"><picture><source srcset="/assets/img/bistro.avif" type="image/avif"><img src="/assets/img/bistro.webp" width="1280" height="2500" alt="Strona Bistro Pod Kasztanem na komputerze: nazwa lokalu, zestaw dnia za 32 zł i karta dań" loading="lazy" decoding="async"></picture></span></span>
+      <h3><span>Bistro Pod Kasztanem</span></h3></a><p>Bar z domowymi obiadami. Zestaw dnia z ceną jest na samej górze, a strona sama pokazuje, czy lokal jest teraz otwarty.</p></article>
+    <article class="pr waski"><a href="/pizzeria.html"><span class="pole p-pizza"><span class="kom"><picture><source srcset="/assets/img/pizzeria-tel.avif" type="image/avif"><img src="/assets/img/pizzeria-tel.webp" width="580" height="1205" alt="Strona pizzerii La Fiammella na telefonie: rysunek pizzy, hasło Prosto z ognia i przyciski Zadzwoń oraz Zarezerwuj" loading="lazy" decoding="async"></picture></span></span>
+      <h3><span>La Fiammella</span></h3></a><p>Pizzeria. Całe menu jest tekstem, więc nie trzeba powiększać zdjęcia karty. Stolik rezerwuje się na stronie.</p></article>
+    <article class="pr waski"><a href="/wulkanizacja.html"><span class="pole p-lewar"><span class="kadr"><picture><source srcset="/assets/img/wulkanizacja.avif" type="image/avif"><img src="/assets/img/wulkanizacja.webp" width="1280" height="2097" alt="Strona Wulkanizacji Lewar: duża opona, telefon i kalkulator ceny" loading="lazy" decoding="async"></picture></span></span>
+      <h3><span>Wulkanizacja Lewar</span></h3></a><p>Warsztat. Kierowca zaznacza rozmiar felgi i od razu widzi, ile zapłaci.</p></article>
+    <article class="pr"><a href="/klimatyzacja.html"><span class="pole p-stopien"><span class="kadr"><picture><source srcset="/assets/img/klimatyzacja.avif" type="image/avif"><img src="/assets/img/klimatyzacja.webp" width="1280" height="2500" alt="Strona firmy Stopień: wielka liczba 21 stopni i suwak temperatury" loading="lazy" decoding="async"></picture></span></span>
+      <h3><span>Stopień</span></h3></a><p>Klimatyzacja i ogrzewanie. Klient przesuwa suwak temperatury, a strona podpowiada, czy potrzebuje serwisu ogrzewania, czy klimatyzacji.</p></article>
+    <article class="pr pelny"><div>
+      <div class="pole"><span class="kom"><picture><source srcset="/assets/img/menu-qr-pl.avif" type="image/avif"><img src="/assets/img/menu-qr-pl.webp" width="580" height="1205" alt="Menu kawiarni Ziarno po polsku na telefonie" loading="lazy" decoding="async"></picture></span><span class="kom"><picture><source srcset="/assets/img/menu-qr-en.avif" type="image/avif"><img src="/assets/img/menu-qr-en.webp" width="580" height="1205" alt="To samo menu po angielsku" loading="lazy" decoding="async"></picture></span></div>
+      <div class="opis"><h3>Ziarno, menu z kodem QR</h3><p>Gość skanuje kod na stoliku i czyta kartę po polsku albo po angielsku, z cenami i alergenami. Niczego nie instaluje.</p>
+      <div class="qr"><svg viewBox="0 0 174 174" role="img" aria-label="Kod QR prowadzący do menu kawiarni Ziarno"><path transform="scale(6)" stroke="#231f20" d="M0 0.5h7m2 0h7m3 0h1m2 0h7m-29 1h1m5 0h1m4 0h2m1 0h2m1 0h1m4 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m4 0h2m4 0h4m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h2m1 0h2m4 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h3m1 0h6m1 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h1m4 0h3m2 0h2m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-17 1h1m2 0h1m1 0h1m1 0h2m-21 1h1m2 0h1m1 0h2m1 0h2m1 0h2m5 0h2m1 0h1m1 0h1m-22 1h3m2 0h4m5 0h1m3 0h1m1 0h1m2 0h1m2 0h1m-29 1h2m1 0h4m2 0h2m1 0h1m4 0h1m1 0h1m1 0h1m3 0h3m-26 1h1m2 0h1m4 0h1m3 0h2m2 0h4m1 0h2m1 0h2m-24 1h3m1 0h1m1 0h2m3 0h3m1 0h4m2 0h1m1 0h2m-29 1h2m5 0h1m1 0h1m1 0h2m6 0h3m-22 1h2m1 0h4m1 0h1m7 0h2m3 0h1m3 0h4m-27 1h4m2 0h1m4 0h2m1 0h5m1 0h1m1 0h2m1 0h1m-28 1h3m1 0h1m1 0h1m1 0h8m1 0h1m1 0h3m5 0h1m-24 1h1m2 0h1m4 0h1m8 0h3m1 0h1m2 0h1m-29 1h1m1 0h2m2 0h1m1 0h2m1 0h3m2 0h1m4 0h1m5 0h2m-27 1h1m1 0h2m2 0h1m1 0h1m1 0h2m2 0h3m1 0h2m1 0h1m3 0h2m-29 1h1m5 0h2m1 0h2m3 0h1m5 0h5m1 0h1m-19 1h2m2 0h2m2 0h1m3 0h1m3 0h1m1 0h3m-29 1h7m5 0h3m1 0h2m2 0h1m1 0h1m1 0h1m2 0h1m-28 1h1m5 0h1m1 0h2m1 0h1m1 0h1m1 0h1m4 0h1m3 0h3m-27 1h1m1 0h3m1 0h1m2 0h4m1 0h1m2 0h1m2 0h5m2 0h2m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h2m2 0h2m3 0h1m1 0h4m-28 1h1m1 0h3m1 0h1m3 0h1m1 0h1m4 0h1m1 0h1m1 0h1m2 0h3m1 0h1m-29 1h1m5 0h1m3 0h1m1 0h1m1 0h5m1 0h2m1 0h2m2 0h1m-28 1h7m1 0h1m1 0h6m1 0h2m1 0h6m1 0h1"/></svg><p>Ten kod działa. Zeskanuj go telefonem.</p></div>
+      <a class="link" href="/menu-qr.html">Otwórz menu Ziarna</a></div>
+    </div></article>
+  </div>
+</div></section>
+
+<section class="sekcja tynk" id="cennik"><div class="w cennik">
+  <div class="lewa"><h2>Cennik</h2><p class="wstep">Najpierw oglądasz podgląd, potem decydujesz. Strona i menu to jednorazowa opłata, bez abonamentu.</p></div>
+  <ul class="karta">
+    <li class="poz glowna"><div class="linia"><h3>Strona internetowa</h3><i aria-hidden="true"></i><span class="cena">300 zł</span></div>
+      <ul class="wcenie"><li>menu albo oferta z cenami</li><li>godziny z informacją, czy jest otwarte</li><li>mapa, dojazd i przycisk „Zadzwoń”</li><li>formularz kontaktowy</li><li>projekt dopasowany do firmy i zdjęć</li><li>wygodna na telefonie</li><li>tytuł i opis pod Google</li><li>dwie rundy poprawek</li></ul>
+      <a class="guzik" href="#kontakt">Zamów darmowy podgląd</a></li>
+    <li class="poz"><div class="linia"><h3>Menu online z kodem QR</h3><i aria-hidden="true"></i><span class="cena">150 zł</span></div><p>Karta w telefonie gościa, po polsku i angielsku, z alergenami. Dostajesz kody gotowe do druku. Nie potrzebujesz domeny ani własnej strony.</p></li>
+    <li class="poz"><div class="linia"><h3>Menu do druku i na social media</h3><i aria-hidden="true"></i><span class="cena">150 zł</span></div><p>Plik PDF do drukarni oraz wersja do wrzucenia na Facebooka i Instagram.</p></li>
+    <li class="poz"><div class="linia"><h3>Opieka nad stroną</h3><i aria-hidden="true"></i><span class="cena">40 zł miesięcznie</span></div><p>Wysyłasz nowe ceny, dania albo godziny, a ja zmieniam je na stronie. Pilnuję też, żeby strona i domena działały. Rezygnujesz w dowolnym miesiącu.</p></li>
+    <li class="poz"><div class="linia"><h3>Pojedyncza zmiana</h3><i aria-hidden="true"></i><span class="cena">od 30 zł</span></div><p>Gdy wolisz płacić tylko wtedy, kiedy coś się zmienia.</p></li>
+    <li class="poz"><div class="linia"><h3>Domena, czyli adres strony</h3><i aria-hidden="true"></i><span class="cena">50–60 zł rocznie</span></div><p>Tyle zwykle kosztuje, na przykład twojafirma.pl. Kupujesz ją u rejestratora na siebie i należy do Ciebie, nie do mnie. Pokażę, jak to zrobić.</p></li>
+  </ul>
+</div></section>
+
+<section class="sekcja" id="przebieg"><div class="w">
+  <h2>Płacisz na końcu</h2>
+  <div class="kroki">
+    <p class="pasek zero">0 zł</p><p class="pasek placisz">Płacisz</p>
+    <ol>
+      <li><h3>Piszesz do mnie</h3><p>Wystarczy zdjęcie menu albo link do profilu firmy. Ceny, godziny i adres przepisuję sam.</p></li>
+      <li><h3>Oglądasz podgląd</h3><p>Dostajesz go e-mailem, zwykle tego samego dnia. Nie podoba się? Kończymy i nic nie płacisz.</p></li>
+      <li><h3>Poprawiamy</h3><p>Wstawiam Twoje zdjęcia i teksty. Dwie rundy poprawek są w cenie.</p></li>
+      <li class="krok4"><h3>Strona rusza</h3><p>Płacisz, gdy zaakceptujesz całość. Podpinam stronę pod Twoją domenę i jest widoczna w internecie.</p></li>
+    </ol>
+  </div>
+  <p class="dopisek">Wszystko załatwiamy mailowo. Bez spotkań i bez telefonów.</p>
+</div></section>
+
+<section class="sekcja tynk" id="o-mnie"><div class="w kto">
+  <h2><span>Fronton Studio prowadzę sam.</span> <span>Mam na imię Wiktor.</span></h2>
+  <dl>
+    <div><dt>Dlaczego tylko 300 zł?</dt><dd>Dopiero zaczynam i zbieram pierwsze realizacje. Ty dostajesz stronę w niskiej cenie, a ja projekt, który mogę pokazać kolejnym klientom.</dd></div>
+    <div><dt>Skąd nazwa?</dt><dd>Fronton to zwieńczenie ściany nad wejściem do budynku, czyli to, co z ulicy widać jako pierwsze. W internecie tę rolę ma strona.</dd></div>
+    <div><dt>Gdzie pracuję?</dt><dd>Zdalnie, dla firm z całej Polski. Piszesz bezpośrednio do osoby, która odpowiada za Twoją stronę.</dd></div>
+  </dl>
+</div></section>
+
+<section class="sekcja" id="pytania"><div class="w pytania">
+  <div class="lewa"><h2>Pytania przed zamówieniem</h2><p class="wstep">Nie ma tu Twojego? <a href="#kontakt">Napisz</a>, odpowiem bez zobowiązań.</p></div>
+  <div><details><summary>Kiedy płacę?</summary><div><p>Dopiero po obejrzeniu podglądu i tylko wtedy, gdy Ci się spodoba. Jeśli nie, kończymy i nic nie płacisz. Nie biorę zaliczki za podgląd.</p></div></details><details><summary>Co muszę przygotować?</summary><div><p>Na początek wystarczy zdjęcie menu albo cennika i link do profilu firmy, jeśli go masz. Później przydadzą się godziny otwarcia, adres, telefon, kilka zdjęć i logo. Zdjęcia zrobione telefonem przy oknie są w porządku.</p></div></details><details><summary>Ile to trwa?</summary><div><p>Podgląd wysyłam zwykle tego samego dnia. Termin gotowej strony zależy głównie od tego, jak szybko odeślesz uwagi i zdjęcia.</p></div></details><details><summary>Czy coś dochodzi do ceny z cennika?</summary><div><p>Domena, czyli adres strony, na przykład twojafirma.pl. Kupujesz ją na siebie, zwykle za 50–60 zł rocznie. Opieka nad stroną jest dobrowolna.</p></div></details><details><summary>Kto będzie zmieniał ceny i menu?</summary><div><p>Ja. Wysyłasz mi zmianę e-mailem i widzisz ją na stronie. Możesz mieć stałą opiekę za 40 zł miesięcznie albo płacić za pojedynczą zmianę, od 30 zł.</p></div></details><details><summary>Mam profil na Facebooku. Po co mi strona?</summary><div><p>Facebook jest dobry do nowości, ale post z cennikiem sprzed miesiąca ginie. Na stronie ceny, godziny i telefon są zawsze w jednym miejscu, a Google może je odczytać. Link do strony wkleisz też na profil.</p></div></details><details><summary>Czy strona będzie widoczna w Google?</summary><div><p>Przygotowuję tytuł i opis pod Google, menu zapisuję jako tekst, a strona szybko się wczytuje. To dobra podstawa. Pierwszego miejsca nie obiecuję, bo o kolejności decyduje Google.</p></div></details><details><summary>Czy zrobisz sklep internetowy?</summary><div><p>Nie. Nie robię sklepów ani systemów zamówień z płatnością online. Jeśli tego potrzebujesz, lepiej wybrać większą firmę.</p></div></details></div>
+</div></section>
+
+<section class="sekcja" id="poradnik" ><div class="w">
+  <h2>Zanim zdecydujesz</h2>
+  <div class="poradnik">
+    <a href="/strona-internetowa-dla-restauracji.html"><h3>Strona internetowa dla restauracji: co musi mieć i ile kosztuje</h3><p>Pięć rzeczy, których szuka gość, i kilka, które można pominąć.</p></a>
+    <a href="/menu-qr-dla-restauracji.html"><h3>Menu z kodem QR: jak działa i kiedy się opłaca</h3><p>Gdzie umieścić kod, czym różni się od PDF-u i kiedy lepszy jest papier.</p></a>
+    <a href="/strona-internetowa-dla-malej-firmy.html"><h3>Strona dla małej firmy usługowej: jak zamienić wejście w telefon</h3><p>Warsztat, serwis, salon. Co pokazać, żeby klient zadzwonił.</p></a>
+  </div>
+</div></section>
+
+<section class="sekcja kontakt" id="kontakt"><div class="w">
+  <div><h2>Zamów darmowy podgląd</h2>
+    <p class="wstep">Napisz, jak nazywa się firma, i wklej link do profilu albo menu. Odeślę projekt strony, zwykle tego samego dnia. Do niczego Cię to nie zobowiązuje.</p>
+    <p class="mail">Wolisz zwykły e-mail? <a href="mailto:frontonstudio.strony@gmail.com?subject=Darmowy%20podgl%C4%85d%20strony">frontonstudio.strony@gmail.com</a></p></div>
+  <div>
+    <form class="formularz" id="formularz" method="post" action="https://docs.google.com/forms/d/e/1FAIpQLSfVKi8ASUvNvS-iHPWilDK3jVy3QYnq-IGyVQ-oE8sGstNyww/formResponse">
+      <div class="pole-f"><label for="f-firma">Nazwa firmy lub lokalu</label><input id="f-firma" name="entry.559487485" type="text" autocomplete="organization" maxlength="120" required aria-describedby="f-firma-blad"><span class="blad" id="f-firma-blad"></span></div>
+      <div class="pole-f"><label for="f-mail">Twój e-mail</label><input id="f-mail" name="entry.1327470056" type="email" autocomplete="email" inputmode="email" maxlength="160" required aria-describedby="f-mail-blad"><span class="blad" id="f-mail-blad"></span></div>
+      <div class="pole-f"><label for="f-opis">Czego potrzebujesz? <small>(nieobowiązkowe)</small></label><textarea id="f-opis" name="entry.620692871" maxlength="3000" placeholder="Np. strona z menu dla baru. Możesz wkleić link do Facebooka."></textarea></div>
+      <p class="pulapka" aria-hidden="true"><label for="f-www">Zostaw puste</label><input id="f-www" name="www" type="text" tabindex="-1" autocomplete="off"></p>
+      <button class="guzik zolty" type="submit">Zamów darmowy podgląd</button>
+      <span class="blad" id="f-blad" role="alert"></span>
+      <p class="info">Użyję tych danych tylko po to, żeby przygotować podgląd i odpisać. Zgłoszenie zapisuje się w Formularzach Google. <a href="/polityka-prywatnosci.html">Polityka prywatności</a></p>
+    </form>
+    <div class="wynik" id="wynik" tabindex="-1" hidden><p class="h2">Zgłoszenie wysłane</p>
+      <p>Dziękuję. Odpiszę na adres <strong id="wynik-mail"></strong>. Jeśli do jutra nic nie przyjdzie, zajrzyj do folderu ze spamem albo napisz na frontonstudio.strony@gmail.com.</p>
+      <button class="guzik" type="button" id="jeszcze">Wyślij kolejne zgłoszenie</button></div>
+  </div>
+</div></section>
+</main>
+<footer class="stopka"><div class="w">
+  <div class="o-nas"><a class="marka" href="/" aria-label="Fronton Studio, strona główna"><svg viewBox="0 0 800 800" aria-hidden="true"><rect width="800" height="800" rx="160" fill="#1238c9"/><path d="M242 206H590V318H242ZM242 346H360V606H242Z" fill="#fff"/><path d="M388 346H532V458H388Z" fill="#ffc94d"/></svg><span>Fronton Studio</span></a>
+    <p>Strony internetowe i menu online dla restauracji, kawiarni i małych firm. Pracuję zdalnie, dla całej Polski.</p></div>
+  <div><h2>Oferta</h2><ul><li><a href="/strona-internetowa-dla-restauracji.html">Strona dla restauracji</a></li><li><a href="/strona-internetowa-dla-malej-firmy.html">Strona dla małej firmy</a></li><li><a href="/menu-qr-dla-restauracji.html">Menu z kodem QR</a></li><li><a href="/#cennik">Cennik</a></li></ul></div>
+  <div><h2>Projekty pokazowe</h2><ul><li><a href="/bistro.html">Bistro Pod Kasztanem</a></li><li><a href="/pizzeria.html">La Fiammella</a></li><li><a href="/wulkanizacja.html">Wulkanizacja Lewar</a></li><li><a href="/klimatyzacja.html">Stopień</a></li><li><a href="/menu-qr.html">Ziarno</a></li></ul></div>
+  <div><h2>Kontakt</h2><ul><li><a href="/#kontakt">Zamów darmowy podgląd</a></li><li><a href="mailto:frontonstudio.strony@gmail.com">Napisz e-mail</a></li><li><a href="/polityka-prywatnosci.html">Polityka prywatności</a></li></ul></div>
+  <p class="dol">Ta strona nie używa ciasteczek i nie śledzi odwiedzających.</p>
+</div></footer>
 </body>
 </html>

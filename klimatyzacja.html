@@ -3,76 +3,73 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Stopień – klimatyzacja i ogrzewanie</title>
-<meta name="description" content="Montaż i serwis klimatyzacji, pomp ciepła i kotłów. Strona pokazowa.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..850&display=swap">
+<title>Stopień, klimatyzacja i ogrzewanie | projekt pokazowy Fronton Studio</title>
+<meta name="description" content="Projekt pokazowy strony firmy od klimatyzacji i ogrzewania. Suwak temperatury podpowiada klientowi właściwą usługę.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="robots" content="noindex, follow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c7464'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-size='20' font-weight='800' font-family='Arial,sans-serif' fill='%23fff'%3E°%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/pokaz.css">
+<meta name="theme-color" content="#0c7464">
 <style>
 :root{color-scheme:light;--t:#0c7464;--ink:#10201d;--pale:#eef5f3;--line:#c9dad6}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:78px}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Archivo,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-weight:800;font-stretch:118%;line-height:1.04;letter-spacing:-.02em;margin:0;text-wrap:balance}h2{font-size:clamp(32px,4.6vw,54px)}h3{font-size:22px;letter-spacing:-.01em}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Figtree F","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Anybody F","Segoe UI",sans-serif;font-weight:800;font-stretch:112%;line-height:1.06;letter-spacing:-.025em;margin:0;text-wrap:balance}h2{font-size:clamp(32px,4.6vw,54px)}h3{font-size:22px;letter-spacing:-.01em}
 p{margin:0;max-width:60ch}a{color:inherit}.band{padding:clamp(52px,7vw,96px) max(5vw,18px)}.in{max-width:1180px;margin:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 26px;border:0;border-radius:8px;background:#fff;color:var(--ink);font:700 17px/1.2 Archivo,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 26px;border:0;border-radius:8px;background:#fff;color:var(--ink);font:700 17px/1.2 "Figtree F","Segoe UI",sans-serif;text-decoration:none;cursor:pointer}
 :focus-visible{outline:3px solid #ffc94d;outline-offset:3px}
 .tint{background:var(--t);transition:background .35s}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
-<style>
-.note{background:var(--ink);color:#fff;text-align:center;font-size:14px;padding:7px 16px}.note p{max-width:none}
-header{position:sticky;top:0;z-index:5;color:#fff;padding:10px max(5vw,18px)}header .in{display:flex;align-items:center;gap:26px}header b{font-weight:800;font-stretch:118%;font-size:24px;letter-spacing:-.02em;margin-right:auto}
+header{position:sticky;top:0;z-index:5;color:#fff;padding:10px max(5vw,18px)}header .in{display:flex;align-items:center;gap:26px}header b{font-family:"Anybody F",sans-serif;font-weight:800;font-stretch:125%;font-size:24px;letter-spacing:-.02em;margin-right:auto}
 header nav{display:flex;gap:24px}header nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}header nav a:hover{text-decoration:underline;text-underline-offset:6px}
 @media(max-width:760px){header nav,header .btn{display:none}header b{padding:8px 0}}
 .hero{color:#fff;padding:0 max(5vw,18px) 44px}.hero .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 40px;align-items:center;min-height:min(560px,66vh)}
 .hero h1{font-size:clamp(38px,5vw,66px)}.hero .msg{font-size:20px;margin:20px 0 28px;min-height:3.1em;max-width:34ch}
-.num{font-weight:850;font-stretch:112%;font-size:clamp(190px,31vw,420px);line-height:.78;letter-spacing:-.07em;font-variant-numeric:tabular-nums;white-space:nowrap;padding-right:.04em}
+.num{font-family:"Anybody F",sans-serif;font-weight:800;font-stretch:120%;font-size:clamp(190px,31vw,420px);line-height:.78;letter-spacing:-.07em;font-variant-numeric:tabular-nums;white-space:nowrap;padding-right:.04em}
 .dial{max-width:1180px;margin:22px auto 0}.dial label{display:flex;justify-content:space-between;font-weight:600;font-size:16px;margin-bottom:6px}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:48px;background:none;margin:0;cursor:grab}
 input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:#ffffff66}input[type=range]::-moz-range-track{height:8px;border-radius:8px;background:#ffffff66}
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;margin-top:-18px;border-radius:50%;background:#fff;border:0}input[type=range]::-moz-range-thumb{width:44px;height:44px;border-radius:50%;background:#fff;border:0}
 @media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:26px}.num{font-size:54vw;order:-1;margin-bottom:22px}.hero .msg{margin:14px 0 20px;font-size:18px}}
+.srv{display:grid;margin-top:34px;border-top:3px solid var(--ink)}.srv article{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.5fr) 130px;gap:6px 36px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.srv h3{font-size:25px}.srv p{color:#3d524e}.srv b{text-align:right;font-size:20px;font-weight:800;white-space:nowrap}
+@media(max-width:760px){.srv h3{font-size:clamp(18px,5.4vw,24px);font-stretch:104%}.srv article{gap:6px 18px;grid-template-columns:minmax(0,1fr) auto}.srv p{grid-column:1/-1;grid-row:2}}
+#jak{background:var(--pale)}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,56px);margin-top:34px;padding:0;list-style:none;counter-reset:s}.steps li{counter-increment:s}.steps li::before{content:counter(s);display:block;font-family:"Anybody F",sans-serif;font-weight:800;font-stretch:125%;font-size:64px;line-height:1;color:var(--t);margin-bottom:12px;transition:color .35s}.steps p{margin-top:8px;color:#3d524e}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+#kontakt{color:#fff}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:34px clamp(32px,6vw,84px);align-items:start}.two>div p{margin-top:18px;font-size:19px;max-width:34ch}.two .tel{font-family:"Anybody F",sans-serif;font-weight:800;font-stretch:112%;font-size:clamp(32px,4vw,46px);letter-spacing:-.02em;white-space:nowrap}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;background:#fff;color:var(--ink);border-radius:14px;padding:clamp(20px,3vw,32px)}form .w{grid-column:1/-1}label{font-weight:600}form label{display:block;font-size:15px}
+form input,select,textarea{display:block;width:100%;min-height:50px;margin-top:5px;padding:11px 13px;border:2px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:16px "Figtree F","Segoe UI",sans-serif}textarea{min-height:96px;resize:vertical}form input:focus,select:focus,textarea:focus{border-color:var(--ink)}form .btn{background:var(--ink);color:#fff}form .btn:hover{background:#274640}#sent{font-weight:600}#sent:empty{display:none}
+footer{background:var(--ink);color:#c5d4d1;padding:24px max(5vw,18px);font-size:15px}.bar{display:none}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}footer{padding-bottom:96px}.bar{position:fixed;inset:auto 0 0;z-index:6;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 16px max(10px,env(safe-area-inset-bottom,0px));background:var(--ink)}.bar .btn{padding:10px}.bar .btn+.btn{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}}
 </style>
-<div class="note"><p>Strona pokazowa. Firma, ceny i dane kontaktowe są wymyślone.</p></div>
-<header class="tint"><div class="in"><b>Stopień</b><nav aria-label="Menu strony"><a href="#uslugi">Usługi</a><a href="#jak">Jak pracujemy</a><a href="#kontakt">Kontakt</a></nav><a class="btn" href="tel:+48125550188">12 555 01 88</a></div></header>
+</head>
+<body>
+<aside class="fs-pasek" aria-label="Informacja o projekcie">Strona pokazowa. Firma, ceny i dane są wymyślone.  <a href="/#kontakt">Chcę taką stronę</a></aside>
+<header class="tint"><div class="in"><b>Stopień</b><nav aria-label="Menu strony"><a href="#uslugi">Usługi</a><a href="#jak">Jak pracujemy</a><a href="#kontakt">Kontakt</a></nav><a class="btn" href="/#kontakt" data-pokaz="tel">12 000 01 88</a></div></header>
+<main>
 <section class="hero tint"><div class="in">
   <div><h1>Ustaw tyle, ile lubisz</h1><p class="msg" id="msg">W sam raz. Zadbamy, żeby tak było zimą i latem.</p><a class="btn" id="cta" href="#kontakt">Umów przegląd</a></div>
   <div class="num" id="num" aria-hidden="true">21°</div></div>
   <div class="dial"><label for="temp"><span>Przesuń: jak jest teraz u Ciebie?</span><output id="out" for="temp">21 stopni</output></label><input type="range" id="temp" min="15" max="29" value="21"></div>
 </section>
-<main>
-<style>
-.srv{display:grid;margin-top:34px;border-top:3px solid var(--ink)}.srv article{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.5fr) 130px;gap:6px 36px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
-.srv h3{font-size:25px}.srv p{color:#3d524e}.srv b{text-align:right;font-size:20px;font-weight:800;white-space:nowrap}
-@media(max-width:760px){.srv article{grid-template-columns:minmax(0,1fr) auto}.srv p{grid-column:1/-1;grid-row:2}}
-</style>
 <section class="band" id="uslugi"><div class="in"><h2>Chłodzimy, grzejemy, naprawiamy</h2><div class="srv">
 <article><h3>Montaż klimatyzacji</h3><p>Dobór mocy do pomieszczenia, montaż w jeden dzień i pokazanie obsługi.</p><b>od 3200 zł</b></article>
 <article><h3>Serwis i odgrzybianie</h3><p>Czyszczenie, filtry, kontrola czynnika. Najlepiej wiosną, przed upałami.</p><b>od 250 zł</b></article>
 <article><h3>Pompy ciepła</h3><p>Dobór, montaż i uruchomienie. Pomożemy też zebrać dokumenty do dotacji.</p><b>wycena</b></article>
 <article><h3>Kotły gazowe</h3><p>Coroczny przegląd, naprawa i wymiana na nowy.</p><b>od 220 zł</b></article>
-<article><h3>Awaria</h3><p>Nie grzeje albo cieknie? Zadzwoń, powiemy od razu, kiedy możemy być.</p><b><a href="tel:+48125550188">12 555 01 88</a></b></article>
+<article><h3>Awaria</h3><p>Nie grzeje albo cieknie? Zadzwoń, powiemy od razu, kiedy możemy być.</p><b><a href="/#kontakt" data-pokaz="tel">12 000 01 88</a></b></article>
 </div></div></section>
-<style>
-#jak{background:var(--pale)}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,56px);margin-top:34px;padding:0;list-style:none;counter-reset:s}.steps li{counter-increment:s}.steps li::before{content:counter(s);display:block;font-weight:850;font-stretch:118%;font-size:64px;line-height:1;color:var(--t);margin-bottom:12px;transition:color .35s}.steps p{margin-top:8px;color:#3d524e}
-@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="band" id="jak"><div class="in"><h2>Od telefonu do działającego urządzenia</h2><ol class="steps">
 <li><h3>Rozmowa</h3><p>Pytamy o metraż, piętro i to, co się dzieje. Zwykle wystarczy kilka minut.</p></li>
 <li><h3>Wycena</h3><p>Przyjeżdżamy, mierzymy i podajemy jedną cenę za całość, na piśmie.</p></li>
 <li><h3>Montaż</h3><p>Sprzątamy po sobie, uruchamiamy sprzęt i przypominamy o przeglądzie.</p></li></ol></div></section>
-<style>
-#kontakt{color:#fff}.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:34px clamp(32px,6vw,84px);align-items:start}.two>div p{margin-top:18px;font-size:19px;max-width:34ch}.two .tel{font-weight:850;font-stretch:112%;font-size:clamp(32px,4vw,46px);letter-spacing:-.02em;white-space:nowrap}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;background:#fff;color:var(--ink);border-radius:14px;padding:clamp(20px,3vw,32px)}form .w{grid-column:1/-1}label{font-weight:600}form label{display:block;font-size:15px}
-form input,select,textarea{display:block;width:100%;min-height:50px;margin-top:5px;padding:11px 13px;border:2px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:16px Archivo,"Segoe UI",sans-serif}textarea{min-height:96px;resize:vertical}form input:focus,select:focus,textarea:focus{border-color:var(--ink)}form .btn{background:var(--ink);color:#fff}form .btn:hover{background:#274640}#sent{font-weight:600}#sent:empty{display:none}
-footer{background:var(--ink);color:#c5d4d1;padding:24px max(5vw,18px);font-size:15px}.bar{display:none}
-@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}footer{padding-bottom:96px}.bar{position:fixed;inset:auto 0 0;z-index:6;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 16px max(10px,env(safe-area-inset-bottom,0px));background:var(--ink)}.bar .btn{padding:10px}.bar .btn+.btn{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}}
-</style>
-<section class="band tint" id="kontakt"><div class="in two"><div><h2>Powiedz, co się dzieje</h2><p class="tel"><a href="tel:+48125550188">12 555 01 88</a></p><p>Poniedziałek–piątek 7–18, w sezonie także soboty. Pracujemy w Krakowie i do 40 km wokół.</p></div>
+<section class="band tint" id="kontakt"><div class="in two"><div><h2>Powiedz, co się dzieje</h2><p class="tel"><a href="/#kontakt" data-pokaz="tel">12 000 01 88</a></p><p>Poniedziałek–piątek 7–18, w sezonie także soboty. Pracujemy w Krakowie i do 40 km wokół.</p></div>
 <form id="f"><label>Imię<input id="k-imie" name="imie" autocomplete="given-name" required></label><label>Telefon<input id="k-tel" name="telefon" type="tel" autocomplete="tel" required></label><label class="w">Czego potrzebujesz?<select id="k-co" name="usluga"><option>Przegląd urządzenia</option><option>Montaż klimatyzacji</option><option>Naprawa lub serwis ogrzewania</option><option>Pompa ciepła</option></select></label><label class="w">Kilka słów<textarea id="k-opis" name="opis"></textarea></label><button class="btn w">Poproś o kontakt</button><p class="w" id="sent" role="status"></p></form></div></section>
 </main>
-<footer><div class="in">Stopień. Strona pokazowa Fronton Studio, firma nie istnieje.</div></footer>
-<div class="bar"><a class="btn" href="tel:+48125550188">Zadzwoń</a><a class="btn" href="#kontakt">Napisz</a></div>
+<footer><div class="in">Stopień. Strona pokazowa, firma nie istnieje. Projekt: <a href="/">Fronton Studio</a></div></footer>
+<nav class="bar" aria-label="Szybki kontakt"><a class="btn" href="/#kontakt" data-pokaz="tel">Zadzwoń</a><a class="btn" href="#kontakt">Napisz</a></nav>
 <script>
 {
 const $=i=>document.getElementById(i),S=[[15,[21,82,214]],[21,[12,116,100]],[29,[206,56,22]]];
@@ -83,4 +80,6 @@ $('temp').addEventListener('input',set);set();
 $('f').addEventListener('submit',e=>{e.preventDefault();e.target.reset();set();$('sent').textContent='To wersja pokazowa, więc nic nie zostało wysłane. Na gotowej stronie zapytanie trafi na e-mail firmy.'});
 }
 </script>
-</body></html>
+<script src="/assets/pokaz.js" defer></script>
+</body>
+</html>

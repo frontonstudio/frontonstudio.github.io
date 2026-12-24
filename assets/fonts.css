@@ -1,0 +1,17 @@
+/* Kroje pisma trzymane na własnym serwerze. Licencja SIL Open Font License 1.1 */
+@font-face{font-family:"Archivo";src:url(fonts/archivo.woff2) format("woff2");font-weight:400 800;font-stretch:62% 125%;font-display:swap;unicode-range:U+0020-00FF,U+2000-206F,U+20AC,U+2190-2193,U+2212}
+@font-face{font-family:"Archivo";src:url(fonts/archivo-pl.woff2) format("woff2");font-weight:400 800;font-stretch:62% 125%;font-display:swap;unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Bricolage";src:url(fonts/bricolage.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0020-00FF,U+2000-206F,U+20AC,U+2190-2193,U+2212}
+@font-face{font-family:"Bricolage";src:url(fonts/bricolage-pl.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Fraunces F";src:url(fonts/fraunces.woff2) format("woff2");font-weight:900;font-display:swap;unicode-range:U+0020-00FF,U+2000-206F,U+20AC,U+2190-2193,U+2212}
+@font-face{font-family:"Fraunces F";src:url(fonts/fraunces-pl.woff2) format("woff2");font-weight:900;font-display:swap;unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Instrument";src:url(fonts/instrument.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0020-00FF,U+2000-206F,U+20AC,U+2190-2193,U+2212}
+@font-face{font-family:"Instrument";src:url(fonts/instrument-pl.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Figtree F";src:url(fonts/figtree.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0020-00FF,U+2000-206F,U+20AC,U+2190-2193,U+2212}
+@font-face{font-family:"Figtree F";src:url(fonts/figtree-pl.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Young Serif F";src:url(fonts/young-serif.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0020-00FF,U+2000-206F,U+20AC,U+2190-2193,U+2212}
+@font-face{font-family:"Young Serif F";src:url(fonts/young-serif-pl.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Anybody F";src:url(fonts/anybody.woff2) format("woff2");font-weight:800;font-stretch:100% 150%;font-display:swap;unicode-range:U+0020-00FF,U+2000-206F,U+20AC,U+2190-2193,U+2212}
+@font-face{font-family:"Anybody F";src:url(fonts/anybody-pl.woff2) format("woff2");font-weight:800;font-stretch:100% 150%;font-display:swap;unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Sofia XC";src:url(fonts/sofia-xc.woff2) format("woff2");font-weight:600 900;font-display:swap;unicode-range:U+0020-00FF,U+2000-206F,U+20AC,U+2190-2193,U+2212}
+@font-face{font-family:"Sofia XC";src:url(fonts/sofia-xc-pl.woff2) format("woff2");font-weight:600 900;font-display:swap;unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}

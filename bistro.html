@@ -3,15 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bistro Pod Kasztanem – Łódź</title>
-<meta name="description" content="Domowe obiady jak u babci: codziennie inna zupa, drugie danie i kompot. Na miejscu, na wynos i z dowozem w okolicy.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
+<title>Bistro Pod Kasztanem, obiady domowe | projekt pokazowy Fronton Studio</title>
+<meta name="description" content="Projekt pokazowy strony baru z obiadami domowymi. Domowe obiady jak u babci: codziennie inna zupa, drugie danie i kompot. Na miejscu, na wynos i z dowozem w okolicy.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="robots" content="noindex, follow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5a45'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-size='20' font-weight='800' font-family='Arial,sans-serif' fill='%23fff'%3EB%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/pokaz.css">
+<meta name="theme-color" content="#1f5a45">
 <style>
-:root{--tile:#f4f6f1;--enamel:#1f5a45;--enamel2:#174535;--tomato:#d63a22;--mustard:#f0b93a;--ink:#17221d;--muted:#5b6a62;--line:#d9ded6}
+:root{--tile:#f4f6f1;--enamel:#1f5a45;--enamel2:#174535;--tomato:#d63a22;--mustard:#f0b93a;--ink:#17221d;--muted:#53625a;--line:#d9ded6}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--tile);color:var(--ink);font:17px/1.55 "Bricolage Grotesque",system-ui,sans-serif;font-optical-sizing:auto}
+body{margin:0;background:var(--tile);color:var(--ink);font:17px/1.55 Bricolage,system-ui,sans-serif;font-optical-sizing:auto}
 a{color:inherit}
 h1,h2,h3{margin:0;line-height:1.02;letter-spacing:-.02em;font-weight:800}
 p{margin:0}
@@ -22,7 +27,7 @@ p{margin:0}
 .top{background:var(--enamel);color:#fff;padding:22px 0 0;position:relative;overflow:hidden}
 .top::after{content:"";position:absolute;inset:auto 0 0 0;height:56px;background:var(--tile)}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:15px}
-.bar a{text-decoration:none;opacity:.9}
+.bar a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;opacity:.9}
 .status{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);padding:6px 12px;border-radius:99px;font-size:14px}
 .status i{width:9px;height:9px;border-radius:50%;background:#9fd3b6}
 .status.zamk i{background:#ff9a8a}
@@ -48,13 +53,14 @@ p{margin:0}
 .kartka .uwaga{font-size:14px;color:var(--muted);margin-top:14px;max-width:30ch}
 
 /* sekcje */
-section{padding:64px 0}
-section h2{font-size:clamp(34px,5vw,52px);margin-bottom:28px}
+main section{padding:64px 0}
+main section h2{font-size:clamp(34px,5vw,52px);margin-bottom:28px}
 .karta{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 56px}
 .kat h3{font-size:22px;color:var(--enamel);padding-bottom:8px;border-bottom:3px solid var(--enamel);margin-bottom:6px}
 .poz{display:flex;align-items:baseline;gap:10px;padding:9px 0}
-.poz span{flex:0 1 auto}
-.poz em{display:block;font-style:normal;font-size:14px;color:var(--muted)}
+.poz{flex-wrap:wrap}
+.poz span{flex:0 1 auto;max-width:calc(100% - 86px)}
+.poz em{flex:0 0 100%;order:4;margin-top:-8px;font-style:normal;font-size:14px;color:var(--muted)}
 .poz .kropki{flex:1 1 auto;border-bottom:2px dotted #b9c2bb;transform:translateY(-5px);min-width:20px}
 .poz strong{white-space:nowrap;font-weight:600}
 .dopisek{margin-top:26px;color:var(--muted);font-size:15px}
@@ -67,7 +73,7 @@ td:last-child{text-align:right;font-variant-numeric:tabular-nums}
 tr.dzis td{font-weight:600;color:var(--enamel)}
 .adres{margin-top:26px;font-size:18px}
 .adres a{font-weight:600}
-.mapa{width:100%;aspect-ratio:4/3;border:0;border-radius:10px;background:#e6ebe4}
+.mapa{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/3}.mapa svg{display:block;width:100%;height:100%}.mapa p{position:absolute;left:0;right:0;bottom:0;background:rgba(255,255,255,.92);padding:10px 16px;font-size:14px;color:var(--muted)}
 
 .extra{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .extra div{border-left:4px solid var(--mustard);padding:4px 0 4px 16px}
@@ -85,6 +91,7 @@ footer strong{color:#fff;font-size:20px}
 .dol .t{background:var(--tomato);color:#fff}
 .dol .m{background:var(--enamel);color:#fff}
 
+@media (max-width:1140px){.cena{right:-2px}}
 @media (max-width:820px){
  .hero{grid-template-columns:1fr;gap:26px;padding-top:30px}
  .akcje{margin-bottom:10px}
@@ -93,31 +100,32 @@ footer strong{color:#fff;font-size:20px}
  .cena{right:-4px;width:90px;height:90px;font-size:22px}
  .dol{display:flex}
  .bar .tel-top{display:none}
- section{padding:48px 0}
+ main section{padding:48px 0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<aside class="fs-pasek" aria-label="Informacja o projekcie">Strona pokazowa. Lokal, ceny i dane są wymyślone.  <a href="/#kontakt">Chcę taką stronę</a></aside>
 <header class="top">
  <div class="wrap">
-  <div class="bar"><span class="status" id="status"><i></i><span>Łódź, Polesie</span></span><a class="tel-top" href="tel:+48500100200">500 100 200</a></div>
+  <div class="bar"><span class="status" id="status"><i></i><span>Łódź, Polesie</span></span><a class="tel-top" href="/#kontakt" data-pokaz="tel">42 000 12 00</a></div>
   <div class="hero">
    <div>
     <h1>Bistro Pod Kasztanem</h1>
     <p class="lead">Domowe obiady jak u babci: codziennie inna zupa, drugie danie i kompot. Na miejscu, na wynos i z dowozem w okolicy.</p>
     <div class="akcje">
-     <a class="btn tel" href="tel:+48500100200"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Zadzwoń i zamów</a>
-     <a class="btn map" href="https://www.google.com/maps/search/?api=1&query=ul.%20Kasztanowa%2012%2C%20%C5%81%C3%B3d%C5%BA" target="_blank" rel="noopener">Jak dojechać</a>
+     <a class="btn tel" href="/#kontakt" data-pokaz="tel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Zadzwoń i zamów</a>
+     <a class="btn map" href="/#kontakt" data-pokaz="mapa">Jak dojechać</a>
     </div>
    </div>
-   <div class="kartka" aria-labelledby="md">
+   <section class="kartka" aria-labelledby="md">
     <h2 id="md">Dziś w zestawie</h2>
     <p class="data" id="data">poniedziałek</p>
     <ul><li><b>Zupa</b>Pomidorowa z makaronem</li><li><b>Drugie danie</b>Kotlet schabowy, ziemniaki z koperkiem, mizeria</li><li><b>Do picia</b>Kompot z czereśni</li></ul>
     <p class="uwaga">Zestaw do wyczerpania. Najpewniej zadzwonić i odłożyć porcję.</p>
     <div class="cena">32 zł<small>cały zestaw</small></div>
-   </div>
+   </section>
   </div>
  </div>
 </header>
@@ -125,30 +133,28 @@ footer strong{color:#fff;font-size:20px}
 <main>
 <section id="menu"><div class="wrap">
  <h2>Karta</h2>
- <div class="karta"><div class="kat"><h3>Zupy</h3><div class="poz"><span>Żurek na zakwasie z jajkiem</span><i class="kropki"></i><strong>17 zł</strong></div><div class="poz"><span>Rosół z makaronem</span><i class="kropki"></i><strong>14 zł</strong></div><div class="poz"><span>Barszcz czerwony z uszkami</span><i class="kropki"></i><strong>16 zł</strong></div></div><div class="kat"><h3>Dania główne</h3><div class="poz"><span>Kotlet schabowy<em>ziemniaki, surówka z kapusty</em></span><i class="kropki"></i><strong>29 zł</strong></div><div class="poz"><span>Gołąbki w sosie pomidorowym<em>2 sztuki, ziemniaki</em></span><i class="kropki"></i><strong>27 zł</strong></div><div class="poz"><span>Placki ziemniaczane<em>ze śmietaną albo z gulaszem +8 zł</em></span><i class="kropki"></i><strong>24 zł</strong></div><div class="poz"><span>Filet z kurczaka<em>frytki lub ziemniaki, surówka</em></span><i class="kropki"></i><strong>28 zł</strong></div></div><div class="kat"><h3>Pierogi</h3><div class="poz"><span>Ruskie<em>10 sztuk, z cebulką</em></span><i class="kropki"></i><strong>24 zł</strong></div><div class="poz"><span>Z mięsem<em>10 sztuk, ze skwarkami</em></span><i class="kropki"></i><strong>26 zł</strong></div><div class="poz"><span>Z kapustą i grzybami<em>10 sztuk</em></span><i class="kropki"></i><strong>25 zł</strong></div></div><div class="kat"><h3>Na słodko i do picia</h3><div class="poz"><span>Naleśniki z serem<em>3 sztuki</em></span><i class="kropki"></i><strong>19 zł</strong></div><div class="poz"><span>Szarlotka na ciepło</span><i class="kropki"></i><strong>12 zł</strong></div><div class="poz"><span>Kompot domowy<em>0,4 l</em></span><i class="kropki"></i><strong>6 zł</strong></div><div class="poz"><span>Kawa, herbata</span><i class="kropki"></i><strong>8 zł</strong></div></div></div>
+ <div class="karta"><div class="kat"><h3>Zupy</h3><div class="poz"><span>Żurek na zakwasie z jajkiem</span><i class="kropki" aria-hidden="true"></i><strong>17 zł</strong></div><div class="poz"><span>Rosół z makaronem</span><i class="kropki" aria-hidden="true"></i><strong>14 zł</strong></div><div class="poz"><span>Barszcz czerwony z uszkami</span><i class="kropki" aria-hidden="true"></i><strong>16 zł</strong></div></div><div class="kat"><h3>Dania główne</h3><div class="poz"><span>Kotlet schabowy</span><i class="kropki" aria-hidden="true"></i><strong>29 zł</strong><em>ziemniaki, surówka z kapusty</em></div><div class="poz"><span>Gołąbki w sosie pomidorowym</span><i class="kropki" aria-hidden="true"></i><strong>27 zł</strong><em>2 sztuki, ziemniaki</em></div><div class="poz"><span>Placki ziemniaczane</span><i class="kropki" aria-hidden="true"></i><strong>24 zł</strong><em>ze śmietaną albo z gulaszem +8 zł</em></div><div class="poz"><span>Filet z kurczaka</span><i class="kropki" aria-hidden="true"></i><strong>28 zł</strong><em>frytki lub ziemniaki, surówka</em></div></div><div class="kat"><h3>Pierogi</h3><div class="poz"><span>Ruskie</span><i class="kropki" aria-hidden="true"></i><strong>24 zł</strong><em>10 sztuk, z cebulką</em></div><div class="poz"><span>Z mięsem</span><i class="kropki" aria-hidden="true"></i><strong>26 zł</strong><em>10 sztuk, ze skwarkami</em></div><div class="poz"><span>Z kapustą i grzybami</span><i class="kropki" aria-hidden="true"></i><strong>25 zł</strong><em>10 sztuk</em></div></div><div class="kat"><h3>Na słodko i do picia</h3><div class="poz"><span>Naleśniki z serem</span><i class="kropki" aria-hidden="true"></i><strong>19 zł</strong><em>3 sztuki</em></div><div class="poz"><span>Szarlotka na ciepło</span><i class="kropki" aria-hidden="true"></i><strong>12 zł</strong></div><div class="poz"><span>Kompot domowy</span><i class="kropki" aria-hidden="true"></i><strong>6 zł</strong><em>0,4 l</em></div><div class="poz"><span>Kawa, herbata</span><i class="kropki" aria-hidden="true"></i><strong>8 zł</strong></div></div></div>
  <p class="dopisek">Pojemnik na wynos 1 zł. Płatność kartą i gotówką.</p>
 </div></section>
-
-
 
 <section class="info" id="kontakt"><div class="wrap grid">
  <div>
   <h2>Godziny</h2>
   <table id="godz"><tr><td>Poniedziałek</td><td>11:00–17:00</td></tr><tr><td>Wtorek</td><td>11:00–17:00</td></tr><tr><td>Środa</td><td>11:00–17:00</td></tr><tr><td>Czwartek</td><td>11:00–17:00</td></tr><tr><td>Piątek</td><td>11:00–17:00</td></tr><tr><td>Sobota</td><td>12:00–15:00</td></tr><tr><td>Niedziela</td><td>nieczynne</td></tr></table>
-  <p class="adres">ul. Kasztanowa 12, Łódź<br><a href="tel:+48500100200">500 100 200</a><br><a href="mailto:pod.kasztanem@gmail.com">pod.kasztanem@gmail.com</a></p>
+  <p class="adres">ul. Obiadowa 12, Łódź<br><a href="/#kontakt" data-pokaz="tel">42 000 12 00</a><br><a href="/#kontakt" data-pokaz="mail">kontakt@podkasztanem.pl</a></p>
  </div>
- <iframe class="mapa" title="Mapa dojazdu do Bistro Pod Kasztanem" loading="lazy" src="https://maps.google.com/maps?q=ul.%20Kasztanowa%2012%2C%20%C5%81%C3%B3d%C5%BA&z=16&output=embed"></iframe>
+ <div class="mapa" role="img" aria-label="Rysunek mapy z zaznaczonym bistro. Na prawdziwej stronie jest tu mapa Google."><svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#dfe7da" d="M0 0h640v480H0z"/><path fill="#bcd6b4" d="M380-10 660-10V150L452 176Z"/><path fill="#c9dbe6" d="M-10 372Q150 330 260 400T650 420V500H-10Z"/><g fill="none" stroke="#fff" stroke-width="22"><path d="M-10 120 660 60M-10 262 660 214M150-10 214 500M430-10 470 500M300-10 330 350"/></g><g fill="none" stroke="#fff" stroke-width="10"><path d="M-10 190 200 176M220 330 460 316M556-10 590 500M60-10 96 370"/></g><g font-family="Bricolage,sans-serif" font-size="17" font-weight="600" fill="#5b6a62"><text transform="translate(36 251) rotate(-4)">ul. Obiadowa</text><text transform="translate(502 98) rotate(-6)" fill="#4c7a45">park</text></g><path fill="#d63a22" d="M322 232c-30-34-44-54-44-78a44 44 0 0 1 88 0c0 24-14 44-44 78Z"/><circle cx="322" cy="153" r="17" fill="#fff"/></svg><p>Na prawdziwej stronie jest tu mapa Google z trasą.</p></div>
 </div></section>
 
-<section><div class="wrap"><h2>Poza obiadem</h2><div class="extra"><div><h3>Abonament obiadowy</h3><p>10 zestawów dnia taniej. Dobre dla pracowników z okolicy.</p></div><div><h3>Catering</h3><p>Chrzciny, komunie, stypy i spotkania w firmie. Menu ustalamy przez telefon.</p></div><div><h3>Dowóz</h3><p>W promieniu 3 km od lokalu, przy zamówieniu od 60 zł.</p></div></div></div></section>
+<section><div class="wrap"><h2>Poza obiadem</h2><div class="extra"><div><h3>Abonament obiadowy</h3><p>10 zestawów dnia taniej. Dobre dla pracowników z okolicy.</p></div><div><h3>Catering</h3><p>Chrzciny, komunie, urodziny i spotkania w firmie. Menu ustalamy przez telefon.</p></div><div><h3>Dowóz</h3><p>W promieniu 3 km od lokalu, przy zamówieniu od 60 zł.</p></div></div></div></section>
 </main>
 
 <footer><div class="wrap">
- <div><strong>Bistro Pod Kasztanem</strong><br>ul. Kasztanowa 12, Łódź</div>
- <div>Strona pokazowa. Lokal i dane są przykładowe. Wykonanie: Fronton Studio</div>
+ <div><strong>Bistro Pod Kasztanem</strong><br>ul. Obiadowa 12, Łódź</div>
+ <div>Strona pokazowa, lokal nie istnieje. Projekt: <a href="/">Fronton Studio</a></div>
 </div></footer>
 
-<nav class="dol" aria-label="Szybki kontakt"><a class="t" href="tel:+48500100200">Zadzwoń</a><a class="m" href="https://www.google.com/maps/search/?api=1&query=ul.%20Kasztanowa%2012%2C%20%C5%81%C3%B3d%C5%BA" target="_blank" rel="noopener">Dojazd</a></nav>
+<nav class="dol" aria-label="Szybki kontakt"><a class="t" href="/#kontakt" data-pokaz="tel">Zadzwoń</a><a class="m" href="/#kontakt" data-pokaz="mapa">Dojazd</a></nav>
 
 <script>
 (function(){
@@ -161,8 +167,9 @@ footer strong{color:#fff;font-size:20px}
  else{s.className='status zamk';
   for(var i=0;i<8;i++){var k=(dz+i)%7,g=H[k];if(!g)continue;if(i===0&&min<m(g[0])){t.textContent='Otwieramy dziś o '+g[0];break}if(i>0){t.textContent='Zamknięte, otwieramy '+(i===1?'jutro':['w poniedziałek','we wtorek','w środę','w czwartek','w piątek','w sobotę','w niedzielę'][k])+' o '+g[0];break}}}
  var el=document.getElementById('data');
- if(el&&el.dataset.auto!=='0'&&true){el.textContent=d.toLocaleDateString('pl-PL',{weekday:'long',day:'numeric',month:'long'});}
+ if(el&&el.dataset.auto!=='0'){el.textContent=d.toLocaleDateString('pl-PL',{weekday:'long',day:'numeric',month:'long'});}
 })();
 </script>
+<script src="/assets/pokaz.js" defer></script>
 </body>
 </html>

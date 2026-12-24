@@ -1,10 +1,29 @@
 # Fronton Studio
 
-> Fronton Studio robi proste strony internetowe i menu online dla restauracji, barów z obiadami domowymi, cukierni i innych małych firm. Pracuje zdalnie, w całej Polsce.
+> Fronton Studio robi strony internetowe i menu online dla restauracji, barów, pizzerii, kawiarni i małych firm usługowych. Prowadzi je Wiktor. Praca zdalna, cała Polska, kontakt mailowy.
 
-- Strona dla lokalu: menu (także menu dnia), ceny, godziny otwarcia, mapa dojazdu, przycisk „Zadzwoń”.
-- Cena: od 300 zł jednorazowo. Opcjonalna opieka i aktualizacja menu: 40 zł miesięcznie.
-- Przed zamówieniem lokal dostaje darmowy koncept strony.
-- Kontakt: frontonstudio.strony@gmail.com
-- Przykłady: https://frontonstudio.pl/bistro.html i https://frontonstudio.pl/pizzeria.html
-- [Menu online z kodem QR – przykład](https://frontonstudio.pl/menu-qr.html): menu kawiarni w telefonie gościa, PL/EN, z alergenami; 150 zł jednorazowo.
+Najpierw klient dostaje darmowy podgląd strony, zwykle tego samego dnia. Płaci dopiero, gdy podgląd mu się spodoba.
+
+## Cennik
+
+- Strona internetowa: 300 zł jednorazowo. Oferta lub menu z cenami, godziny otwarcia, mapa, przycisk „Zadzwoń”, formularz, tytuł i opis pod Google, dwie rundy poprawek.
+- Menu online z kodem QR: 150 zł jednorazowo. Po polsku i angielsku, z alergenami, kody gotowe do druku. Bez domeny i własnej strony.
+- Menu do druku i na social media: 150 zł. Plik PDF oraz wersja na Facebooka i Instagram.
+- Opieka nad stroną: 40 zł miesięcznie, rezygnacja w dowolnym miesiącu.
+- Pojedyncza zmiana bez opieki: od 30 zł.
+- Domenę klient kupuje na siebie, zwykle za 50–60 zł rocznie.
+
+Fronton Studio nie robi sklepów internetowych ani systemów zamówień z płatnością online.
+
+## Strony
+
+- [Strona główna](https://frontonstudio.pl/)
+- [Strona dla restauracji: co musi mieć i ile kosztuje](https://frontonstudio.pl/strona-internetowa-dla-restauracji.html)
+- [Strona dla małej firmy usługowej](https://frontonstudio.pl/strona-internetowa-dla-malej-firmy.html)
+- [Menu z kodem QR: jak działa i kiedy się opłaca](https://frontonstudio.pl/menu-qr-dla-restauracji.html)
+
+## Projekty pokazowe (firmy wymyślone)
+
+- [Bistro Pod Kasztanem](https://frontonstudio.pl/bistro.html), [La Fiammella](https://frontonstudio.pl/pizzeria.html), [Wulkanizacja Lewar](https://frontonstudio.pl/wulkanizacja.html), [Stopień](https://frontonstudio.pl/klimatyzacja.html), [Ziarno, menu z kodem QR](https://frontonstudio.pl/menu-qr.html)
+
+Kontakt: frontonstudio.strony@gmail.com
