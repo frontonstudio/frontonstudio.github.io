@@ -25,7 +25,7 @@ h2{font-size:clamp(44px,6.4vw,80px)}p{margin:0;max-width:58ch}a{color:inherit}
 :focus-visible{outline:3px solid var(--ham);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 .top{position:relative;overflow:hidden;color:#fff;background:var(--char)}
-.photo{position:absolute;right:max(-150px,calc(50vw - 860px));bottom:0;width:min(840px,62vw);aspect-ratio:1}.photo img{display:block;width:100%;height:100%;transform:rotate(var(--obr,0deg))}
+.photo{position:absolute;right:0;top:0;bottom:0;width:min(74vw,1240px)}.photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:58% 50%}.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#120f0d,rgba(18,15,13,.5) 34%,transparent 62%),linear-gradient(0deg,#120f0d,transparent 22%)}
 .hero{z-index:1}
 header{position:sticky;top:0;z-index:4;background:var(--char);color:#fff;padding:10px max(5vw,18px)}header .in{display:flex;align-items:center;gap:28px}
 header b{font:900 32px/1 "Fraunces F",Georgia,serif;margin-right:auto;color:var(--dough)}header nav{display:flex;gap:26px}header nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}header nav a:hover{text-decoration:underline;text-underline-offset:6px}
@@ -35,7 +35,7 @@ header .btn{background:#120f0d;color:#fff;box-shadow:inset 0 0 0 2px #ffffff99}h
 .go{display:flex;flex-wrap:wrap;gap:12px}.hero .open{font-size:17px;font-weight:600;margin:26px 0 0;color:var(--dough)}
 header b,header .btn{white-space:nowrap}@media(max-width:900px){header nav{display:none}}
 @media(max-width:760px){header .btn{display:none}header{padding:14px 18px}
-.photo{position:relative;right:auto;bottom:auto;width:116vw;margin:-34vw 0 0 14vw}
+.photo{position:relative;right:auto;bottom:auto;width:100%;height:78vw}.photo::after{background:linear-gradient(0deg,#120f0d,transparent 40%)}
 .hero .in{min-height:0;padding:30px 0 52px}.hero h1{font-size:clamp(58px,18vw,84px)}.hero p{font-size:18px;margin:18px 0 24px}.hero .alt{display:none}}
 .craft{color:#fff;padding-block:clamp(40px,5vw,72px)}.craft .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,5vw,72px)}
 .craft b{display:block;font:900 clamp(38px,4.8vw,64px)/1 "Fraunces F",Georgia,serif;letter-spacing:-.015em;color:var(--dough);margin-bottom:12px;white-space:nowrap}.craft p{font-size:17px;color:#e9e0d8;max-width:32ch}
@@ -75,7 +75,7 @@ footer{border-top:1px solid #ffffff2e;color:#cbbfb5;padding:26px max(5vw,18px);f
     <a class="btn" href="/#kontakt" data-pokaz="tel">42 000 01 23</a></div></header>
 <main>
 <div class="top">
-  <div class="photo"><img id="pizza" src="/assets/img/pizza.svg" width="1000" height="1000" alt="Rysunek margherity z mozzarellą i bazylią" fetchpriority="high"></div>
+  <div class="photo"><img src="/rant/ogien-1600.webp" width="1600" height="1067" alt="Pizza na łopacie przed ogniem w piecu opalanym drewnem" fetchpriority="high"></div>
   <section class="hero"><div class="in">
     <h1>Prosto z ognia</h1>
     <p>Neapolitańska pizza o puszystym, przyrumienionym brzegu i miękkim, sprężystym środku.</p>
@@ -125,7 +125,7 @@ footer{border-top:1px solid #ffffff2e;color:#cbbfb5;padding:26px max(5vw,18px);f
   <div><h3>Adres</h3><p>ul. Ogniowa 8, Łódź</p><p><a href="/#kontakt" data-pokaz="mapa">Pokaż trasę</a></p></div>
 </div></div></section>
 </main>
-<footer><div class="in">Pizzeria La Fiammella. Strona pokazowa, lokal nie istnieje. Projekt: <a href="/">Fronton Studio</a></div></footer>
+<footer><div class="in">Pizzeria La Fiammella. Strona pokazowa, lokal nie istnieje. Projekt: <a href="/">Fronton Studio</a>. Zdjęcie: Fabrizio Pullara, Unsplash</div></footer>
 <nav class="bar" aria-label="Szybki kontakt"><a class="btn" href="/#kontakt" data-pokaz="tel">Zadzwoń</a><a class="btn alt" href="#stolik">Zarezerwuj</a></nav>
 
 <script>
@@ -134,8 +134,6 @@ const $=i=>document.getElementById(i);
 const n=new Date(),d=n.getDay(),to=d===5||d===6?24:22;if(n.getHours()>=12&&n.getHours()<to)$('open').textContent=`Teraz otwarte, dziś do ${to}:00`;
 // najwcześniejszy dzień rezerwacji to dziś
 $('f-data').min=new Date(n-n.getTimezoneOffset()*6e4).toISOString().slice(0,10);
-// pizza obraca się lekko razem z przewijaniem
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let t=0;addEventListener('scroll',()=>{t||(t=requestAnimationFrame(()=>{t=0;$('pizza').style.setProperty('--obr',Math.min(scrollY,1200)/14+'deg')}))},{passive:true})}
 $('ask').addEventListener('submit',e=>{e.preventDefault();e.target.reset();$('sent').textContent='To wersja pokazowa, więc nic nie zostało wysłane. Na gotowej stronie rezerwacja trafi na e-mail lokalu.'});
 }
 </script>

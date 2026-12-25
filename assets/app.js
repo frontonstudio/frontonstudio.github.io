@@ -53,7 +53,7 @@
       $('#adres').textContent=adres(pole.value);
     };
     var wstaw=function(k){
-      var t=document.getElementById('szkic-'+k);
+      var t=document.getElementById('szkic-'+k);$('.telefon').setAttribute('data-s',k);
       ekrany.forEach(function(e){var s=$('.s',e);if(s)s.remove();e.appendChild(t.content.firstElementChild.cloneNode(true))});
       wpisz();
     };
@@ -65,7 +65,7 @@
       setTimeout(function(){
         if(nr!==licznik)return;
         wstaw(k);
-        var im=$$('.ekran .kolo'),czek=Promise.all(im.map(function(i){return i.decode?i.decode().catch(function(){}):0}).concat(document.fonts?document.fonts.ready:0));
+        var im=$$('.ekran img'),czek=Promise.all(im.map(function(i){return i.decode?i.decode().catch(function(){}):0}).concat(document.fonts?document.fonts.ready:0));
         Promise.race([czek,new Promise(function(r){setTimeout(r,900)})]).then(function(){
           if(nr===licznik)requestAnimationFrame(function(){ekrany.forEach(function(e){e.classList.remove('zamkniete')})});
         });

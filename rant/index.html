@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rant, pizzeria w Krakowie</title>
+<meta name="description" content="Pizzeria w Krakowie z piecem na drewno. Ciasto rośnie dwie doby. Zamów pizzę na miejsce, na wynos albo z dowozem, także pół na pół.">
+<meta name="theme-color" content="#1d3fa8">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<link rel="icon" href="znak.svg" type="image/svg+xml">
+<link rel="preload" href="rammetto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="pomin" href="#tresc">Przejdź do treści</a>
+
+<header class="gora">
+  <div class="srodek">
+    <a class="logo" href="#start" aria-label="Rant, początek strony">Rant</a>
+    <nav aria-label="Główna">
+      <a href="#pizze">Pizze</a>
+      <a href="#pol">Pół na pół</a>
+      <a href="#ciasto">Ciasto</a>
+      <a href="#dojazd">Dojazd</a>
+    </nav>
+    <button type="button" class="koszyk-guzik" data-koszyk>Zamówienie <b data-suma>0 zł</b></button>
+  </div>
+</header>
+
+<main id="tresc">
+
+<section class="wejscie" id="start">
+  <div class="srodek">
+    <h1>Zjedz też brzeg</h1>
+    <div class="boki">
+      <p class="opis">Pizza z&nbsp;pieca na drewno. Ciasto rośnie dwie doby, więc rant jest lekki i&nbsp;szkoda go zostawiać na talerzu.</p>
+      <div class="akcje">
+        <a class="guzik guzik-bialy" href="#pizze">Wybierz pizzę</a>
+        <a class="guzik guzik-ramka" href="#pol">Złóż pół na pół</a>
+        <p data-dzis>Codziennie od 12:00</p>
+      </div>
+    </div>
+  </div>
+  <div class="slonce"><img src="margherita-480.webp" srcset="margherita-480.webp 480w, margherita-900.webp 900w, margherita-1400.webp 1400w" sizes="(max-width: 760px) 124vw, 68vw" width="1400" height="1400" alt="Margherita z wypieczonym, nakrapianym brzegiem" fetchpriority="high" data-obrot=".07"></div>
+</section>
+
+<section class="pizze" id="pizze" aria-labelledby="pizze-tyt">
+  <div class="srodek">
+    <div class="tyt">
+      <h2 id="pizze-tyt">Osiem pizz</h2>
+      <div class="opcje" hidden>
+        <fieldset class="rozmiar"><legend>Rozmiar</legend>
+          <label><input type="radio" name="rozmiar" value="m" checked><span>32 cm</span></label>
+          <label><input type="radio" name="rozmiar" value="d"><span>42 cm</span></label>
+        </fieldset>
+        <label class="bezmiesa"><input type="checkbox" id="wege"><span>Tylko bez mięsa</span></label>
+      </div>
+    </div>
+    <ul class="lista">
+      <li class="pizza" data-id="margherita" data-nazwa="Margherita" data-m="34" data-d="49" data-wege="1">
+        <div class="talerz"><img src="margherita-480.webp" srcset="margherita-480.webp 480w, margherita-900.webp 900w" sizes="(max-width: 680px) 44vw, (max-width: 1100px) 40vw, 300px" width="900" height="900" alt="Margherita: sos pomidorowy, mozzarella, bazylia" loading="lazy" decoding="async"></div>
+        <div class="info">
+          <h3>Margherita</h3>
+          <p>sos pomidorowy, mozzarella, bazylia</p>
+          <p class="wege">Bez mięsa</p>
+          <button type="button" class="guzik dodaj"><span>Dodaj</span> <span class="cena">34 zł</span><span class="ukryte">, Margherita</span></button>
+        </div>
+      </li>
+      <li class="pizza" data-id="szynkowa" data-nazwa="Szynkowa" data-m="44" data-d="62" data-wege="0">
+        <div class="talerz"><img src="szynkowa-480.webp" srcset="szynkowa-480.webp 480w, szynkowa-900.webp 900w" sizes="(max-width: 680px) 44vw, (max-width: 1100px) 40vw, 300px" width="900" height="900" alt="Szynkowa: szynka dojrzewająca, szalotka, mozzarella, podwójny sos pomidorowy" loading="lazy" decoding="async"></div>
+        <div class="info">
+          <h3>Szynkowa</h3>
+          <p>szynka dojrzewająca, szalotka, mozzarella, podwójny sos pomidorowy</p>
+          
+          <button type="button" class="guzik dodaj"><span>Dodaj</span> <span class="cena">44 zł</span><span class="ukryte">, Szynkowa</span></button>
+        </div>
+      </li>
+      <li class="pizza" data-id="pomidorowa" data-nazwa="Pomidorowa" data-m="38" data-d="55" data-wege="1">
+        <div class="talerz"><img src="pomidorowa-480.webp" srcset="pomidorowa-480.webp 480w, pomidorowa-900.webp 900w" sizes="(max-width: 680px) 44vw, (max-width: 1100px) 40vw, 300px" width="900" height="900" alt="Pomidorowa: pomidorki koktajlowe, mozzarella, dużo świeżej bazylii" loading="lazy" decoding="async"></div>
+        <div class="info">
+          <h3>Pomidorowa</h3>
+          <p>pomidorki koktajlowe, mozzarella, dużo świeżej bazylii</p>
+          <p class="wege">Bez mięsa</p>
+          <button type="button" class="guzik dodaj"><span>Dodaj</span> <span class="cena">38 zł</span><span class="ukryte">, Pomidorowa</span></button>
+        </div>
+      </li>
+      <li class="pizza" data-id="wolowa" data-nazwa="Wołowa" data-m="48" data-d="68" data-wege="0">
+        <div class="talerz"><img src="wolowa-480.webp" srcset="wolowa-480.webp 480w, wolowa-900.webp 900w" sizes="(max-width: 680px) 44vw, (max-width: 1100px) 40vw, 300px" width="900" height="900" alt="Wołowa: paski wołowiny, czarne oliwki, szpinak, orzeszki piniowe, parmezan" loading="lazy" decoding="async"></div>
+        <div class="info">
+          <h3>Wołowa</h3>
+          <p>paski wołowiny, czarne oliwki, szpinak, orzeszki piniowe, parmezan</p>
+          
+          <button type="button" class="guzik dodaj"><span>Dodaj</span> <span class="cena">48 zł</span><span class="ukryte">, Wołowa</span></button>
+        </div>
+      </li>
+      <li class="pizza" data-id="zielona" data-nazwa="Zielona" data-m="46" data-d="65" data-wege="0">
+        <div class="talerz"><img src="zielona-480.webp" srcset="zielona-480.webp 480w, zielona-900.webp 900w" sizes="(max-width: 680px) 44vw, (max-width: 1100px) 40vw, 300px" width="900" height="900" alt="Zielona: szpinak, łosoś, suszone pomidorki, ricotta, biały sos" loading="lazy" decoding="async"></div>
+        <div class="info">
+          <h3>Zielona</h3>
+          <p>szpinak, łosoś, suszone pomidorki, ricotta, biały sos</p>
+          
+          <button type="button" class="guzik dodaj"><span>Dodaj</span> <span class="cena">46 zł</span><span class="ukryte">, Zielona</span></button>
+        </div>
+      </li>
+      <li class="pizza" data-id="kielbasowa" data-nazwa="Kiełbasowa" data-m="42" data-d="59" data-wege="0">
+        <div class="talerz"><img src="kielbasowa-480.webp" srcset="kielbasowa-480.webp 480w, kielbasowa-900.webp 900w" sizes="(max-width: 680px) 44vw, (max-width: 1100px) 40vw, 300px" width="900" height="900" alt="Kiełbasowa: kiełbasa, pieczarki, czarne oliwki, papryka" loading="lazy" decoding="async"></div>
+        <div class="info">
+          <h3>Kiełbasowa</h3>
+          <p>kiełbasa, pieczarki, czarne oliwki, papryka</p>
+          
+          <button type="button" class="guzik dodaj"><span>Dodaj</span> <span class="cena">42 zł</span><span class="ukryte">, Kiełbasowa</span></button>
+        </div>
+      </li>
+      <li class="pizza" data-id="szarpana" data-nazwa="Szarpana" data-m="47" data-d="66" data-wege="0">
+        <div class="talerz"><img src="szarpana-480.webp" srcset="szarpana-480.webp 480w, szarpana-900.webp 900w" sizes="(max-width: 680px) 44vw, (max-width: 1100px) 40vw, 300px" width="900" height="900" alt="Szarpana: wołowina duszona pięć godzin, dużo sera, bazylia" loading="lazy" decoding="async"></div>
+        <div class="info">
+          <h3>Szarpana</h3>
+          <p>wołowina duszona pięć godzin, dużo sera, bazylia</p>
+          
+          <button type="button" class="guzik dodaj"><span>Dodaj</span> <span class="cena">47 zł</span><span class="ukryte">, Szarpana</span></button>
+        </div>
+      </li>
+      <li class="pizza" data-id="pieczarkowa" data-nazwa="Pieczarkowa" data-m="37" data-d="53" data-wege="1">
+        <div class="talerz"><img src="pieczarkowa-480.webp" srcset="pieczarkowa-480.webp 480w, pieczarkowa-900.webp 900w" sizes="(max-width: 680px) 44vw, (max-width: 1100px) 40vw, 300px" width="900" height="900" alt="Pieczarkowa: pieczarki, kukurydza, zielony groszek, chili" loading="lazy" decoding="async"></div>
+        <div class="info">
+          <h3>Pieczarkowa</h3>
+          <p>pieczarki, kukurydza, zielony groszek, chili</p>
+          <p class="wege">Bez mięsa</p>
+          <button type="button" class="guzik dodaj"><span>Dodaj</span> <span class="cena">37 zł</span><span class="ukryte">, Pieczarkowa</span></button>
+        </div>
+      </li>
+    </ul>
+    <p class="uwaga">Każda pizza zawiera gluten i&nbsp;mleko. Zielona ma też ryby, a&nbsp;wołowa orzeszki piniowe. O&nbsp;innych alergenach powie obsługa.</p>
+  </div>
+</section>
+
+<section class="pol" id="pol" aria-labelledby="pol-tyt">
+  <div class="srodek">
+    <h2 id="pol-tyt">Pół na pół</h2>
+    <p class="wstep">Nie możecie się dogadać? Wybierz lewą i&nbsp;prawą stronę. Płacisz jak za droższą połówkę.</p>
+    <noscript><p class="wstep">Składanie pizzy potrzebuje JavaScriptu. Zamów telefonicznie: 12 000 00 00.</p></noscript>
+    <form class="skladanie" hidden>
+      <fieldset class="wybor lewa"><legend>Lewa połowa</legend><label><input type="radio" name="lewa" value="margherita"><span>Margherita</span></label><label><input type="radio" name="lewa" value="szynkowa" checked><span>Szynkowa</span></label><label><input type="radio" name="lewa" value="pomidorowa"><span>Pomidorowa</span></label><label><input type="radio" name="lewa" value="wolowa"><span>Wołowa</span></label><label><input type="radio" name="lewa" value="zielona"><span>Zielona</span></label><label><input type="radio" name="lewa" value="kielbasowa"><span>Kiełbasowa</span></label><label><input type="radio" name="lewa" value="szarpana"><span>Szarpana</span></label><label><input type="radio" name="lewa" value="pieczarkowa"><span>Pieczarkowa</span></label></fieldset>
+      <div class="kolo">
+        <div class="dwie"><img class="l" src="szynkowa-900.webp" width="900" height="900" alt="" loading="lazy" decoding="async"><img class="p" src="pomidorowa-900.webp" width="900" height="900" alt="" loading="lazy" decoding="async"></div>
+      </div>
+      <fieldset class="wybor prawa"><legend>Prawa połowa</legend><label><input type="radio" name="prawa" value="margherita"><span>Margherita</span></label><label><input type="radio" name="prawa" value="szynkowa"><span>Szynkowa</span></label><label><input type="radio" name="prawa" value="pomidorowa" checked><span>Pomidorowa</span></label><label><input type="radio" name="prawa" value="wolowa"><span>Wołowa</span></label><label><input type="radio" name="prawa" value="zielona"><span>Zielona</span></label><label><input type="radio" name="prawa" value="kielbasowa"><span>Kiełbasowa</span></label><label><input type="radio" name="prawa" value="szarpana"><span>Szarpana</span></label><label><input type="radio" name="prawa" value="pieczarkowa"><span>Pieczarkowa</span></label></fieldset>
+      <div class="podsumowanie">
+        <p aria-live="polite" id="pol-opis">Szynkowa i pomidorowa, 32 cm</p>
+        <button type="submit" class="guzik guzik-bialy">Dodaj <span class="cena" id="pol-cena">44 zł</span></button>
+        <button type="button" class="guzik guzik-ramka" id="losuj">Wylosuj</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="ciasto" id="ciasto" aria-labelledby="ciasto-tyt">
+  <div class="piec"><img src="piec-800.webp" srcset="piec-800.webp 800w, piec-1600.webp 1600w, piec-2400.webp 2400w" sizes="100vw" width="2400" height="1600" alt="Ceglany piec opalany drewnem, obok pracuje pizzaiolo" loading="lazy" decoding="async"></div>
+  <div class="srodek">
+    <div class="blok">
+      <h2 id="ciasto-tyt">Mąka, woda, sól, drożdże i&nbsp;czas</h2>
+    </div>
+    <div class="dwa">
+      <figure class="f1"><img src="kule-640.webp" srcset="kule-640.webp 640w, kule-1400.webp 1400w" sizes="(max-width: 760px) 80vw, 40vw" width="1400" height="933" alt="Dłonie układają kule ciasta w pojemniku" loading="lazy" decoding="async"></figure>
+      <div class="t1"><h3>Dwie doby w&nbsp;chłodzie</h3><p>Ciasto wyrabiamy rano, dzielimy na kule i&nbsp;odstawiamy do lodówki. Po dwóch dniach jest pełne powietrza i&nbsp;lekkie po zjedzeniu.</p></div>
+      <div class="t2"><h3>Rozciągane ręką</h3><p>Bez wałka, bo wałek wypycha powietrze. Od środka na zewnątrz, żeby bąble zostały w&nbsp;brzegu.</p></div>
+      <figure class="f2"><img src="ciasto-640.webp" srcset="ciasto-640.webp 640w, ciasto-1400.webp 1400w" sizes="(max-width: 760px) 80vw, 46vw" width="1400" height="971" alt="Dłonie rozciągają ciasto na oprószonym mąką blacie" loading="lazy" decoding="async"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="dodatki" id="dodatki" aria-labelledby="dod-tyt">
+  <div class="srodek">
+    <div class="zdj"><img src="pudelka-640.webp" srcset="pudelka-640.webp 640w, pudelka-1400.webp 1400w" sizes="(max-width: 900px) 100vw, 42vw" width="1400" height="1564" alt="Trzy pizze w otwartych pudełkach na bruku" loading="lazy" decoding="async"></div>
+    <div>
+      <h2 id="dod-tyt">Coś do tego</h2>
+      <div class="grupy"><div class="grupa"><h3>Sosy i dodatki</h3><ul><li data-nazwa="Sos czosnkowy" data-cena="5"><p><b>Sos czosnkowy</b><br>jogurt, czosnek, natka</p><button type="button" class="plus dodaj-dod"><span class="cena">5 zł</span><span class="ukryte">, dodaj: Sos czosnkowy</span></button></li><li data-nazwa="Sos pomidorowy na ostro" data-cena="5"><p><b>Sos pomidorowy na ostro</b><br>chili, oregano</p><button type="button" class="plus dodaj-dod"><span class="cena">5 zł</span><span class="ukryte">, dodaj: Sos pomidorowy na ostro</span></button></li><li data-nazwa="Oliwa z chili" data-cena="7"><p><b>Oliwa z chili</b><br>własna, buteleczka 50 ml</p><button type="button" class="plus dodaj-dod"><span class="cena">7 zł</span><span class="ukryte">, dodaj: Oliwa z chili</span></button></li><li data-nazwa="Zielona sałata" data-cena="18"><p><b>Zielona sałata</b><br>ogórek, pomidor, winegret</p><button type="button" class="plus dodaj-dod"><span class="cena">18 zł</span><span class="ukryte">, dodaj: Zielona sałata</span></button></li></ul></div><div class="grupa"><h3>Słodkie</h3><ul><li data-nazwa="Tiramisu" data-cena="22"><p><b>Tiramisu</b><br>kawa, mascarpone, bez alkoholu</p><button type="button" class="plus dodaj-dod"><span class="cena">22 zł</span><span class="ukryte">, dodaj: Tiramisu</span></button></li><li data-nazwa="Zawijas z czekoladą" data-cena="24"><p><b>Zawijas z czekoladą</b><br>to samo ciasto, krem z orzechów laskowych</p><button type="button" class="plus dodaj-dod"><span class="cena">24 zł</span><span class="ukryte">, dodaj: Zawijas z czekoladą</span></button></li></ul></div><div class="grupa"><h3>Do picia</h3><ul><li data-nazwa="Lemoniada" data-cena="14"><p><b>Lemoniada</b><br>cytryna, mięta, 400 ml</p><button type="button" class="plus dodaj-dod"><span class="cena">14 zł</span><span class="ukryte">, dodaj: Lemoniada</span></button></li><li data-nazwa="Woda" data-cena="7"><p><b>Woda</b><br>gazowana albo nie, 330 ml</p><button type="button" class="plus dodaj-dod"><span class="cena">7 zł</span><span class="ukryte">, dodaj: Woda</span></button></li><li data-nazwa="Cola" data-cena="9"><p><b>Cola</b><br>szklana butelka, 330 ml</p><button type="button" class="plus dodaj-dod"><span class="cena">9 zł</span><span class="ukryte">, dodaj: Cola</span></button></li><li data-nazwa="Kwas chlebowy" data-cena="11"><p><b>Kwas chlebowy</b><br>500 ml</p><button type="button" class="plus dodaj-dod"><span class="cena">11 zł</span><span class="ukryte">, dodaj: Kwas chlebowy</span></button></li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="galeria" id="galeria" aria-labelledby="gal-tyt">
+  <div class="srodek pas"><h2 id="gal-tyt">U&nbsp;nas</h2><div class="strzalki" hidden><button type="button" data-w="-1">Wstecz</button><button type="button" data-w="1">Dalej</button></div></div>
+  <ul class="tasma" tabindex="0" aria-label="Zdjęcia lokalu, przewijane w bok"><li><button type="button" class="kadr" data-duze="dzielenie-1800.webp" data-alt="Kilka osób sięga po kawałki jednej dużej pizzy"><img src="dzielenie-800.webp" srcset="dzielenie-800.webp 800w, dzielenie-1800.webp 1800w" sizes="(max-width: 680px) 86vw, 60vw" width="1800" height="1200" alt="Kilka osób sięga po kawałki jednej dużej pizzy" loading="lazy" decoding="async"><span class="ukryte">Powiększ</span></button></li><li><button type="button" class="kadr" data-duze="ludzie-1300.webp" data-alt="Przyjaciele jedzą pizzę z ciągnącym się serem"><img src="ludzie-640.webp" srcset="ludzie-640.webp 640w, ludzie-1300.webp 1300w" sizes="(max-width: 680px) 86vw, 60vw" width="1300" height="1820" alt="Przyjaciele jedzą pizzę z ciągnącym się serem" loading="lazy" decoding="async"><span class="ukryte">Powiększ</span></button></li><li><button type="button" class="kadr" data-duze="sala-1600.webp" data-alt="Sala z dużymi oknami, cegłą i lampami nad stołami"><img src="sala-800.webp" srcset="sala-800.webp 800w, sala-1600.webp 1600w" sizes="(max-width: 680px) 86vw, 60vw" width="1600" height="1138" alt="Sala z dużymi oknami, cegłą i lampami nad stołami" loading="lazy" decoding="async"><span class="ukryte">Powiększ</span></button></li><li><button type="button" class="kadr" data-duze="ogien-1600.webp" data-alt="Pizza przy ogniu w piecu"><img src="ogien-800.webp" srcset="ogien-800.webp 800w, ogien-1600.webp 1600w" sizes="(max-width: 680px) 86vw, 60vw" width="1600" height="1067" alt="Pizza przy ogniu w piecu" loading="lazy" decoding="async"><span class="ukryte">Powiększ</span></button></li><li><button type="button" class="kadr" data-duze="stol-1200.webp" data-alt="Dłoń podnosi kawałek margherity"><img src="stol-640.webp" srcset="stol-640.webp 640w, stol-1200.webp 1200w" sizes="(max-width: 680px) 86vw, 60vw" width="1200" height="1800" alt="Dłoń podnosi kawałek margherity" loading="lazy" decoding="async"><span class="ukryte">Powiększ</span></button></li><li><button type="button" class="kadr" data-duze="maka-1600.webp" data-alt="Kula ciasta nad blatem obsypanym mąką"><img src="maka-800.webp" srcset="maka-800.webp 800w, maka-1600.webp 1600w" sizes="(max-width: 680px) 86vw, 60vw" width="1600" height="1280" alt="Kula ciasta nad blatem obsypanym mąką" loading="lazy" decoding="async"><span class="ukryte">Powiększ</span></button></li></ul>
+</section>
+
+<section class="dojazd" id="dojazd" aria-labelledby="doj-tyt">
+  <div class="srodek">
+    <div class="adres">
+      <h2 id="doj-tyt">Plac Axentowicza, Kraków</h2>
+      <address>
+        <p>Trzydzieści miejsc w&nbsp;środku, latem drugie tyle na placu. Stolików nie rezerwujemy, zwykle czeka się kilka minut.</p>
+        <p>Telefon: <a href="tel:+48120000000">12&nbsp;000&nbsp;00&nbsp;00</a><br>E-mail: <a href="mailto:pizza@rant.example">pizza@rant.example</a></p>
+      </address>
+      <table class="otwarte">
+        <caption>Godziny otwarcia</caption>
+        <tbody>
+          <tr data-dni="1,2,3,4"><th scope="row">Poniedziałek do czwartku</th><td>12:00–22:00</td></tr>
+          <tr data-dni="5,6"><th scope="row">Piątek i&nbsp;sobota</th><td>12:00–23:00</td></tr>
+          <tr data-dni="0"><th scope="row">Niedziela</th><td>12:00–21:00</td></tr>
+        </tbody>
+      </table>
+      <p class="male">Zamknięte: 24 i&nbsp;25 grudnia, 1 stycznia i&nbsp;Wielkanoc.</p>
+    </div>
+    <div class="mapa" id="mapa">
+      <p>Mapa pochodzi od Google i&nbsp;może zapisać pliki cookie, dlatego wczytuje się dopiero po kliknięciu.</p>
+      <div class="rzad"><button type="button" class="guzik guzik-bialy" id="pokaz-mape">Pokaż mapę Google</button>
+      <a class="guzik guzik-ramka" href="https://www.google.com/maps/dir/?api=1&amp;destination=Plac+Axentowicza%2C+Krak%C3%B3w" rel="noopener">Wyznacz trasę</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="stopka">
+  <div class="srodek">
+    <p class="haslo">Został brzeg? Oddaj&nbsp;komuś.</p>
+    <ul>
+      <li><a href="#pizze">Pizze</a></li><li><a href="#pol">Pół na pół</a></li><li><a href="#dodatki">Dodatki</a></li><li><a href="tel:+48120000000">12&nbsp;000&nbsp;00&nbsp;00</a></li><li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/" rel="noopener">Facebook</a></li>
+    </ul>
+    <div class="drobne">
+      <p>Projekt pokazowy. Pizzeria, dane kontaktowe i&nbsp;ceny są wymyślone. Strona: <a href="https://frontonstudio.pl">Fronton Studio</a></p>
+      <details><summary>Autorzy zdjęć</summary><p><a href="https://unsplash.com/photos/pizza-with-green-leaves-on-white-ceramic-plate-FZTwpjRUr38" rel="noopener">Anastasiia Chepinska</a>, <a href="https://unsplash.com/photos/pizza-with-green-leaves-on-brown-wooden-round-plate-qvpWV0i8IlE" rel="noopener">Anthony Espinosa</a>, <a href="https://unsplash.com/photos/man-standing-beside-fireplace-facing-backwards-CJAKsppS2co" rel="noopener">Cathal Mac an Bheatha</a>, <a href="https://unsplash.com/photos/group-of-friends-sharing-cheesy-pepperoni-pizza-slices-gefYFI0VnTw" rel="noopener">Eric Nopanen</a>, <a href="https://unsplash.com/photos/pizza-baking-in-wood-fired-oven-vHRFraV4U00" rel="noopener">Fabrizio Pullara</a>, <a href="https://unsplash.com/photos/a-close-up-of-a-person-putting-dough-into-a-container-EwvfvnaqJZc" rel="noopener">Francesco La Corte</a>, <a href="https://unsplash.com/photos/pizza-with-green-leaf-vegetable-JspLKUauwSI" rel="noopener">Inna Gurina</a>, <a href="https://unsplash.com/photos/a-person-is-kneading-dough-on-a-table-_CaLXVUfD8g" rel="noopener">Juan Manuel Núñez Méndez</a>, <a href="https://unsplash.com/photos/person-holding-sliced-pizza-on-brown-wooden-table-lARqYLu_l2c" rel="noopener">Klara Kulikova</a>, <a href="https://unsplash.com/photos/cooked-food-on-round-white-ceramic-plate-cC0_UO1Obg4" rel="noopener">Louis Hansel</a>, <a href="https://unsplash.com/photos/person-holding-white-dough-on-white-table-AxXT3kFd_Gg" rel="noopener">Max Saeling</a>, <a href="https://unsplash.com/photos/three-people-sitting-on-a-bench-with-three-pizzas-in-boxes-z7HPPmCjpmg" rel="noopener">Miska Sage</a>, <a href="https://unsplash.com/photos/people-at-restaurant-xBXF9pr6LQo" rel="noopener">Nick Hillier</a>, <a href="https://unsplash.com/photos/a-pizza-with-mushrooms-peas-corn-and-peas-on-it-QyyN-XKiGeM" rel="noopener">Razieh Bakhtom</a>, <a href="https://unsplash.com/photos/pizza-with-sausage-and-mushrooms-a66sGfOnnqQ" rel="noopener">Shourav Sheikh</a>, <a href="https://unsplash.com/photos/pizza-with-green-leaves-on-white-ceramic-plate-NigBtHuQjVc" rel="noopener">Usman Yousaf</a>, <a href="https://unsplash.com/photos/pizza-on-white-ceramic-plate-K3ayTRngbos" rel="noopener">Yulia Khlebnikova</a>. Zdjęcia z&nbsp;Unsplash.</p></details>
+    </div>
+  </div>
+  <div class="szereg" aria-hidden="true"><img src="margherita-480.webp" width="480" height="480" alt="" loading="lazy" decoding="async" data-obrot=".05"><img src="szynkowa-480.webp" width="480" height="480" alt="" loading="lazy" decoding="async" data-obrot="-.05"><img src="pomidorowa-480.webp" width="480" height="480" alt="" loading="lazy" decoding="async" data-obrot=".05"><img src="wolowa-480.webp" width="480" height="480" alt="" loading="lazy" decoding="async" data-obrot="-.05"><img src="zielona-480.webp" width="480" height="480" alt="" loading="lazy" decoding="async" data-obrot=".05"><img src="kielbasowa-480.webp" width="480" height="480" alt="" loading="lazy" decoding="async" data-obrot="-.05"><img src="szarpana-480.webp" width="480" height="480" alt="" loading="lazy" decoding="async" data-obrot=".05"><img src="pieczarkowa-480.webp" width="480" height="480" alt="" loading="lazy" decoding="async" data-obrot="-.05"></div>
+</footer>
+
+<dialog class="koszyk" id="koszyk" aria-labelledby="kosz-tyt">
+  <div class="kosz-gora"><h2 id="kosz-tyt" tabindex="-1">Zamówienie</h2><button type="button" data-zamknij>Zamknij</button></div>
+  <div class="kosz-tresc">
+    <div class="pusty"><p>Nic tu jeszcze nie ma.</p><a class="guzik guzik-nieb" href="#pizze" data-zamknij>Wybierz pizzę</a></div>
+    <form id="zamowienie" novalidate hidden>
+      <ul class="pozycje"></ul>
+      <fieldset class="sposob"><legend>Jak odbierasz?</legend>
+        <label><input type="radio" name="sposob" value="odbior" checked><span>Odbiór w&nbsp;lokalu</span></label>
+        <label><input type="radio" name="sposob" value="dowoz"><span>Dowóz</span></label>
+      </fieldset>
+      <p class="blad" id="b-minimum"></p>
+      <div class="pole"><label for="godzina">Na którą?</label><select id="godzina" name="godzina"></select></div>
+      <div class="pole" id="p-adres" hidden><label for="adres">Ulica, numer domu i&nbsp;mieszkania</label><input id="adres" name="adres" autocomplete="street-address" aria-describedby="b-adres"><p class="blad" id="b-adres"></p></div>
+      <div class="pole"><label for="imie">Imię</label><input id="imie" name="imie" autocomplete="given-name" aria-describedby="b-imie"><p class="blad" id="b-imie"></p></div>
+      <div class="pole"><label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="b-telefon"><p class="blad" id="b-telefon"></p></div>
+      <div class="pole"><label for="uwagi">Uwagi <small>(nieobowiązkowe)</small></label><textarea id="uwagi" name="uwagi" maxlength="300" rows="2"></textarea></div>
+      <dl class="rachunek"></dl>
+      <button type="submit" class="guzik guzik-czer">Sprawdź zamówienie</button>
+      <p class="male">Płatność przy odbiorze, kartą albo gotówką.</p>
+    </form>
+    <div class="wynik" hidden></div>
+  </div>
+</dialog>
+
+<dialog class="lupa" id="lupa" aria-label="Powiększone zdjęcie">
+  <div class="scena"><img alt=""></div>
+  <div class="pasek"><p></p><button type="button" data-krok="-1">Poprzednie</button><button type="button" data-krok="1">Następne</button><button type="button" data-zamknij>Zamknij</button></div>
+</dialog>
+<p class="komunikat" role="status"></p>
+
+<script src="main.js" defer></script>
+<script src="../pasek.js" defer></script>
+</body>
+</html>

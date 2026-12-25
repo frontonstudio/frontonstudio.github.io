@@ -22,14 +22,12 @@ h2{font-size:clamp(48px,6vw,84px)}p{margin:0}a{color:inherit}
 .w{max-width:1180px;margin:0 auto;padding:0 max(20px,3vw)}
 :focus-visible{outline:3px solid var(--graf);outline-offset:3px}
 .tel{display:inline-flex;align-items:center;min-height:60px;padding:8px 26px;background:var(--org);color:#1a1207;text-decoration:none;font:800 30px/1 "Sofia XC","Arial Narrow",sans-serif;font-variant-numeric:tabular-nums}
-.tel:hover{background:var(--graf);color:#fff}
-header{position:relative;overflow:clip;display:flow-root}
+header .tel{background:#17181b;color:#fff}header .tel:hover{background:#fff;color:#17181b}.tel:hover{background:#fff}
+header{background:var(--org);color:#17181b}
 header .w{position:relative;z-index:1;display:grid;align-content:center;min-height:min(700px,82vh);padding-block:56px}
-h1{font-size:clamp(64px,9vw,134px)}h1 span{display:block}
-.wst{font-size:20px;max-width:34ch;margin:26px 0 30px}
+h1{font-size:clamp(64px,17.2vw,248px)}h1 span{display:block}
+.wst{font-size:21px;font-weight:500;max-width:34ch;margin:26px 0 30px}
 .stan{max-width:34ch;text-wrap:balance;font-weight:600;margin-top:18px}
-.opona{position:absolute;top:50%;right:max(-190px,calc(50vw - 860px));width:min(860px,66vw);aspect-ratio:1;transform:translateY(-50%)}
-.opona svg{display:block;width:100%;height:100%;transform:rotate(var(--obr,0deg))}
 .kalk{background:var(--graf);color:#fff;padding:clamp(56px,7vw,96px) 0}
 .kalk .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px clamp(36px,6vw,90px);align-items:end}
 .kalk h2{grid-column:1/-1}
@@ -53,7 +51,6 @@ footer{background:var(--graf);color:#c4c8cb;font-size:15px;padding:26px 0}footer
 .dol{display:none}
 @media(max-width:820px){
  header .w{min-height:0;padding-block:30px 40px}h1{font-size:clamp(60px,20.6vw,150px)}
- .opona{position:relative;top:auto;right:auto;transform:none;width:120vw;margin:-4vw 0 -56vw 12vw}
  .kalk .w,.dwa{grid-template-columns:minmax(0,1fr)}.duze{font-size:clamp(76px,23vw,150px)}
  footer{padding-bottom:104px}
  .dol{display:block;position:fixed;inset:auto 0 0;z-index:5;padding:10px 16px max(10px,env(safe-area-inset-bottom,0px));background:var(--graf)}.dol .tel{width:100%;justify-content:center;min-height:54px}.dol .tel:hover{background:var(--org);color:#1a1207}
@@ -70,18 +67,6 @@ footer{background:var(--graf);color:#c4c8cb;font-size:15px;padding:26px 0}footer
     <div><a class="tel" href="/#kontakt" data-pokaz="tel">12 000 67 89</a></div>
     <p class="stan" id="stan">Poniedziałek–piątek 8–18, sobota 8⁠–⁠14</p>
   </div>
-  <div class="opona" aria-hidden="true"><svg id="kolo" viewBox="0 0 600 600">
-    <circle cx="300" cy="300" r="278" fill="none" stroke="#262a2e" stroke-width="30" stroke-dasharray="22 5.29"/>
-    <circle cx="300" cy="300" r="268" fill="#262a2e"/>
-    <circle cx="300" cy="300" r="250" fill="none" stroke="#4a5056" stroke-width="2"/>
-    <circle cx="300" cy="300" r="194" fill="none" stroke="#4a5056" stroke-width="2"/>
-    <path id="luk" fill="none" d="M300 509a209 209 0 1 1 .1 0"/>
-    <text font-family="Sofia XC,Arial Narrow,sans-serif" font-weight="800" font-size="37" fill="#e6e7e4"><textPath href="#luk" textLength="1290">LEWAR   205/55 R16 91V   KRAKÓW PODGÓRZE   LEWAR   225/45 R17 94W   WYWAŻONE</textPath></text>
-    <circle cx="300" cy="300" r="178" fill="#c9cbc7"/><circle cx="300" cy="300" r="164" fill="#3a3f44"/>
-    <g fill="#f5f5f3"><path transform="rotate(0 300 300)" d="M268 268 278 128h44l10 140Z"/><path transform="rotate(72 300 300)" d="M268 268 278 128h44l10 140Z"/><path transform="rotate(144 300 300)" d="M268 268 278 128h44l10 140Z"/><path transform="rotate(216 300 300)" d="M268 268 278 128h44l10 140Z"/><path transform="rotate(288 300 300)" d="M268 268 278 128h44l10 140Z"/><circle cx="300" cy="300" r="62"/></g>
-    <circle cx="300" cy="300" r="178" fill="none" stroke="#f5f5f3" stroke-width="13"/>
-    <g fill="#262a2e"><circle cx="320.0" cy="272.5" r="6.5"/><circle cx="332.3" cy="310.5" r="6.5"/><circle cx="300.0" cy="334.0" r="6.5"/><circle cx="267.7" cy="310.5" r="6.5"/><circle cx="280.0" cy="272.5" r="6.5"/></g><circle cx="300" cy="300" r="19" fill="#ff6a13"/>
-  </svg></div>
 </header>
 <main>
 <section class="kalk"><form class="w" id="k">
@@ -133,7 +118,6 @@ f.addEventListener('input',licz);f.addEventListener('submit',e=>e.preventDefault
 const n=new Date(),d=n.getDay(),m=n.getMonth()+1,g=n.getHours(),sez=[3,4,10,11].includes(m),o=d===0?null:sez?[7,20]:d===6?[8,14]:[8,18];
 $('godz').rows[d===0?2:d===6?1:0].className='dzis';
 $('stan').textContent=o&&g>=o[0]&&g<o[1]?'Teraz otwarte, dziś do '+o[1]+':00':o&&g<o[0]?'Zamknięte, otwieramy dziś o '+o[0]+':00':'Zamknięte. Poniedziałek–piątek 8–18, sobota 8⁠–⁠14';
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let t=0;addEventListener('scroll',()=>{t||(t=requestAnimationFrame(()=>{t=0;$('kolo').style.setProperty('--obr',Math.min(scrollY,1400)/6+'deg')}))},{passive:true})}
 }
 </script>
 <script src="/assets/pokaz.js" defer></script>

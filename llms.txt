@@ -11,6 +11,7 @@ Najpierw klient dostaje darmowy podgląd strony, zwykle tego samego dnia. Płaci
 - Menu do druku i na social media: 150 zł. Plik PDF oraz wersja na Facebooka i Instagram.
 - Opieka nad stroną: 40 zł miesięcznie, rezygnacja w dowolnym miesiącu.
 - Pojedyncza zmiana bez opieki: od 30 zł.
+- Rezerwacje i zamówienia na stronie: wycena osobno.
 - Domenę klient kupuje na siebie, zwykle za 50–60 zł rocznie.
 
 Fronton Studio nie robi sklepów internetowych ani systemów zamówień z płatnością online.
@@ -24,6 +25,6 @@ Fronton Studio nie robi sklepów internetowych ani systemów zamówień z płatn
 
 ## Projekty pokazowe (firmy wymyślone)
 
-- [Bistro Pod Kasztanem](https://frontonstudio.pl/bistro.html), [La Fiammella](https://frontonstudio.pl/pizzeria.html), [Wulkanizacja Lewar](https://frontonstudio.pl/wulkanizacja.html), [Stopień](https://frontonstudio.pl/klimatyzacja.html), [Ziarno, menu z kodem QR](https://frontonstudio.pl/menu-qr.html)
+- [Olcha, restauracja z wędzarnią ryb](https://frontonstudio.pl/olcha/), [Rant, pizzeria](https://frontonstudio.pl/rant/), [Stopień, klimatyzacja i ogrzewanie](https://frontonstudio.pl/klimatyzacja.html), [Ziarno, menu z kodem QR](https://frontonstudio.pl/menu-qr.html)
 
 Kontakt: frontonstudio.strony@gmail.com
