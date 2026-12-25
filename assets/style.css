@@ -314,8 +314,9 @@ details>div a{color:var(--tekst);text-decoration-color:var(--zolty)}
 .rysunek{grid-column:1/-1;background:var(--grafit);margin-top:clamp(36px,4.4vw,68px);height:clamp(300px,43vw,640px);position:relative;overflow:hidden}
 .rysunek .laptop{position:absolute;left:4%;top:50%;transform:translateY(-50%);width:67%}
 .rysunek .kom{position:absolute;right:7%;top:50%;transform:translateY(-46%);width:min(19%,220px)}
-body .r-olcha{background:#f0b59d}body .r-stopien{background:#a9d5c8}body .r-ziarno{background:#f1d3ce}
-.r-stopien .laptop{left:50%;transform:translate(-50%,-50%);width:70%}
+body .r-olcha{background:#f0b59d}body .r-stopien{background:#a9d5c8}
+.r-rant{background:#ffc94d}body .r-ziarno{background:#f1d3ce}
+.r-stopien .laptop,.r-rant .laptop{left:50%;transform:translate(-50%,-50%);width:70%}
 .r-ziarno .kom{width:min(25%,270px);transform:none}.r-ziarno .kom.k1{right:auto;left:9%;top:12%}.r-ziarno .kom.k2{right:auto;left:38%;top:24%}
 .r-ziarno .kartka{position:absolute;right:9%;top:22%;width:min(22%,230px);background:#fff;padding:18px;color:#3d1622}
 .r-ziarno .kartka p{font-weight:650;line-height:1.25;margin-top:14px}
@@ -378,7 +379,7 @@ body .r-olcha{background:#f0b59d}body .r-stopien{background:#a9d5c8}body .r-ziar
   .stopka .w{grid-template-columns:repeat(2,minmax(0,1fr))}
   .pelny .kom{width:41%}.pelny .kom:first-child{left:6%}.pelny .kom:last-child{left:53%}
   .rysunek{height:104vw}.rysunek .laptop{left:3%;width:94%;top:6%;transform:none}.rysunek .kom{width:37%;right:8%;top:35%;transform:none}
-  .r-stopien{height:72vw}.r-stopien .laptop{left:50%;top:50%;width:94%;transform:translate(-50%,-50%)}.r-ziarno .kom{width:41%}.r-ziarno .kom.k1{left:6%;top:7%}.r-ziarno .kom.k2{left:52%;top:15%}.r-ziarno .kartka{display:none}
+  .r-stopien,.r-rant{height:72vw}.r-stopien .laptop,.r-rant .laptop{left:50%;top:50%;width:94%;transform:translate(-50%,-50%)}.r-ziarno .kom{width:41%}.r-ziarno .kom.k1{left:6%;top:7%}.r-ziarno .kom.k2{left:52%;top:15%}.r-ziarno .kartka{display:none}
   .koniec .guzik{width:100%}
 }
 @media (max-width:400px){.gora .w{gap:9px}.gora .guzik{padding-inline:13px}.marka{font-size:17px;gap:8px}.rozwin{font-size:16px}}
