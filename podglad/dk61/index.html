@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Restauracja DK61, Chrzanowo koło Różana | menu i rezerwacja</title>
-<meta name="description" content="Domowa kuchnia przy drodze krajowej 61, między Pułtuskiem a Różanem. Zupy, schabowy, pierogi, ryby. Zobacz menu z cenami i zarezerwuj stolik.">
+<title>Restauracja DK61, Chrzanowo koło Różana | menu i dojazd</title>
+<meta name="description" content="Domowa kuchnia przy drodze krajowej 61, między Pułtuskiem a Różanem. Zupy, schabowy, pierogi, ryby. Zobacz menu z cenami, godziny i dojazd.">
 <meta name="robots" content="noindex, nofollow">
 <!-- GOOGLE SEARCH CONSOLE: wklej kod weryfikacyjny i usuń komentarz
 <meta name="google-site-verification" content="KOD-Z-SEARCH-CONSOLE">
@@ -12,8 +12,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:site_name" content="Restauracja DK61">
-<meta property="og:title" content="Restauracja DK61, Chrzanowo koło Różana | menu i rezerwacja">
-<meta property="og:description" content="Domowa kuchnia przy drodze krajowej 61, między Pułtuskiem a Różanem. Zupy, schabowy, pierogi, ryby. Zobacz menu z cenami i zarezerwuj stolik.">
+<meta property="og:title" content="Restauracja DK61, Chrzanowo koło Różana | menu i dojazd">
+<meta property="og:description" content="Domowa kuchnia przy drodze krajowej 61, między Pułtuskiem a Różanem. Zupy, schabowy, pierogi, ryby. Zobacz menu z cenami, godziny i dojazd.">
 <!-- ZDJĘCIE DO UDOSTĘPNIANIA, 1200 x 630 px: wgraj plik i usuń komentarz
 <meta property="og:image" content="https://www.TWOJA-DOMENA.pl/udostepnij.jpg">
 -->
@@ -93,22 +93,13 @@ h2{font-size:clamp(42px,5.6vw,80px);line-height:1.04;letter-spacing:-.015em}
 .mapa{background:var(--blok2);color:#4d3a3b;min-height:300px;margin-top:44px}
 .mapa a{display:inline-block;margin-top:4px;font-weight:550}
 
-form{background:var(--noc);color:var(--len);padding:52px 52px 56px;align-self:start}
-form h3{font-size:40px;line-height:1.1;margin-bottom:34px}
-.pola{display:grid;grid-template-columns:1fr 1fr;gap:28px 26px}
-.pola label{display:block;font-size:16px;color:#cdb6b5;min-width:0}
-.cale{grid-column:1/-1}
-input,select,textarea{display:block;width:100%;height:54px;margin-top:4px;padding:0;background:transparent;color:#fff;border:0;border-bottom:1px solid #8a6a6e;border-radius:0;font:400 20px/1.4 Instrument,Arial,sans-serif;color-scheme:dark;-webkit-appearance:none;appearance:none}
-select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23e3b3ab' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 4px center}
-option{background:var(--noc);color:#fff}
-textarea{height:88px;padding-top:12px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:0;border-bottom:2px solid var(--roz)}
-.blad{display:block;min-height:0;color:#ffb4a6;font-size:16px;margin-top:6px}
-.blad:empty{display:none}
-[aria-invalid=true]{border-color:#ffb4a6}
-form .btn{width:100%;margin-top:36px}
-.wynik{margin-top:22px;font-size:18px;line-height:1.5}
-.wynik:empty{display:none}
+.rez{background:var(--noc);color:var(--len);padding:60px 56px 62px;align-self:start}
+.rez h3{font-size:46px;line-height:1.08}
+.rez p{font-size:21px;line-height:1.5;margin-top:22px;max-width:20em}
+.rez .nr{display:block;font:400 clamp(42px,5vw,68px)/1.1 Gloock,Georgia,serif;text-decoration:none;margin-top:44px;white-space:nowrap}
+.rez .nr:hover{text-decoration:underline}
+.rez .kiedy{font-size:17px;color:#bda5a5;margin-top:12px}
+.rez .btn{margin-top:40px;min-width:220px}
 
 footer{padding:38px 0 42px;font-size:16px;color:#bda5a5}
 footer .w{display:flex;justify-content:space-between;gap:10px 40px;flex-wrap:wrap}
@@ -146,8 +137,7 @@ footer .w{display:flex;justify-content:space-between;gap:10px 40px;flex-wrap:wra
  .kontakt .w{grid-template-columns:1fr;gap:60px}
  .dane{margin-top:34px}.dane dd{font-size:21px}
  .mapa{min-height:260px;margin-inline:-24px}
- form{margin-inline:-24px;padding:56px 24px 64px}
- .pola{gap:26px 20px}
+ .rez{margin-inline:-24px;padding:60px 24px 68px}.rez h3{font-size:38px}
  footer{padding-bottom:108px;border-top:1px solid var(--kreska)}
  .pasek{position:fixed;inset:auto 0 0;z-index:5;display:grid;grid-template-columns:1fr 1.35fr;background:var(--noc);border-top:1px solid var(--kreska);padding-bottom:env(safe-area-inset-bottom);transition:transform .2s}
  .pasek .btn{min-height:62px;padding:0 8px}
@@ -261,63 +251,25 @@ footer .w{display:flex;justify-content:space-between;gap:10px 40px;flex-wrap:wra
 <section class="kontakt" id="kontakt"><div class="w">
  <div><h2>Kontakt</h2>
   <dl class="dane">
-   <div><dt>Telefon</dt><dd><a class="tel" href="tel:+48510394294">510 394 294</a></dd></div>
    <div><dt>Adres</dt><dd>Chrzanowo 47A, 06-225 Rzewnie</dd></div>
    <div><dt>Godziny</dt><dd class="g"><span>pon.-pt.</span><span>10:00-21:00</span><span>sob.-niedz.</span><span>10:00-22:00</span></dd></div>
   </dl>
   <figure class="ramka mapa"><figcaption>Miejsce na mapę<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Restauracja%20DK61%2C%20Chrzanowo%2047A" target="_blank" rel="noopener">Prowadź w Mapach Google</a></figcaption></figure>
  </div>
- <form id="rezerwacja" novalidate>
-  <h3>Rezerwacja stolika</h3>
-  <div class="pola">
-   <label class="cale">Imię i nazwisko<input name="imie" autocomplete="name" required><span class="blad" role="alert"></span></label>
-   <label class="cale">Telefon<input name="tel" type="tel" inputmode="tel" autocomplete="tel" required><span class="blad" role="alert"></span></label>
-   <label>Dzień<input name="dzien" type="date" required><span class="blad" role="alert"></span></label>
-   <label>Godzina<select name="godz" required></select><span class="blad" role="alert"></span></label>
-   <label class="cale">Liczba osób<select name="osoby"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>więcej niż 8</option></select></label>
-   <label class="cale">Uwagi (nieobowiązkowe)<textarea name="uwagi" placeholder=""></textarea></label>
-  </div>
-  <button class="btn b1" type="submit">Zarezerwuj stolik</button>
-  <p class="wynik" role="status"></p>
- </form>
+ <div class="rez" id="rezerwacja"><h3>Rezerwacja stolika</h3>
+  <p>Zadzwoń i&nbsp;podaj dzień, godzinę i&nbsp;liczbę osób.</p>
+  <a class="nr" href="tel:+48510394294">510 394 294</a>
+  <p class="kiedy">Odbieramy w&nbsp;godzinach otwarcia.</p>
+  <a class="btn b1" href="tel:+48510394294">Zadzwoń</a></div>
 </div></section>
 </main>
 <footer><div class="w"><span>Restauracja DK61, Chrzanowo 47A</span><span>Projekt strony: Fronton Studio</span></div></footer>
-<div class="pasek schowany"><a class="btn" href="tel:+48510394294">Zadzwoń</a><a class="btn b1" href="#rezerwacja">Zarezerwuj stolik</a></div>
+<div class="pasek schowany"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Restauracja%20DK61%2C%20Chrzanowo%2047A" target="_blank" rel="noopener">Dojazd</a><a class="btn b1" href="tel:+48510394294">Zarezerwuj stolik</a></div>
 <script>
 (function(){
- // Tu wpisz adres usługi, która odbiera rezerwacje. Pusty = tryb podglądu, nic nie jest wysyłane.
- var ADRES='';
- var f=document.getElementById('rezerwacja'),d=f.dzien,g=f.godz,w=f.querySelector('.wynik');
- function dzis(){return new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Warsaw',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())}
- d.min=dzis();d.value=dzis();
- function godziny(){
-  var stara=g.value,t=d.value?new Date(d.value+'T12:00').getDay():1,koniec=(t===0||t===6)?21:20,teraz=-1;
-  if(d.value===dzis()){var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Warsaw',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date()).split(':');teraz=+p[0]*60+ +p[1]+30}
-  g.innerHTML='';
-  for(var m=600;m<=koniec*60;m+=30){if(m<teraz)continue;var o=document.createElement('option');o.textContent=Math.floor(m/60)+':'+(m%60?'30':'00');g.appendChild(o)}
-  if(!g.options.length){var x=document.createElement('option');x.value='';x.textContent='brak na dziś';g.appendChild(x)}
-  else if(stara){for(var i=0;i<g.options.length;i++)if(g.options[i].value===stara)g.value=stara}
- }
- godziny();d.addEventListener('change',godziny);
- function blad(p,t){p.setAttribute('aria-invalid',t?'true':'false');p.parentNode.querySelector('.blad').textContent=t}
- function sprawdz(){
-  blad(f.imie,f.imie.value.trim().length<2?'Wpisz imię i nazwisko.':'');
-  blad(f.tel,f.tel.value.replace(/\D/g,'').length<9?'Wpisz numer, 9 cyfr.':'');
-  blad(d,!d.value||d.value<dzis()?'Wybierz dzień.':'');
-  blad(g,g.value?'':'Wybierz inny dzień.');
-  return f.querySelector('[aria-invalid=true]');
- }
- f.addEventListener('submit',function(e){
-  e.preventDefault();w.textContent='';
-  var z=sprawdz();if(z){z.focus();return}
-  if(!ADRES){w.textContent='To podgląd strony, więc nic nie zostało wysłane. W gotowej wersji rezerwacja trafi do restauracji.';return}
-  var b=f.querySelector('button');b.disabled=true;
-  fetch(ADRES,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){
-   if(!r.ok)throw 0;w.textContent='Dziękujemy. Zadzwonimy, żeby potwierdzić stolik.';f.reset();d.value=dzis();godziny();
-  }).catch(function(){w.textContent='Nie udało się wysłać. Zadzwoń: 510 394 294.'}).then(function(){b.disabled=false});
- });
- ['imie','tel'].forEach(function(n){f[n].addEventListener('input',function(){if(f[n].getAttribute('aria-invalid')==='true')sprawdz()})});
+ var tel='tel:+48510394294',f=document.getElementById('rezerwacja');
+ // na telefonie przycisk od razu dzwoni, na komputerze pokazuje numer
+ if(matchMedia('(pointer:coarse)').matches)document.querySelector('.akcje .b1').href=tel;
  var kat=document.querySelector('.kat'),lin=[].slice.call(kat.querySelectorAll('a')),dzi=lin.map(function(a){return document.querySelector(a.getAttribute('href'))});
  function zaznacz(){var n=-1;dzi.forEach(function(x,i){if(x.getBoundingClientRect().top<150)n=i});
   lin.forEach(function(a,i){var b=i===n;if(b&&!a.classList.contains('tu'))kat.scrollLeft=a.offsetLeft-24;a.classList.toggle('tu',b)})}
