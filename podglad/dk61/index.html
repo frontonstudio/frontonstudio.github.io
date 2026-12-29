@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Restauracja DK61, Chrzanowo | koncept strony</title>
+<meta name="description" content="Koncept strony Restauracji DK61 w Chrzanowie, gmina Rzewnie.">
+<style>
+@font-face{font-family:Overpass;src:url(overpass-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+2C60-2C7F}
+@font-face{font-family:Overpass;src:url(overpass-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2190-2193}
+:root{--zielen:#00693c;--czerwien:#c4161c;--niebieski:#0b4ea2;--asfalt:#34383b;--tlo:#e9eeec;--biel:#fff;--tekst:#1f2426;--szary:#56605f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;font:400 18px/1.6 Overpass,Arial,sans-serif;color:var(--tekst);background:var(--tlo)}
+a{color:inherit}
+h1,h2,h3,p,dl,dd,ul{margin:0}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+.koncept{background:#ffd34d;color:#1f2426;font-size:15px;line-height:1.4;padding:9px 0 7px}
+header .w{display:flex;align-items:center;gap:28px;padding:18px 0}
+.marka{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;text-decoration:none;margin-right:auto;line-height:1.1}
+.nr{background:var(--czerwien);color:#fff;font-weight:800;font-size:24px;line-height:1;padding:9px 11px 5px;border-radius:5px;box-shadow:inset 0 0 0 2px var(--czerwien),inset 0 0 0 4px #fff}
+nav{display:flex;gap:24px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 24px 9px;border-radius:7px;font-weight:750;text-decoration:none;font-size:18px;line-height:1.2}
+.zadzwon{background:var(--czerwien);color:#fff}
+.zadzwon:hover{background:#a30f15}
+.nawiguj{background:#fff;color:var(--zielen)}
+.nawiguj:hover{background:#e2f1ea}
+:focus-visible{outline:3px solid #0b4ea2;outline-offset:3px}
+
+/* tablica przy drodze */
+.hero{padding:22px 0 0;position:relative;overflow:hidden}
+.tablica{position:relative;z-index:2;background:var(--zielen);color:#fff;border-radius:20px;padding:12px}
+.tablica>div{border:4px solid #fff;border-radius:11px;padding:44px 48px 40px;display:grid;grid-template-columns:1.55fr 1fr;gap:40px;align-items:center}
+h1{font-size:clamp(38px,5.6vw,68px);line-height:1.04;font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+.lead{font-size:20px;line-height:1.5;margin-top:18px;max-width:33em}
+.akcje{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.kier{display:grid;gap:14px;border-left:4px solid #fff;padding-left:36px}
+.kier div{display:flex;align-items:center;gap:18px;font-weight:700;font-size:25px;line-height:1.15}
+.kier svg{width:40px;height:40px;flex:none}
+.kier .tu{background:#fff;color:var(--zielen);border-radius:8px;padding:12px 16px 9px;margin-left:-16px}
+.slupy{height:76px;position:relative;z-index:1}
+.slupy:before,.slupy:after{content:"";position:absolute;top:-6px;bottom:0;width:18px;background:linear-gradient(90deg,#8f999a,#d3d9d9 45%,#7f898a)}
+.slupy:before{left:17%}.slupy:after{right:17%}
+.droga{background:var(--asfalt);color:#fff;position:relative}
+.droga .w{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:30px 0 60px}
+.droga:after{content:"";position:absolute;left:0;right:0;bottom:22px;height:7px;background:repeating-linear-gradient(90deg,#fff 0 62px,transparent 62px 124px)}
+.fakt{font-size:17px;line-height:1.45}
+.fakt b{display:block;font-size:22px;font-weight:750;line-height:1.25}
+
+section{padding:84px 0}
+h2{font-size:clamp(31px,4vw,46px);line-height:1.1;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
+.menu{background:#fff}
+.menu .w{display:grid;grid-template-columns:1fr 1.7fr;gap:64px}
+.menu p.op{margin-top:16px;color:var(--szary);max-width:26em}
+.grupa+.grupa{margin-top:38px}
+.grupa h3{font-size:22px;font-weight:800;color:var(--zielen);padding-bottom:8px;border-bottom:3px solid var(--zielen)}
+.grupa li{display:flex;align-items:baseline;gap:12px;padding:13px 0 10px;border-bottom:1px solid #d5dcda;font-size:20px;font-weight:600}
+.grupa ul{list-style:none;padding:0}
+.grupa li span{margin-left:auto;color:#6a7473;font-weight:500;font-size:17px;white-space:nowrap}
+.foto .w>div{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:16px;margin-top:32px}
+.kadr{min-height:290px;border:2px dashed #8d9a97;border-radius:10px;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;font-weight:700;font-size:19px;line-height:1.3;background:#dfe6e3}
+.kadr small{font-weight:400;font-size:16px;color:#414b49;margin-top:4px}
+.przyjecia{background:var(--niebieski);color:#fff}
+.przyjecia .w{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:center}
+.przyjecia p{font-size:20px;margin-top:18px;max-width:32em}
+.przyjecia .btn{background:#fff;color:var(--niebieski);margin-top:28px}
+.znak{width:min(300px,70%);justify-self:center}
+.dojazd .w{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.adres{font-size:23px;line-height:1.45;font-weight:650;margin-top:20px;font-style:normal}
+.dojazd .nawiguj{background:var(--zielen);color:#fff;margin-top:26px}
+.dojazd .nawiguj:hover{background:#00532f}
+dl{display:grid;gap:0}
+dl div{display:flex;justify-content:space-between;gap:20px;padding:14px 0 11px;border-bottom:1px solid #b9c5c1;font-size:20px}
+dl dt{font-weight:650}
+.dzis{background:#fff;border-radius:7px;padding:14px 16px 11px;border:0;margin-inline:-16px}
+.uw{margin-top:18px;color:var(--szary);font-size:17px}
+footer{background:var(--asfalt);color:#fff;padding:34px 0 30px;font-size:16px}
+footer .w{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+.pasek{display:none}
+@media(max-width:860px){
+ nav{display:none}
+ header .zadzwon{display:none}
+ .tablica{padding:8px;border-radius:15px}
+ .tablica>div{grid-template-columns:1fr;padding:28px 22px 26px;gap:28px;border-width:3px;border-radius:9px}
+ .kier{border-left:0;border-top:3px solid #fff;padding:24px 0 0}
+ .kier div{font-size:21px}.kier svg{width:32px;height:32px}
+ .kier .tu{margin-inline:-6px;padding-inline:12px}
+ .akcje .btn{width:100%}
+ .slupy{height:48px}
+ .droga .w{grid-template-columns:1fr;gap:18px}
+ section{padding:60px 0}
+ .menu .w,.przyjecia .w,.dojazd .w{grid-template-columns:1fr;gap:34px}
+ .foto .w>div{grid-template-columns:1fr}.kadr{min-height:170px}
+ .znak{width:180px;justify-self:start;order:-1}
+ body{padding-bottom:74px}
+ .pasek{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;inset:auto 0 0;background:#fff;padding:9px 12px;z-index:9;box-shadow:0 -1px 0 #b9c5c1}
+ .pasek .btn{min-height:52px;padding-inline:10px}
+ .pasek .nawiguj{background:var(--zielen);color:#fff}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="koncept"><div class="w"><b>Koncept strony.</b> Ceny, pełną kartę i zdjęcia wstawimy z Państwa materiałów.</div></div>
+<header><div class="w">
+ <a class="marka" href="#gora"><span class="nr">61</span>Restauracja DK61</a>
+ <nav aria-label="Główna"><a href="#menu">Menu</a><a href="#przyjecia">Przyjęcia</a><a href="#dojazd">Dojazd i godziny</a></nav>
+ <a class="btn zadzwon" href="tel:+48510394294">510 394 294</a>
+</div></header>
+<main id="gora">
+<div class="hero">
+ <div class="w">
+  <div class="tablica"><div>
+   <div>
+    <h1>Domowy obiad przy krajowej 61</h1>
+    <p class="lead">Pierogi, schabowy, rosół i ryba. Zjedz na miejscu albo zadzwoń z trasy i odbierz na wynos.</p>
+    <div class="akcje">
+     <a class="btn nawiguj" href="https://www.google.com/maps/dir/?api=1&amp;destination=Restauracja%20DK61%2C%20Chrzanowo%2047A">Nawiguj do nas</a>
+     <a class="btn zadzwon" href="tel:+48510394294">Zadzwoń: 510 394 294</a>
+    </div>
+   </div>
+   <div class="kier" aria-label="Położenie przy drodze krajowej 61">
+    <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 38V6M7 19 20 5l13 14" fill="none" stroke="#fff" stroke-width="6"/></svg>Różan, Ostrołęka</div>
+    <div class="tu"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 20h30M20 7l14 13-14 13" fill="none" stroke="#00693c" stroke-width="6"/></svg>Chrzanowo 47A</div>
+    <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2v32M7 21l13 14 13-14" fill="none" stroke="#fff" stroke-width="6"/></svg>Pułtusk, Warszawa</div>
+   </div>
+  </div></div>
+ </div>
+ <div class="slupy w" aria-hidden="true"></div>
+</div>
+<div class="droga"><div class="w">
+ <div class="fakt"><b id="stan">Codziennie od 10:00</b><span id="stan2">Pon.-pt. do 21:00, sob.-niedz. do 22:00</span></div>
+ <div class="fakt"><b>Bezpłatny parking</b>Przy samej restauracji</div>
+ <div class="fakt"><b>4,7 na 5 w Google</b>Ponad 550 opinii gości</div>
+</div></div>
+
+<section class="menu" id="menu"><div class="w">
+ <div><h2>Co zjesz po drodze</h2><p class="op">Na razie są tu dania, które goście najczęściej chwalą w opiniach. Całą kartę z cenami przepiszemy z Państwa menu.</p></div>
+ <div>
+  <div class="grupa"><h3>Zupy</h3><ul><li>Rosół z domowymi kluskami <span>cena z karty</span></li><li>Barszcz z pierogami <span>cena z karty</span></li></ul></div>
+  <div class="grupa"><h3>Dania główne</h3><ul><li>Kotlet schabowy <span>cena z karty</span></li><li>Pierogi <span>cena z karty</span></li><li>Fileciki z okonia <span>cena z karty</span></li><li>Stek z polędwicy <span>cena z karty</span></li></ul></div>
+  <div class="grupa"><h3>Na słodko</h3><ul><li>Naleśniki <span>cena z karty</span></li></ul></div>
+ </div>
+</div></section>
+
+<section class="foto"><div class="w"><h2>Zajrzyj do środka</h2>
+ <div>
+  <div class="kadr">Sala<small>Tu wejdzie Państwa zdjęcie wnętrza</small></div>
+  <div class="kadr">Danie dnia<small>Najlepiej sfotografowane przy oknie</small></div>
+  <div class="kadr">Stoliki na zewnątrz<small>Zdjęcie z sezonu</small></div>
+ </div>
+</div></section>
+
+<section class="przyjecia" id="przyjecia"><div class="w">
+ <div><h2>Przyjęcie rodzinne bez stania przy kuchni</h2>
+ <p>Menu układamy z Państwem: kilka ciepłych dań do wyboru, mięsnych albo rybnych. Proszę podać termin i liczbę gości, a resztę ustalimy przez telefon.</p>
+ <a class="btn" href="tel:+48510394294">Zapytaj o termin</a></div>
+ <svg class="znak" viewBox="0 0 220 260" role="img" aria-label="Znak drogowy: restauracja"><rect width="220" height="260" rx="18" fill="#fff"/><rect x="8" y="8" width="204" height="244" rx="12" fill="#0b4ea2"/><rect x="35" y="48" width="150" height="164" rx="4" fill="#fff"/><g fill="#1f2426"><path d="M76 68h6v34h6V68h6v34h6V68h6v40c0 9-5 14-10 16v70H86v-70c-5-2-10-7-10-16z"/><path d="M130 68c13 4 18 20 18 42 0 12-3 20-8 24v60h-10z"/></g></svg>
+</div></section>
+
+<section class="dojazd" id="dojazd"><div class="w">
+ <div><h2>Dojazd</h2>
+ <address class="adres">Restauracja DK61<br>Chrzanowo 47A<br>06-225 Rzewnie</address>
+ <a class="btn nawiguj" href="https://www.google.com/maps/dir/?api=1&amp;destination=Restauracja%20DK61%2C%20Chrzanowo%2047A">Otwórz w Mapach Google</a>
+ <p class="uw">Wejście jest dostępne dla osób na wózkach. Można płacić kartą.</p></div>
+ <div><h2>Godziny</h2>
+ <dl style="margin-top:14px"><div data-d="1-5"><dt>Poniedziałek-piątek</dt><dd>10:00-21:00</dd></div><div data-d="6-7"><dt>Sobota-niedziela</dt><dd>10:00-22:00</dd></div></dl>
+ <p class="uw">W święta godziny mogą być inne. Najlepiej zadzwonić: <a href="tel:+48510394294">510 394 294</a>.</p></div>
+</div></section>
+</main>
+<footer><div class="w"><span>Restauracja DK61, Chrzanowo 47A</span><span>Koncept: Fronton Studio</span></div></footer>
+<div class="pasek"><a class="btn zadzwon" href="tel:+48510394294">Zadzwoń</a><a class="btn nawiguj" href="https://www.google.com/maps/dir/?api=1&amp;destination=Restauracja%20DK61%2C%20Chrzanowo%2047A">Nawiguj</a></div>
+<script>
+(function(){
+ var c=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Warsaw',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()),o={};
+ c.forEach(function(x){o[x.type]=x.value});
+ var we=o.weekday==='Sat'||o.weekday==='Sun',m=+o.hour*60+ +o.minute,k=we?22:21,s=document.getElementById('stan'),t=document.getElementById('stan2');
+ var g=document.querySelector('[data-d="'+(we?'6-7':'1-5')+'"]');if(g)g.className='dzis';
+ if(m>=600&&m<k*60){s.textContent='Otwarte do '+k+':00';t.textContent='Codziennie od 10:00'}
+ else{s.textContent=m<600?'Otwieramy o 10:00':'Dziś już zamknięte';t.textContent=m<600?'Dziś do '+k+':00':'Jutro od 10:00'}
+})();
+</script>
+</body></html>
