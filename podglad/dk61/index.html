@@ -64,6 +64,21 @@ h1{font-size:clamp(50px,9.3vw,142px);line-height:.98;letter-spacing:-.022em;text
 .r1{height:min(64vh,620px)}
 .r2{background:var(--blok2);color:#4d3a3b;min-height:620px}
 
+.trasa{background:var(--noc2);position:relative}
+.trasa .w{position:relative;display:grid;grid-template-columns:1fr auto 1fr;gap:28px;align-items:center;height:330px}
+.bok{display:flex;align-items:center;gap:28px;min-width:0}
+.trasa i{flex:1;height:4px;background:linear-gradient(90deg,transparent 20%,var(--len) 0 80%,transparent 0) 0 0/76px 4px round}
+.trasa span{position:relative}
+.trasa .m{font:400 34px/1 Gloock,Georgia,serif}
+.znakd{background:#bd2230;color:#fff;border-radius:16px;padding:9px}
+.znakd b{display:block;border:5px solid #fff;border-radius:9px;padding:14px 34px 18px;font:700 108px/1 Instrument,Arial,sans-serif;letter-spacing:-.03em}
+.trasa .tu{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-size:18px}
+.zkarty{list-style:none}
+.zkarty li{display:flex;justify-content:space-between;align-items:baseline;gap:28px;padding:24px 0;border-top:1px solid #c4b7ad}
+.zkarty b,.zkarty i{font:400 31px/1.2 Gloock,Georgia,serif}.zkarty i{white-space:nowrap;color:var(--burak)}
+.zkarty a{font-weight:550;font-size:20px}
+.trasabtn{margin-top:44px;border-color:var(--tekst)}.trasabtn:hover{background:var(--tekst);color:var(--len)}
+
 .lokal{background:var(--papier);color:var(--tekst)}
 .lokal .w{display:grid;grid-template-columns:1fr 1.12fr;gap:104px;align-items:center;padding:150px 0}
 h2{font-size:clamp(42px,5.6vw,80px);line-height:1.04;letter-spacing:-.015em}
@@ -123,7 +138,11 @@ footer .w{display:flex;justify-content:space-between;gap:10px 40px;flex-wrap:wra
  .hero .w.pelna{margin-inline:0}
  .r1{height:380px}.r2{min-height:360px;order:2;margin-inline:-24px}
  .ramka{padding:18px 24px}
- .lokal .w{grid-template-columns:1fr;gap:52px;padding:88px 0 0}
+ .trasa .w{height:230px;gap:10px}.bok{gap:10px}.trasa .m{font-size:clamp(19px,5.9vw,23px)}.trasa i{height:3px;background:var(--len)}
+ .znakd{border-radius:11px;padding:6px}.znakd b{font-size:clamp(50px,15vw,62px);padding:8px 14px 11px;border-width:3px;border-radius:7px}
+ .trasa .tu{bottom:18px;font-size:16px}
+ .zkarty b,.zkarty i{font-size:25px}.zkarty li{padding:20px 0}
+ .lokal .w{grid-template-columns:1fr;gap:48px;padding:88px 0 76px}
  .lokal p{font-size:21px;margin-top:24px}
  h2{font-size:clamp(42px,12.5vw,64px)}
  .menu{padding:92px 0 96px}
@@ -163,18 +182,27 @@ footer .w{display:flex;justify-content:space-between;gap:10px 40px;flex-wrap:wra
    <div class="akcje"><a class="btn b1" href="#rezerwacja">Zarezerwuj stolik</a><a class="btn b2" href="#menu">Menu</a></div>
   </div>
  </div>
- <div class="w pelna"><figure class="ramka r1"><figcaption>Zdjęcie: restauracja od strony drogi, po zmroku, ze światłem w oknach</figcaption></figure></div>
+ <div class="trasa" role="img" aria-label="Restauracja stoi w Chrzanowie przy drodze krajowej 61, między Pułtuskiem a Różanem"><div class="w">
+  <span class="bok"><span class="m">Pułtusk</span><i></i></span><span class="znakd"><b>61</b></span><span class="bok"><i></i><span class="m">Różan</span></span><span class="tu">Chrzanowo 47A</span>
+ </div></div>
 </section>
 
 <section class="lokal" id="lokal"><div class="w">
- <figure class="ramka r2"><figcaption>Zdjęcie: sala z nakrytymi stołami albo talerz pierogów, w pionie</figcaption></figure>
+ 
  <div><h2>O lokalu</h2>
  <p>W&nbsp;karcie są zupy z&nbsp;domowym makaronem, schabowy, pierogi i&nbsp;ryby: sandacz, okoń i&nbsp;łosoś. Z&nbsp;grilla podajemy karkówkę, polędwiczki i&nbsp;stek z&nbsp;polędwicy wołowej. Można zjeść na miejscu albo wziąć na wynos.</p></div>
+ <ul class="zkarty">
+  <li><b>Rosół z&nbsp;makaronem domowej roboty</b><i>16&nbsp;zł</i></li>
+  <li><b>Kotlet schabowy</b><i>36&nbsp;zł</i></li>
+  <li><b>Pierogi ruskie</b><i>24&nbsp;zł</i></li>
+  <li><b>Naleśniki z&nbsp;serem i&nbsp;gorącymi malinami</b><i>20&nbsp;zł</i></li>
+  <li class="cale"><a href="#menu">Całe menu z&nbsp;cenami</a></li>
+ </ul>
 </div></section>
 
 <section class="menu" id="menu"><div class="w">
  <div class="glowa"><h2>Menu</h2><p>Dania sezonowe nie są dostępne przez cały rok. Zapytaj o&nbsp;nie przez telefon.</p></div>
- <nav class="kat" aria-label="Działy menu"><a href="#przystawki">Przystawki</a><a href="#zupy">Zupy</a><a href="#glowne">Główne</a><a href="#ryby">Ryby</a><a href="#maczne">Mączne</a><a href="#desery">Desery</a><a href="#dodatki">Dodatki</a><a href="#napoje">Napoje</a></nav>
+ <nav class="kat" aria-label="Działy menu"><a href="#przystawki">Przystawki</a><a href="#zupy">Zupy</a><a href="#glowne">Główne</a><a href="#ryby">Ryby</a><a href="#maczne">Mączne</a><a href="#desery">Desery</a><a href="#dodatki">Dodatki</a></nav>
  <div class="dzialy">
  <div>
   <section class="dzial" id="przystawki"><h3>Przystawki i sałatki</h3><ul>
@@ -243,7 +271,6 @@ footer .w{display:flex;justify-content:space-between;gap:10px 40px;flex-wrap:wra
    <li><b>Sos czosnkowy</b><i>3&nbsp;zł</i><small>50 g</small></li>
    <li><b>Ketchup, musztarda</b><i>3&nbsp;zł</i><small>40 g</small></li>
   </ul></section>
-  <section class="dzial" id="napoje"><h3>Napoje</h3><p class="brak">Miejsce na kartę napojów z cenami</p></section>
  </div>
  </div>
 </div></section>
@@ -255,7 +282,7 @@ footer .w{display:flex;justify-content:space-between;gap:10px 40px;flex-wrap:wra
    <div><dt>Godziny</dt><dd class="g"><span>pon.-pt.</span><span>10:00-21:00</span><span>sob.-niedz.</span><span>10:00-22:00</span></dd></div>
    <div><dt>Na miejscu</dt><dd>bezpłatny parking, płatność kartą, wejście dla wózków, dania na wynos</dd></div>
   </dl>
-  <figure class="ramka mapa"><figcaption>Miejsce na mapę<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Restauracja%20DK61%2C%20Chrzanowo%2047A" target="_blank" rel="noopener">Prowadź w Mapach Google</a></figcaption></figure>
+  <a class="btn trasabtn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Restauracja%20DK61%2C%20Chrzanowo%2047A" target="_blank" rel="noopener">Prowadź w&nbsp;Mapach Google</a>
  </div>
  <div class="rez" id="rezerwacja"><h3>Rezerwacja stolika</h3>
   <p>Zadzwoń i&nbsp;podaj dzień, godzinę i&nbsp;liczbę osób.</p>
