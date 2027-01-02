@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Super Mix Kebab Rzepin, projekt strony</title>
+<meta name="description" content="Projekt strony dla Super Mix Kebab w Rzepinie, ul. Chrobrego 25A.">
+<meta name="theme-color" content="#ffe500">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffe500'/%3E%3Cpath d='M9 6h14v5H14v3h9v12H9v-5h9v-3H9z' fill='%23141210'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:S;src:url(../../assets/fonts/sofia-xc.woff2) format("woff2");font-weight:600 900;font-display:swap;unicode-range:U+0020-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:S;src:url(../../assets/fonts/sofia-xc-pl.woff2) format("woff2");font-weight:600 900;font-display:swap;unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:A;src:url(../../assets/fonts/archivo.woff2) format("woff2");font-weight:400 800;font-stretch:62% 125%;font-display:swap;unicode-range:U+0020-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:A;src:url(../../assets/fonts/archivo-pl.woff2) format("woff2");font-weight:400 800;font-stretch:62% 125%;font-display:swap;unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--z:#ffe500;--k:#141210;--c:#d3202a;--w:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem;-webkit-text-size-adjust:100%}
+body{font:450 1.0625rem/1.5 A,Arial,sans-serif;color:var(--k);background:var(--w)}
+a{color:inherit}
+h1,h2,h3,.znak{font-family:S,"Arial Narrow",sans-serif;font-weight:900;line-height:.86;letter-spacing:-.005em}
+.w{width:min(100% - 2.5rem,76rem);margin-inline:auto}
+:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.projekt{background:var(--k);color:#fff;font-size:.875rem;padding:.55rem 0}
+.gora{background:var(--z);padding-bottom:2.2rem}
+.pas{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 0}
+.znak{font-size:2rem;text-decoration:none}
+.pas nav{display:flex;gap:1.6rem;font-weight:600}
+.pas nav a{text-decoration:none}.pas nav a:hover{text-decoration:underline;text-underline-offset:.3em}
+h1{font-size:clamp(5.4rem,21.5vw,17.5rem);margin:.06em 0 .16em -.03em}
+h1 span{display:block}
+.stan{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.4rem;font-size:clamp(1.15rem,2vw,1.5rem);font-weight:650}
+.stan i{width:.8em;height:.8em;border-radius:50%;background:var(--c);display:inline-block;margin-right:.5em}
+.stan.tak i{background:#0d8a3c}
+.guz{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.g{display:inline-flex;align-items:center;min-height:3.5rem;padding:.6rem 1.5rem;font-weight:700;font-size:1.125rem;text-decoration:none;background:var(--k);color:#fff}
+.g:hover{background:var(--c)}
+.g.b{background:none;color:var(--k);box-shadow:inset 0 0 0 2px var(--k)}.g.b:hover{background:var(--k);color:#fff}
+.doba{margin-top:2.8rem;position:relative;padding-top:2rem}
+.os{display:grid;grid-template-columns:5fr 5fr 14fr;height:3.4rem;border:2px solid var(--k)}
+.os div{display:flex;align-items:center;padding:0 .8rem;font-weight:700;overflow:hidden;white-space:nowrap}
+.os .o{background:var(--k);color:var(--z)}
+.godz{position:relative;height:1.6rem;margin-top:.35rem;font-weight:650;font-size:.95rem}
+.godz span{position:absolute}
+.teraz{position:absolute;top:0;bottom:1.95rem;width:3px;background:var(--c);margin-left:-1px}
+.teraz b{position:absolute;top:-.1rem;left:0;transform:translateX(var(--p,-50%));background:var(--c);color:#fff;font-size:.9rem;padding:.1rem .55rem;white-space:nowrap}
+.dworzec{background:var(--k);color:var(--z);padding:clamp(3.2rem,7vw,6rem) 0}
+.dworzec .w{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem 4rem;align-items:end}
+h2{font-size:clamp(3.6rem,9vw,7.4rem)}
+.dworzec p{color:#fff;font-size:1.2rem;max-width:28em}
+.linia{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);margin-top:1rem;list-style:none}
+.linia li{position:relative;padding-top:2.2rem;font-weight:650;color:#fff}
+.linia li::before{content:"";position:absolute;left:0;right:0;top:.55rem;height:.35rem;background:var(--z)}
+.linia li:last-child::before{display:none}
+.linia li::after{content:"";position:absolute;left:0;top:0;width:1.45rem;height:1.45rem;border-radius:50%;background:var(--k);border:.35rem solid var(--z)}
+.linia li:last-child::after{background:var(--c)}
+.linia small{display:block;font-weight:450;font-size:.95rem;color:#c9c5bd}
+.dworzec .g{background:var(--z);color:var(--k);justify-self:start}.dworzec .g:hover{background:#fff}
+.menu{padding:clamp(3.2rem,7vw,6rem) 0 3rem}
+.mg{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1.5rem 3rem}
+fieldset{border:0}legend{font-weight:650;margin-bottom:.5rem}
+.ile{display:flex;flex-wrap:wrap}
+.ile label{cursor:pointer}.ile input{position:absolute;opacity:0}
+.ile span{display:block;padding:.65rem 1.05rem;border:2px solid var(--k);margin-right:-2px;font-weight:650}
+.ile input:checked+span{background:var(--k);color:var(--z)}
+.ile input:focus-visible+span{outline:3px solid var(--c);outline-offset:2px}
+.skok{position:sticky;top:0;z-index:5;background:var(--z);margin-top:2rem;overflow-x:auto;scrollbar-width:none}
+.skok::-webkit-scrollbar{display:none}
+.skok div{display:flex;gap:1.5rem;white-space:nowrap;padding:.95rem 1.25rem;width:max-content;margin-inline:auto}
+.skok a{font-weight:650;text-decoration:none}.skok a:hover{color:var(--c)}
+.menu section{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:.8rem 3rem;padding:2rem 0;border-bottom:2px solid var(--k)}
+h3{font-size:clamp(2.3rem,4vw,3.3rem);line-height:.9}
+.n p{margin-top:.6rem;color:#55504a;max-width:27em}
+.menu ul{list-style:none}
+.menu li{display:flex;justify-content:space-between;gap:1.5rem;padding:.62rem 0;border-top:1px solid #d9d4ca;font-size:1.14rem;font-weight:550}
+.menu li:first-child{border-top:0}
+.menu li b{font-weight:750;white-space:nowrap}
+.menu small{display:block;font-size:.95rem;font-weight:450;color:#55504a}
+.menu li.nie,.menu section.nie{display:none}
+.stopka{background:var(--c);color:#fff;padding:clamp(3rem,6vw,5rem) 0 clamp(3rem,6vw,5rem)}
+.stopka .w{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem 3rem;align-items:start}
+.stopka h2{font-size:clamp(3.2rem,7vw,5.8rem)}
+.stopka p+p{margin-top:.7rem}.stopka strong{display:block;font-size:1.3rem}
+.dzwon{display:none}
+@media(max-width:760px){
+.pas nav{display:none}.znak{font-size:1.75rem}
+.dworzec .w,.stopka .w{grid-template-columns:1fr}
+.linia{grid-template-columns:1fr;margin:0}
+.linia li{padding:0 0 1.6rem 2.6rem}.linia li::before{left:.55rem;right:auto;top:0;bottom:0;width:.35rem;height:auto}
+.menu section{grid-template-columns:1fr;padding:1.7rem 0}
+.os div{padding:0 .4rem;font-size:.8rem;letter-spacing:-.01em}
+.guz .g{flex:1 1 100%;justify-content:center}
+.dzwon{display:flex;position:fixed;inset:auto 0 0;z-index:9;background:var(--k);color:var(--z);justify-content:center;padding:1rem;font-weight:700;font-size:1.15rem;text-decoration:none}
+.stopka{padding-bottom:6.5rem}
+.ile span{padding:.6rem .62rem;font-size:1rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<p class="projekt"><span class="w" style="display:block">To projekt strony, który przygotowało Fronton Studio. Nie jest to jeszcze oficjalna strona lokalu.</span></p>
+<header class="gora"><div class="w">
+  <div class="pas"><a class="znak" href="#">Super Mix Kebab</a><nav aria-label="Główne"><a href="#dworzec">Z dworca</a><a href="#menu">Menu</a><a href="#kontakt">Kontakt</a></nav></div>
+  <h1><span>Kebab</span><span>do piątej rano</span></h1>
+  <p class="stan" id="stan"><span><i></i><span id="st">Codziennie 10:00–5:00</span></span><span>Chrobrego 25A, Rzepin</span></p>
+  <p class="guz"><a class="g" href="tel:+48791909320">Zadzwoń 791 909 320</a><a class="g b" href="#menu">Zobacz menu i ceny</a></p>
+  <div class="doba" role="img" aria-label="Otwarte od 10:00 do 5:00 rano, zamknięte od 5:00 do 10:00">
+    <div class="os"><div class="o">otwarte</div><div>zamknięte</div><div class="o">otwarte</div></div>
+    <div class="teraz" id="teraz" hidden><b></b></div>
+    <p class="godz"><span style="left:0">0:00</span><span style="left:20.83%;transform:translateX(-50%)">5:00</span><span style="left:41.66%;transform:translateX(-50%)">10:00</span><span style="right:0">24:00</span></p>
+  </div>
+</div></header>
+<main>
+<section class="dworzec" id="dworzec"><div class="w">
+  <h2>Czekasz na pociąg?</h2>
+  <p>Z dworca w Rzepinie masz do nas 800 metrów, czyli 11 minut spokojnym krokiem. Jak jesteś głodny i się spieszysz, zadzwoń wcześniej.</p>
+  <ol class="linia"><li>Dworzec PKP<small>start</small></li><li>ul. Dworcowa</li><li>al. Wolności</li><li>Chrobrego 25A<small>11 minut, 800 metrów</small></li></ol>
+  <a class="g" href="https://www.google.com/maps/dir/?api=1&amp;origin=Stacja+kolejowa+Rzepin&amp;destination=Super+Mix+Kebab+Rzepin+Chrobrego+25A&amp;travelmode=walking" target="_blank" rel="noopener">Pokaż trasę w telefonie</a>
+</div></section>
+<section class="menu" id="menu">
+  <div class="w mg"><h2>Menu</h2>
+    <fieldset><legend>Ile chcesz wydać?</legend><div class="ile">
+      <label><input type="radio" name="c" value="999" checked><span>wszystko</span></label><label><input type="radio" name="c" value="20"><span>do 20 zł</span></label><label><input type="radio" name="c" value="25"><span>do 25 zł</span></label><label><input type="radio" name="c" value="30"><span>do 30 zł</span></label></div></fieldset></div>
+  <nav class="skok" aria-label="Działy menu"><div><a href="#kebab-rollo">Kebab rollo</a><a href="#rollo-w-picie">Rollo w picie</a><a href="#rollo-samo-mieso">Rollo samo mięso</a><a href="#kebab-w-bulce">Kebab w bułce</a><a href="#rollo-serowe">Rollo serowe</a><a href="#amerykanski-rollo">Amerykański rollo</a><a href="#amerykanski-w-picie">Amerykański w picie</a><a href="#holenderski-kebab">Holenderski kebab</a><a href="#holenderski-w-picie">Holenderski w picie</a><a href="#hamburger">Hamburger</a><a href="#falafel-bez-miesa">Falafel, bez mięsa</a><a href="#salatki">Sałatki</a><a href="#star-box">Star box</a><a href="#kapsalon">Kapsalon</a><a href="#nuggetsy-i-skrzydelka">Nuggetsy i skrzydełka</a><a href="#na-talerzu">Na talerzu</a><a href="#frytki-i-dodatki">Frytki i dodatki</a><a href="#napoje">Napoje</a></div></nav>
+  <div class="w">
+<section id="kebab-rollo"><div class="n"><h3>Kebab rollo</h3><p>Kurczak, wołowina albo mieszane. Dodatki: surówki, ogórki, pomidory, sałata lodowa, ser, oliwki, feta, sos</p></div><ul><li data-c="18"><span>Mały</span><b>18&nbsp;zł</b></li><li data-c="22"><span>Średni</span><b>22&nbsp;zł</b></li><li data-c="25"><span>Duży</span><b>25&nbsp;zł</b></li><li data-c="35"><span>Mega rollo</span><b>35&nbsp;zł</b></li></ul></section>
+<section id="rollo-w-picie"><div class="n"><h3>Rollo w picie</h3></div><ul><li data-c="22"><span>Średni</span><b>22&nbsp;zł</b></li><li data-c="25"><span>Duży</span><b>25&nbsp;zł</b></li><li data-c="35"><span>Mega rollo</span><b>35&nbsp;zł</b></li></ul></section>
+<section id="rollo-samo-mieso"><div class="n"><h3>Rollo samo mięso</h3><p>Kurczak, wołowina albo mieszane</p></div><ul><li data-c="22"><span>Mały</span><b>22&nbsp;zł</b></li><li data-c="26"><span>Średni</span><b>26&nbsp;zł</b></li><li data-c="32"><span>Duży</span><b>32&nbsp;zł</b></li><li data-c="35"><span>Mega rollo</span><b>35&nbsp;zł</b></li></ul></section>
+<section id="kebab-w-bulce"><div class="n"><h3>Kebab w bułce</h3><p>Kurczak, wołowina albo mieszane</p></div><ul><li data-c="26"><span>Star Special<small>surówki, ogórki, pomidory, sałata lodowa, ser, oliwki, feta, sos</small></span><b>26&nbsp;zł</b></li><li data-c="30"><span>Samo mięso w bułce</span><b>30&nbsp;zł</b></li></ul></section>
+<section id="rollo-serowe"><div class="n"><h3>Rollo serowe</h3></div><ul><li data-c="22"><span>Samo mięso, małe</span><b>22&nbsp;zł</b></li><li data-c="26"><span>Samo mięso, duże</span><b>26&nbsp;zł</b></li></ul></section>
+<section id="amerykanski-rollo"><div class="n"><h3>Amerykański rollo</h3><p>Kurczak, wołowina albo mieszane. Dodatki: frytki i sos</p></div><ul><li data-c="20"><span>Mały</span><b>20&nbsp;zł</b></li><li data-c="24"><span>Średni XXL</span><b>24&nbsp;zł</b></li><li data-c="28"><span>Duży</span><b>28&nbsp;zł</b></li><li data-c="35"><span>Mega amerykański</span><b>35&nbsp;zł</b></li><li data-c="28"><span>W bułce z frytkami</span><b>28&nbsp;zł</b></li></ul></section>
+<section id="amerykanski-w-picie"><div class="n"><h3>Amerykański w picie</h3></div><ul><li data-c="24"><span>Średni</span><b>24&nbsp;zł</b></li><li data-c="28"><span>Duży</span><b>28&nbsp;zł</b></li><li data-c="35"><span>Mega rollo</span><b>35&nbsp;zł</b></li></ul></section>
+<section id="holenderski-kebab"><div class="n"><h3>Holenderski kebab</h3><p>Kurczak, wołowina albo mieszane. Dodatki: frytki, sos, ser, surówki</p></div><ul><li data-c="22"><span>Mały</span><b>22&nbsp;zł</b></li><li data-c="26"><span>Średni XXL</span><b>26&nbsp;zł</b></li><li data-c="30"><span>Duży</span><b>30&nbsp;zł</b></li><li data-c="39"><span>Mega holenderski</span><b>39&nbsp;zł</b></li><li data-c="40"><span>W bułce</span><b>40&nbsp;zł</b></li></ul></section>
+<section id="holenderski-w-picie"><div class="n"><h3>Holenderski w picie</h3></div><ul><li data-c="26"><span>Średni</span><b>26&nbsp;zł</b></li><li data-c="30"><span>Duży</span><b>30&nbsp;zł</b></li><li data-c="35"><span>Mega rollo</span><b>35&nbsp;zł</b></li></ul></section>
+<section id="hamburger"><div class="n"><h3>Hamburger</h3></div><ul><li data-c="22"><span>Mały z frytkami</span><b>22&nbsp;zł</b></li><li data-c="25"><span>Duży z frytkami<small>surówki, ogórki, pomidory, sałata lodowa, ser, sos</small></span><b>25&nbsp;zł</b></li></ul></section>
+<section id="falafel-bez-miesa"><div class="n"><h3>Falafel, bez mięsa</h3></div><ul><li data-c="15"><span>Mały</span><b>15&nbsp;zł</b></li><li data-c="20"><span>Duży, Star Special</span><b>20&nbsp;zł</b></li><li data-c="24"><span>Talerz falafel</span><b>24&nbsp;zł</b></li><li data-c="25"><span>Falafel w bułce<small>surówki, ogórki, pomidory, sałata lodowa, oliwki, feta, sos</small></span><b>25&nbsp;zł</b></li></ul></section>
+<section id="salatki"><div class="n"><h3>Sałatki</h3></div><ul><li data-c="15"><span>Grecka<small>pomidory, ogórki, sałata lodowa, oliwki, feta</small></span><b>15&nbsp;zł</b></li><li data-c="20"><span>Special z mięsem<small>mięso, ogórki, pomidory, sałata lodowa, oliwki, feta, oliwa z oliwek</small></span><b>20&nbsp;zł</b></li></ul></section>
+<section id="star-box"><div class="n"><h3>Star box</h3></div><ul><li data-c="20"><span>Mały</span><b>20&nbsp;zł</b></li><li data-c="25"><span>Duży, Star Special<small>ogórki, pomidory, sałata lodowa, oliwki, feta, oliwa z oliwek</small></span><b>25&nbsp;zł</b></li><li data-c="24"><span>Samo mięso, mały</span><b>24&nbsp;zł</b></li><li data-c="28"><span>Samo mięso, duży<small>mięso, frytki, sos</small></span><b>28&nbsp;zł</b></li></ul></section>
+<section id="kapsalon"><div class="n"><h3>Kapsalon</h3><p>Kurczak, wołowina albo mieszane</p></div><ul><li data-c="30"><span>Kapsalon<small>frytki, surówki, ogórki, pomidory, sałata lodowa, ser, oliwki, feta, sos</small></span><b>30&nbsp;zł</b></li></ul></section>
+<section id="nuggetsy-i-skrzydelka"><div class="n"><h3>Nuggetsy i skrzydełka</h3></div><ul><li data-c="16"><span>Nuggetsy rollo</span><b>16&nbsp;zł</b></li><li data-c="17"><span>Nuggetsy z frytkami, mały box</span><b>17&nbsp;zł</b></li><li data-c="25"><span>Nuggetsy z frytkami, duży box</span><b>25&nbsp;zł</b></li><li data-c="27"><span>Nuggetsy, talerz<small>frytki, surówki, ogórki, pomidory, sałata lodowa, ser, oliwki, feta, sos</small></span><b>27&nbsp;zł</b></li><li data-c="25"><span>5 skrzydełek z frytkami, duży box</span><b>25&nbsp;zł</b></li><li data-c="30"><span>Skrzydełka, talerz<small>frytki, surówki, ogórki, pomidory, sałata lodowa, ser, oliwki, feta, sos</small></span><b>30&nbsp;zł</b></li></ul></section>
+<section id="na-talerzu"><div class="n"><h3>Na talerzu</h3><p>Kurczak, wołowina albo mieszane</p></div><ul><li data-c="27"><span>Średni XXL</span><b>27&nbsp;zł</b></li><li data-c="32"><span>Duży, Star Special<small>frytki, surówki, ogórki, pomidory, sałata lodowa, oliwki, feta, sos</small></span><b>32&nbsp;zł</b></li><li data-c="36"><span>Samo mięso</span><b>36&nbsp;zł</b></li></ul></section>
+<section id="frytki-i-dodatki"><div class="n"><h3>Frytki i dodatki</h3></div><ul><li data-c="8"><span>Frytki małe</span><b>8&nbsp;zł</b></li><li data-c="15"><span>Frytki duże</span><b>15&nbsp;zł</b></li><li data-c="14"><span>Frytki z batatów, małe</span><b>14&nbsp;zł</b></li><li data-c="18"><span>Frytki z batatów, duże</span><b>18&nbsp;zł</b></li><li data-c="3"><span>Dodatkowy ser albo sos<small>czosnkowy, łagodny, ostry, amerykański, serowy</small></span><b>3&nbsp;zł</b></li><li data-c="6"><span>Dodatkowe mięso</span><b>6&nbsp;zł</b></li></ul></section>
+<section id="napoje"><div class="n"><h3>Napoje</h3></div><ul><li data-c="6"><span>Ayran</span><b>6&nbsp;zł</b></li><li data-c="5"><span>Woda 0,5 l</span><b>5&nbsp;zł</b></li><li data-c="6"><span>Pepsi, Mirinda 0,33 l</span><b>6&nbsp;zł</b></li><li data-c="8"><span>Pepsi, Mirinda, Mountain Dew, 7UP, Lipton 0,5 l</span><b>8&nbsp;zł</b></li><li data-c="6"><span>Mango</span><b>6&nbsp;zł</b></li><li data-c="1"><span>Opakowanie na wynos</span><b>1&nbsp;zł</b></li></ul></section>
+
+  </div>
+</section>
+</main>
+<footer class="stopka" id="kontakt"><div class="w">
+  <h2>Wpadaj albo dzwoń</h2>
+  <div><p><strong>Chrobrego 25A</strong>69-110 Rzepin</p><p><strong>Codziennie 10:00–5:00</strong>także w nocy</p></div>
+  <div><p><strong><a href="tel:+48791909320">791 909 320</a></strong>zamówienia i dostawa</p><p><a href="https://www.facebook.com/profile.php?id=61597201467039" target="_blank" rel="noopener">Nasz profil na Facebooku</a></p></div>
+</div></footer>
+<a class="dzwon" href="tel:+48791909320">Zadzwoń 791 909 320</a>
+<script>
+(function(){
+  function t(){
+    var p=new Intl.DateTimeFormat('pl-PL',{timeZone:'Europe/Warsaw',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    var h=0,m=0;p.forEach(function(x){if(x.type==='hour')h=+x.value%24;if(x.type==='minute')m=+x.value});
+    var g=h+m/60,o=g<5||g>=10,s=document.getElementById('stan');
+    s.classList.toggle('tak',o);
+    document.getElementById('st').textContent=o?'Teraz otwarte, zamykamy o 5:00':'Teraz zamknięte, otwieramy o 10:00';
+    var k=document.getElementById('teraz');k.hidden=false;k.style.left=(g/24*100)+'%';
+    k.style.setProperty('--p',g<3?'0':g>21?'-100%':'-50%');
+    k.firstElementChild.textContent='teraz '+h+':'+(m<10?'0':'')+m;
+  }
+  t();setInterval(t,30000);
+  document.querySelector('.ile').addEventListener('change',function(e){
+    var max=+e.target.value;
+    document.querySelectorAll('.menu section').forEach(function(s){
+      var jest=0;s.querySelectorAll('li').forEach(function(l){var n=+l.dataset.c>max;l.classList.toggle('nie',n);if(!n)jest++});
+      s.classList.toggle('nie',!jest);
+    });
+  });
+})();
+</script>
+</body>
+</html>
